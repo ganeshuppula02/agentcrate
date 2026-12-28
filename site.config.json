@@ -1,0 +1,9 @@
+{
+  "command": "npx github:ganeshuppula02/agentcrate",
+  "published": true,
+  "repo": "https://github.com/ganeshuppula02/agentcrate",
+  "featured": [
+    "email-drafter", "meal-planner", "resume-tailor", "scam-checker", "summarizer", "monthly-budget-builder",
+    "homework-hint-giver", "trip-planner", "grammar-fixer", "spreadsheet-cleaner", "contract-clause-flagger", "bug-root-cause"
+  ]
+}

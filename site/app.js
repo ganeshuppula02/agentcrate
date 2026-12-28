@@ -1,0 +1,307 @@
+const $ = (id) => document.getElementById(id);
+const config = JSON.parse($('config').textContent);
+const rank = (a) => (config.featured.indexOf(a.id) + 1 || Infinity);
+const agents = JSON.parse($('data').textContent).sort((a, b) => (rank(a) === rank(b) ? 0 : rank(a) - rank(b)));
+const byId = new Map(agents.map((a) => [a.id, a]));
+
+const store = {
+  get(k, fallback) { try { return JSON.parse(localStorage.getItem(`agentcrate:${k}`)) ?? fallback; } catch { return fallback; } },
+  drop(k) { try { localStorage.removeItem(`agentcrate:${k}`); } catch { /* nothing stored */ } },
+  set(k, v) { try { localStorage.setItem(`agentcrate:${k}`, JSON.stringify(v)); } catch { /* private mode: just don't remember */ } },
+};
+let category = '';
+let tool = store.get('tool', '');
+if (!Object.hasOwn(TOOLS, tool)) tool = Object.keys(TOOLS)[0];
+const picked = new Set(store.get('picked', []).filter((id) => byId.has(id)));
+
+const accessLine = (a) => a.access.map((x) => ACCESS[x].short).join(', ').replace(/^./, (c) => c.toUpperCase());
+// Everything runs on the page, but agents that edit files or run commands do more when installed.
+const worksInChat = (a) => !a.access.includes('edit') && !a.access.includes('shell');
+
+// Each crate is the same wooden box with different produce.
+const GOODS = {
+  engineering: ['#e4002b', '#b00020'], writing: ['#ff8a1f', '#d96a00'], marketing: ['#e83e8c', '#b81f66'], research: ['#5b3aa6', '#40257c'],
+  data: ['#4fa83d', '#357a28'], operations: ['#ffd94a', '#dcae10'], design: ['#ff6f59', '#cf4531'], personal: ['#9ccc3c', '#74a01e'],
+  career: ['#2f7fe0', '#1c5bac'], money: ['#12a594', '#0b7568'], home: ['#c2572b', '#92391a'], teaching: ['#b04fc4', '#83339a'],
+};
+function crate(key, label, n) {
+  const [c, d] = GOODS[key];
+  const fruit = [[26, 34], [58, 26], [92, 29], [124, 34], [42, 46], [76, 43], [108, 46]].map(([x, y]) =>
+    `<circle cx="${x}" cy="${y}" r="18" fill="${d}"/><circle cx="${x - 1.5}" cy="${y - 2}" r="15.5" fill="${c}"/><ellipse cx="${x - 7}" cy="${y - 9}" rx="4" ry="2.6" fill="#fff" opacity=".55"/><path d="M${x} ${y - 14}q1-6 6-8" stroke="#4a3a1c" stroke-width="2.4" fill="none"/>`).join('');
+  const slats = [48, 81, 114].map((y) => `<rect x="2" y="${y}" width="146" height="29" rx="2" fill="var(--wood)"/><rect x="2" y="${y}" width="146" height="3" fill="var(--wood-hi)"/><rect x="2" y="${y + 26}" width="146" height="3" fill="var(--wood-lo)"/>`).join('');
+  const posts = [2, 136].map((x) => `<rect x="${x}" y="44" width="12" height="102" fill="var(--wood-lo)"/><circle cx="${x + 6}" cy="62" r="1.8" fill="#0006"/><circle cx="${x + 6}" cy="128" r="1.8" fill="#0006"/>`).join('');
+  return `<button class="crate" id="c-${key}" data-cat="${key}" aria-pressed="false"><svg viewBox="0 0 150 148" aria-hidden="true"><g class="goods">${fruit}</g><rect x="8" y="50" width="134" height="92" fill="var(--wood-lo)"/>${slats}${posts}</svg><span class="label"><b>${esc(label)}</b><small>${n} agents</small></span></button>`;
+}
+$('stall').innerHTML = Object.entries(CATEGORIES).map(([k, label]) => crate(k, label, agents.filter((a) => a.category === k).length)).join('');
+
+// ---- Use it now ----
+const chats = new Map(); // agent id -> { draft, turns, live, error, abort }
+const chatOf = (id) => chats.get(id) ?? chats.set(id, { draft: '', turns: [], live: null, error: '', abort: null }).get(id);
+let ai = store.get('ai', null); // { type, key, model, url }; kept on this device only if the visitor asks
+let host; // undefined while checking, then true or false
+hostReady.then((s) => { host = Boolean(s); if (current && tab === 'use') paintChat(current); });
+
+const example = (a) => {
+  const line = a.sampleInput.split('\n').find((l) => l.trim()).trim();
+  return `For example: ${line.length > 180 ? `${line.slice(0, 180).replace(/\s+\S*$/, '')}…` : line}`;
+};
+function usePane(a) {
+  return `<div id="thread"></div>
+    <form id="ask"><label for="box" id="box-label"></label><textarea id="box" rows="7" placeholder="${esc(example(a))}"></textarea>
+    <div class="row"><button class="go" id="run"></button><button type="button" id="stop">Stop</button>
+    <label class="filebtn" for="file">Add a text file<input id="file" type="file" accept=".txt,.md,.csv,.tsv,.json,.html,.css,.js,.ts,.py,.sql,.log,.xml,.yml,.yaml,.eml,.srt,.vtt,text/*"></label>
+    <button type="button" id="try">Fill in the sample</button><button type="button" id="again">Start over</button></div></form>
+    <p id="problem" class="note warn" role="alert"></p>
+    <p class="note" id="via"></p>${worksInChat(a) ? '' : '<p class="note">Here it can’t open your files or run commands, so it gives you the result to apply yourself. Install it in a coding tool for the full version.</p>'}`;
+}
+const answerHtml = (t) => `<div class="answer">${markdown(t.text)}${t.sources?.length ? `<p class="note">Sources</p><ul>${t.sources.filter((s) => /^https?:\/\//.test(s.url)).map((s) => `<li><a href="${esc(s.url)}" rel="nofollow noopener" target="_blank">${esc(s.title || s.url)}</a></li>`).join('')}</ul>` : ''}${t.truncated ? '<p class="note warn">The answer was cut off. Ask it to continue.</p>' : ''}</div>`;
+const aiName = () => (ai.type === 'claude' ? (MODELS.find(([id]) => id === ai.model)?.[1].split(' (')[0] ?? ai.model) : `${ai.model} at ${ai.url}`);
+
+/** Redraw the conversation without touching what the visitor is typing. */
+function paintChat(a) {
+  if (!$('thread')) return;
+  const c = chatOf(a.id);
+  const busy = c.live !== null;
+  const last = c.turns.findLastIndex((t) => t.role === 'assistant');
+  $('thread').innerHTML = c.turns.map((t, i) => (t.role === 'user'
+    ? `<details class="asked"${t.text.length < 400 ? ' open' : ''}><summary>You asked</summary><pre>${esc(t.text)}</pre></details>`
+    : `${answerHtml(t)}${i === last && !busy ? '<div class="row gap"><button data-copy="answer">Copy answer</button><button id="save">Download</button></div>' : ''}`)).join('')
+    + (busy ? `<div class="answer" aria-busy="true"><div id="live">${c.live ? markdown(c.live) : '<p class="muted">Working on it…</p>'}</div></div>` : '');
+  if (last >= 0) copyText.answer = c.turns[last].text;
+  $('box-label').textContent = c.turns.length ? 'Ask for changes, or answer its questions' : 'What do you need? Type it, or paste your material';
+  if ($('box').value !== c.draft) $('box').value = c.draft;
+  $('box').rows = c.turns.length ? 3 : 7;
+  $('run').textContent = busy ? 'Working…' : c.turns.length ? 'Send' : 'Run agent';
+  $('run').disabled = busy;
+  $('stop').hidden = !busy;
+  $('try').hidden = busy || c.turns.length > 0;
+  $('again').hidden = busy || !c.turns.length;
+  $('problem').hidden = !c.error;
+  $('problem').textContent = c.error;
+  $('via').innerHTML = host === undefined ? 'Connecting…' : host ? `Runs with your own Claude account and counts toward its usage.${a.access.includes('web') ? ' It may search the web, so leave out private details.' : ''}`
+    : ai ? `Runs with ${esc(aiName())}, straight from your browser. <button type="button" id="connect" class="link">Change AI</button>` : 'Needs an AI to run: your Claude key, or a free model on your computer. <button type="button" id="connect" class="link">Connect an AI</button>';
+}
+
+async function run(a) {
+  const c = chatOf(a.id);
+  const text = c.draft.trim();
+  if (c.live !== null) return;
+  if (!text) { c.error = 'Type or paste something first, or fill in the sample.'; paintChat(a); return; }
+  c.live = '';
+  c.error = '';
+  const abort = new AbortController();
+  c.abort = abort;
+  c.turns.push({ role: 'user', text });
+  c.draft = '';
+  paintChat(a);
+  if (!(await hostReady) && !ai) {
+    c.turns.pop(); c.draft = text; c.live = null; paintChat(a); openConnect(); return;
+  }
+  let frame = 0;
+  try {
+    const out = await runAgent(ai, {
+      system: systemFor(a), turns: c.turns, web: a.access.includes('web'), signal: abort.signal,
+      onText(t) {
+        c.live = t;
+        // Redraw at most once a frame, and only if this agent is still on screen.
+        frame ||= requestAnimationFrame(() => { frame = 0; if (c.live !== null && current === a && $('live')) $('live').innerHTML = markdown(c.live); });
+      },
+    });
+    if (abort.signal.aborted) throw new DOMException('Stopped', 'AbortError');
+    c.turns.push({ role: 'assistant', ...out });
+  } catch (e) {
+    // Put the request back so nothing typed is lost.
+    c.turns.pop();
+    c.draft = c.draft ? `${text}\n\n${c.draft}` : text;
+    c.error = abort.signal.aborted ? 'Stopped. Your text is still here.' : e instanceof RunError ? e.message : 'Something went wrong. Your text is still here, so you can try again.';
+    if (!abort.signal.aborted && !(e instanceof RunError)) console.error(e);
+  }
+  c.live = null;
+  if (current === a) paintChat(a);
+}
+
+function openConnect() {
+  const cfg = ai ?? { type: 'claude', model: MODELS[0][0] };
+  const local = cfg.type === 'compatible';
+  $('connect-ai').innerHTML = `<form id="ai-form"><h2 id="a-title">Connect an AI</h2>
+    <fieldset><legend class="sr">Which AI</legend><label class="check"><input type="radio" name="type" value="claude"${local ? '' : ' checked'}> Claude, with an API key</label>
+    <label class="check"><input type="radio" name="type" value="compatible"${local ? ' checked' : ''}> Another service, or a free model on your computer</label></fieldset>
+    <div data-for="claude"${local ? ' hidden' : ''}><label for="ai-key">Claude API key</label><input id="ai-key" type="password" autocomplete="off" value="${local ? '' : esc(cfg.key ?? '')}">
+      <p class="note">Get one at <a href="https://platform.claude.com" target="_blank" rel="noopener">platform.claude.com</a>. Claude bills you for what you use.</p>
+      <label for="ai-model">Model</label><select id="ai-model">${MODELS.map(([id, l]) => `<option value="${id}"${id === cfg.model ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select></div>
+    <div data-for="compatible"${local ? '' : ' hidden'}><label for="ai-url">Address</label><input id="ai-url" value="${esc(local ? cfg.url : 'http://localhost:11434/v1')}">
+      <label for="ai-name">Model name</label><input id="ai-name" value="${esc(local ? cfg.model : '')}" placeholder="The name of a model you have installed">
+      <label for="ai-key2">Key, if it needs one</label><input id="ai-key2" type="password" autocomplete="off" value="${esc(local ? cfg.key ?? '' : '')}">
+      <p class="note">The address shown is for <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>, which runs free models on your own computer. Set its OLLAMA_ORIGINS to this site’s address. Any service with an OpenAI-style API works too. Smaller models give weaker answers.</p></div>
+    <label class="check"><input id="ai-keep" type="checkbox"${store.get('ai', null) ? ' checked' : ''}> Remember on this device</label>
+    <p class="note">Your key goes only to the service you choose, never to Agentcrate. Don’t save it on a shared computer.</p>
+    <p id="ai-problem" class="note warn" role="alert" hidden></p>
+    <div class="row gap"><button class="go">Connect</button><button type="button" data-close>Cancel</button><button type="button" id="forget"${ai ? '' : ' hidden'}>Disconnect</button></div></form>`;
+  if (!$('connect-ai').open) $('connect-ai').showModal();
+}
+function saveConnection() {
+  const type = new FormData($('ai-form')).get('type');
+  const next = type === 'claude' ? { type, key: $('ai-key').value.trim(), model: $('ai-model').value } : { type, url: $('ai-url').value.trim(), model: $('ai-name').value.trim(), key: $('ai-key2').value.trim() };
+  const problem = type === 'claude' ? (next.key ? '' : 'Paste your Claude API key.')
+    : !next.model ? 'Enter the model name.' : !/^https:\/\/|^http:\/\/(localhost|127\.0\.0\.1)([:/]|$)/.test(next.url) ? 'Use an https address, or localhost for your own computer.' : '';
+  $('ai-problem').hidden = !problem;
+  $('ai-problem').textContent = problem;
+  if (problem) return;
+  ai = next;
+  if ($('ai-keep').checked) store.set('ai', ai); else store.drop('ai');
+  $('connect-ai').close();
+  if (current) paintChat(current);
+}
+
+async function addFile(a, file) {
+  const c = chatOf(a.id);
+  if (!file) return;
+  let text = '';
+  if (file.size <= 400_000) text = await file.text();
+  // NUL bytes mean it isn't text (PDF, Word, Excel, images).
+  c.error = file.size > 400_000 ? 'That file is over 400 KB. Paste the part that matters.' : text.includes('\0') || text.startsWith('%PDF') ? 'That isn’t a text file. Open it, copy the text and paste it here.' : '';
+  if (!c.error) c.draft = `${c.draft.trimEnd()}\n\n--- ${file.name} ---\n${text}`.trimStart();
+  if (current === a) paintChat(a);
+}
+async function download(a) {
+  const data = copyText.answer;
+  const filename = `${a.id}.md`;
+  const inClaude = await window.claude?.use?.('downloads');
+  if (inClaude) { try { await inClaude.save({ filename, data }); } catch { /* the viewer said no */ } return; }
+  const url = URL.createObjectURL(new Blob([data], { type: 'text/markdown' }));
+  Object.assign(document.createElement('a'), { href: url, download: filename }).click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+const addButton = (a) => `<button class="add" data-pick="${a.id}" aria-pressed="${picked.has(a.id)}" aria-label="${picked.has(a.id) ? 'Remove' : 'Add'} ${esc(a.title)}">${picked.has(a.id) ? 'Added' : 'Add'}</button>`;
+function render() {
+  const shown = searchAgents(agents, $('q').value, CATEGORIES).filter((a) => (!category || a.category === category) && (!$('chat').checked || worksInChat(a)));
+  $('heading').textContent = category ? CATEGORIES[category] : 'All agents';
+  $('count').textContent = `${shown.length} ${shown.length === 1 ? 'agent' : 'agents'}`;
+  for (const b of $('stall').children) b.setAttribute('aria-pressed', b.dataset.cat === category);
+  $('grid').innerHTML = shown.map((a) => `<li class="card"><h3><a href="#${a.id}">${esc(a.title)}</a></h3><p>${esc(a.summary)}</p><footer><span>${esc(CATEGORIES[a.category])}</span><b aria-hidden="true">Use it</b></footer></li>`).join('')
+    || '<li class="empty"><h3>Nothing matches yet</h3><p>Try fewer words, or clear the filters.</p><button id="clear">Show all agents</button></li>';
+}
+function renderBasket() {
+  const n = picked.size;
+  $('basket').hidden = !n;
+  $('basket').innerHTML = `<strong>${n} ${n === 1 ? 'agent' : 'agents'} in your crate</strong><button class="go" id="open-team">Get them</button>`;
+}
+
+const toolSelect = (id) => `<label class="row" for="${id}"><strong>Install in</strong><select id="${id}" data-tool>${Object.entries(TOOLS).map(([k, t]) => `<option value="${k}"${k === tool ? ' selected' : ''}>${esc(t.label)}</option>`).join('')}</select></label>`;
+const command = (ids) => `${config.command} add ${ids.join(' ')} --tool ${tool}`;
+const cmdRow = (ids) => `<div class="cmd"><code>${esc(command(ids))}</code><button data-copy="cmd">Copy command</button></div>${config.published ? '' : '<p class="note">Preview: this command starts working once Agentcrate is published. The copy buttons work today.</p>'}`;
+const chatPrompt = (a) => `Follow these instructions for the rest of this chat.\n\n${a.body}\nMy request comes next. If I haven't given you the material you need, ask me for it.`;
+
+let current = null;
+let tab = 'use';
+let copyText = {};
+function renderDetail() {
+  const a = current;
+  const t = TOOLS[tool];
+  const limits = t.limits(a);
+  copyText = { cmd: command([a.id]), chat: chatPrompt(a), file: t.render(a) };
+  const panes = {
+    use: () => usePane(a),
+    sample: () => `<h3>The request</h3>${markdown(a.sampleInput)}<hr><h3>What the agent returned</h3>${markdown(a.sampleOutput || 'No sample yet.')}`,
+    instructions: () => markdown(a.body),
+    install: () => `<p>Use this agent inside another AI tool, where it can work with your own files.</p>
+      <ul class="access" aria-label="What it can access once installed">${a.access.map((x) => `<li>${ACCESS[x].label}</li>`).join('')}</ul>
+      <div class="get"><div class="row">${toolSelect('tool-d')}</div>${cmdRow([a.id])}
+      <p class="note">Then: ${esc(t.use(a.id))}</p>${limits ? `<p class="note warn">${esc(limits)}</p>` : ''}
+      <div class="row gap">${addButton(a)}<span class="muted">Collect several and install them together</span></div></div>
+      <div class="row gap"><button data-copy="chat">Copy for any chat</button><span class="muted">Paste into ChatGPT, Claude, Gemini or similar</span></div>
+      <details><summary>See the file it installs</summary><p>Save as <code>${esc(t.path(a.id))}</code> in your project. <button data-copy="file">Copy file</button></p><pre class="file"><code>${esc(copyText.file)}</code></pre></details>`,
+  };
+  $('detail').innerHTML = `<div class="dhead"><h2 id="d-title">${esc(a.title)}</h2><button data-close>Close</button></div><div class="dbody">
+    <p class="lead">${esc(a.summary)}</p>
+    <div class="tabs" role="tablist">${[['use', 'Use it now'], ['sample', 'Sample'], ['instructions', 'Instructions'], ['install', 'Install']].map(([k, l]) => `<button role="tab" id="tab-${k}" data-tab="${k}" aria-selected="${k === tab}" aria-controls="pane">${l}</button>`).join('')}</div>
+    <div id="pane" role="tabpanel" aria-labelledby="tab-${tab}" class="md">${panes[tab]()}</div></div>`;
+  if (tab === 'use') paintChat(a);
+}
+function renderTeam() {
+  const list = [...picked].map((id) => byId.get(id));
+  copyText = { cmd: command([...picked]) };
+  const limits = list.map((a) => [a, TOOLS[tool].limits(a)]).filter(([, l]) => l);
+  $('team').innerHTML = `<div class="dhead"><h2 id="t-title">Your crate</h2><button data-close>Close</button></div><div class="dbody">
+    ${list.length ? `<ul class="picked">${list.map((a) => `<li><span><strong>${esc(a.title)}</strong><br><span class="muted">${accessLine(a)}</span></span>${addButton(a)}</li>`).join('')}</ul>
+    <div class="get"><div class="row">${toolSelect('tool-t')}</div>${cmdRow([...picked])}${limits.map(([a, l]) => `<p class="note warn"><strong>${esc(a.title)}.</strong> ${esc(l)}</p>`).join('')}</div>` : '<p class="lead">Your crate is empty.</p>'}</div>`;
+}
+const refreshDialogs = () => { if ($('detail').open) renderDetail(); if ($('team').open) renderTeam(); };
+
+function route() {
+  let id = '';
+  try { id = decodeURIComponent(location.hash.slice(1)); } catch { /* malformed hash */ }
+  current = byId.get(id) ?? null;
+  if (!current) { if ($('detail').open) $('detail').close(); return; }
+  tab = 'use';
+  renderDetail();
+  if (!$('detail').open) $('detail').showModal();
+  $('detail').scrollTop = 0;
+}
+
+async function copy(button) {
+  const label = button.textContent;
+  try { await navigator.clipboard.writeText(copyText[button.dataset.copy]); button.textContent = 'Copied'; } catch { button.textContent = 'Copy failed'; }
+  setTimeout(() => { button.textContent = label; }, 1600);
+}
+
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('button');
+  if (e.target.tagName === 'DIALOG') return e.target.close();
+  const link = e.target.closest('.card a');
+  // Re-opening the agent already in the address bar fires no hashchange.
+  if (link && link.hash === location.hash) route();
+  if (!b) return;
+  const d = b.dataset;
+  if (d.cat) { category = category === d.cat ? '' : d.cat; render(); $('heading').scrollIntoView({ block: 'start' }); }
+  else if (d.pick) {
+    picked.has(d.pick) ? picked.delete(d.pick) : picked.add(d.pick);
+    store.set('picked', [...picked]);
+    render(); renderBasket(); refreshDialogs();
+    document.querySelector(`dialog[open] [data-pick="${d.pick}"], dialog[open] [data-close]`)?.focus() ?? document.querySelector(`#grid [data-pick="${d.pick}"]`)?.focus();
+  } else if (d.tab) { tab = d.tab; renderDetail(); $(`tab-${tab}`).focus(); }
+  else if (d.copy) copy(b);
+  else if ('close' in d) b.closest('dialog').close();
+  else if (b.id === 'stop') chatOf(current.id).abort?.abort();
+  else if (b.id === 'try') { chatOf(current.id).draft = current.sampleInput.trim(); chatOf(current.id).error = ''; paintChat(current); }
+  else if (b.id === 'again') { chats.delete(current.id); paintChat(current); $('box').focus(); }
+  else if (b.id === 'save') download(current);
+  else if (b.id === 'connect') openConnect();
+  else if (b.id === 'forget') { ai = null; store.drop('ai'); $('connect-ai').close(); if (current) paintChat(current); }
+  else if (b.id === 'open-team') { renderTeam(); $('team').showModal(); }
+  else if (b.id === 'clear') { $('q').value = ''; $('chat').checked = false; category = ''; render(); $('q').focus(); }
+});
+document.addEventListener('submit', (e) => {
+  e.preventDefault();
+  if (e.target.id === 'ask') run(current);
+  if (e.target.id === 'ai-form') saveConnection();
+});
+document.addEventListener('input', (e) => { if (e.target.id === 'box') chatOf(current.id).draft = e.target.value; });
+document.addEventListener('keydown', (e) => { if (e.target.id === 'box' && e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); run(current); } });
+document.addEventListener('change', (e) => {
+  if (e.target.id === 'file') { addFile(current, e.target.files[0]); e.target.value = ''; return; }
+  if (e.target.name === 'type') { for (const d of document.querySelectorAll('[data-for]')) d.hidden = d.dataset.for !== e.target.value; return; }
+  if (!('tool' in e.target.dataset)) return;
+  tool = e.target.value;
+  store.set('tool', tool);
+  const id = e.target.id;
+  refreshDialogs();
+  $(id)?.focus();
+});
+$('detail').addEventListener('close', () => {
+  current = null;
+  try { history.replaceState(null, '', location.pathname + location.search); } catch { /* some embedded frames refuse; harmless */ }
+});
+$('q').addEventListener('input', render);
+$('chat').addEventListener('change', render);
+addEventListener('hashchange', route);
+if (/^https:\/\//.test(config.repo)) $('repo').innerHTML = `<a href="${esc(config.repo)}">Source code and how to add an agent</a>`;
+
+// Inside Claude, a republished page reloads: carry typed text and answers over. Never the key.
+window.claude?.hot?.snapshot?.(() => ({ chats: [...chats].map(([id, c]) => [id, { draft: c.live === null ? c.draft : c.turns.at(-1).text, turns: c.live === null ? c.turns : c.turns.slice(0, -1) }]) }));
+const start = (saved) => {
+  for (const [id, c] of saved?.chats ?? []) if (byId.has(id)) Object.assign(chatOf(id), c);
+  render(); renderBasket(); route();
+};
+if (window.claude?.hot?.ready) window.claude.hot.ready(start); else start(window.claude?.hot?.data);

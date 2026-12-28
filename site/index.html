@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agentcrate</title>
+<meta name="claude:search" content="An open-source shop of ready-made AI agents you use right on the page. Browse by job, type or paste what you need and get finished work back, ask for changes, or install the agent in a coding tool. Looks like a market stall of labelled fruit crates on marigold. Similar to an all-in-one online toolbox or prompt library.">
+<meta name="description" content="An open-source shop of ready-made AI agents. Browse by job, see a real sample, install or copy.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;600;700&display=swap">
+<style>/*__STYLE__*/</style>
+</head>
+<body>
+<header class="band hero">
+  <div class="wrap">
+    <div class="pitch">
+      <p class="brand">Agentcrate</p>
+      <h1>Pick an agent. Put it to work.</h1>
+      <p>__COUNT__ ready-made AI agents you can use right here. Say what you need, paste your material, and get finished work back.</p>
+      <label class="search"><span class="sr">Search agents</span><input id="q" type="search" placeholder="I need to… clean a spreadsheet" autocomplete="off"></label>
+    </div>
+    <nav id="stall" class="stall" aria-label="Browse by job"></nav>
+  </div>
+</header>
+<main class="band">
+  <div class="wrap">
+    <div class="bar">
+      <h2 id="heading">All agents</h2>
+      <label class="check"><input id="chat" type="checkbox"> Works from pasted text</label>
+    </div>
+    <p id="count" role="status" class="muted"></p>
+    <ul id="grid" class="grid"></ul>
+  </div>
+</main>
+<section class="band how">
+  <div class="wrap">
+    <h2>What you can check before you trust one</h2>
+    <div class="three">
+      <div><h3>What it can touch</h3><p>On this page an agent sees only what you type or paste. If you install it elsewhere, its access is listed in plain words, and you’re told when your tool can’t enforce it.</p></div>
+      <div><h3>What it really produces</h3><p>Each agent comes with a sample request and the answer an AI gave when following it. It’s a single run, so treat it as an example, not a benchmark.</p></div>
+      <div><h3>Every word of its instructions</h3><p>Agents are plain text, with no scripts and no hidden parts. Automated checks look for common tricks, but they can’t prove an agent is safe, so have a read.</p></div>
+    </div>
+  </div>
+</section>
+<footer class="band"><div class="wrap"><p>Agentcrate is open source under the MIT license. Agents can make mistakes, so check important work.</p><p id="repo"></p></div></footer>
+
+<div id="basket" class="basket" hidden></div>
+<dialog id="detail" aria-labelledby="d-title"></dialog>
+<dialog id="connect-ai" class="small" aria-labelledby="a-title"></dialog>
+<dialog id="team" aria-labelledby="t-title"></dialog>
+
+<script type="application/json" id="data">__DATA__</script>
+<script type="application/json" id="config">__CONFIG__</script>
+<script type="module">
+/*__MODULES__*/
+/*__APP__*/
+</script>
+</body>
+</html>

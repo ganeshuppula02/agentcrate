@@ -1,0 +1,19 @@
+{
+  "name": "agentcrate",
+  "version": "0.1.0",
+  "description": "An open-source shop of ready-made AI agents. Use them on the web page, or install them in the AI tool you already have.",
+  "type": "module",
+  "bin": { "agentcrate": "bin/agentcrate.js" },
+  "files": ["bin", "src", "agents"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "validate": "node src/validate-cli.js",
+    "test": "node --test test/*.test.js",
+    "test:browser": "npm run build && node test/browser/run.mjs",
+    "build": "node src/build-site.js",
+    "dev": "npm run build && node src/serve.js"
+  },
+  "keywords": ["ai", "agents", "subagents", "claude-code", "codex", "cursor", "copilot", "gemini", "opencode"],
+  "repository": "github:ganeshuppula02/agentcrate",
+  "license": "MIT"
+}

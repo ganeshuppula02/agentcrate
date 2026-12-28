@@ -1,0 +1,3 @@
+Need this to sound friendly but firm. It's a whatsapp to my housemate Dev. He's a mate and I've got to live with him till July, but I've asked twice already and I'm done chasing. Don't make it wishy washy.
+
+"Dev this is getting ridiculous. You STILL haven't paid me for the bills and I'm not a bank. It's 46.80 for electric, 31 for internet and 27.50 for the water, so 115.30 in total. I've covered you since October. I need it by Friday 8 January because my own rent goes out on the 9th and I'll go overdrawn. If it's not there by then I'm taking the internet out of my name and you can sort it yourself. Also you left the back door unlocked AGAIN on Sunday, which is honestly just thick. Lock it."
