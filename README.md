@@ -4,7 +4,7 @@ An open-source shop of ready-made AI agents that you use right on the page. Pick
 need done, type or paste what you have, and get finished work back. Then ask for changes, copy the
 answer or download it.
 
-There are 199 agents in 12 categories: engineering, writing, marketing, research, data, operations,
+There are 200 agents in 12 categories: engineering, writing, marketing, research, data, operations,
 design, learning and personal, jobs, money, home, and teaching.
 
 ## Use an agent in the AI you already have

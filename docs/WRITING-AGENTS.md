@@ -55,7 +55,7 @@ told about the traps, then followed each `agent.md` and saved the answer. Keep i
 - Each session ran several agents in a row, so they were not fully isolated from each other.
 - **First 48 agents:** some runs used a script to check arithmetic or colour contrast for agents that don't
   have `shell`. About 20 agents got small wording fixes afterwards, and those samples were not rerun.
-- **Other 151 agents:** answers were written without tools, then checked by script. If an answer was wrong or
+- **Other 152 agents:** answers were written without tools, then checked by script. If an answer was wrong or
   clumsy, the tester fixed the agent and ran it again, so you see the final run, not always the first.
 - Many websites were blocked, so several research answers rest on search extracts. They say where.
 - Nobody compared the results with using no agent. That test would be a valuable contribution.
