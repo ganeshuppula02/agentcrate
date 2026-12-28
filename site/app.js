@@ -18,21 +18,59 @@ const accessLine = (a) => a.access.map((x) => ACCESS[x].short).join(', ').replac
 // Everything runs on the page, but agents that edit files or run commands do more when installed.
 const worksInChat = (a) => !a.access.includes('edit') && !a.access.includes('shell');
 
-// Each crate is the same wooden box with different produce.
-const GOODS = {
-  engineering: ['#e4002b', '#b00020'], writing: ['#ff8a1f', '#d96a00'], marketing: ['#e83e8c', '#b81f66'], research: ['#5b3aa6', '#40257c'],
-  data: ['#4fa83d', '#357a28'], operations: ['#ffd94a', '#dcae10'], design: ['#ff6f59', '#cf4531'], personal: ['#9ccc3c', '#74a01e'],
-  career: ['#2f7fe0', '#1c5bac'], money: ['#12a594', '#0b7568'], home: ['#c2572b', '#92391a'], teaching: ['#b04fc4', '#83339a'],
+const ICONS = {
+  engineering: '<path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/>',
+  writing: '<path d="M4 20l1-4.5L16 4.5l3.5 3.5L8.5 19zM13.5 7l3.5 3.5"/>',
+  marketing: '<path d="M4 10v4h3l9 4.5v-13L7 10zM19 9.5a3.5 3.5 0 0 1 0 5M8 14l1 5.5h2.5l-1-4"/>',
+  research: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/>',
+  data: '<path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/>',
+  operations: '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4M9 15l2 2 4-4"/>',
+  design: '<path d="M12 3l9 5-9 5-9-5zM3 12.5l9 5 9-5M3 16.5l9 5 9-5"/>',
+  personal: '<path d="M12 7c-2-2-5-2.5-9-2.5V18c4 0 7 .5 9 2.5 2-2 5-2.5 9-2.5V4.5c-4 0-7 .5-9 2.5zM12 7v13"/>',
+  career: '<rect x="3" y="7.5" width="18" height="12" rx="2"/><path d="M8.5 7.5V5a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v2.5M3 12.5h18"/>',
+  money: '<path d="M4 7h15a1.5 1.5 0 0 1 1.5 1.5v10A1.5 1.5 0 0 1 19 20H5.5A2.5 2.5 0 0 1 3 17.5V6.5A2.5 2.5 0 0 1 5.5 4H17v3"/><circle cx="16.5" cy="13.5" r="1.2"/>',
+  home: '<path d="M3.5 11.5L12 4l8.5 7.5M6 9.5V20h12V9.5M10 20v-5.5h4V20"/>',
+  teaching: '<path d="M2 9.5L12 5l10 4.5L12 14zM6.5 11.8V16c1.5 1.5 3.3 2 5.5 2s4-.5 5.5-2v-4.2M22 9.5V15"/>',
 };
-function crate(key, label, n) {
-  const [c, d] = GOODS[key];
-  const fruit = [[26, 34], [58, 26], [92, 29], [124, 34], [42, 46], [76, 43], [108, 46]].map(([x, y]) =>
-    `<circle cx="${x}" cy="${y}" r="18" fill="${d}"/><circle cx="${x - 1.5}" cy="${y - 2}" r="15.5" fill="${c}"/><ellipse cx="${x - 7}" cy="${y - 9}" rx="4" ry="2.6" fill="#fff" opacity=".55"/><path d="M${x} ${y - 14}q1-6 6-8" stroke="#4a3a1c" stroke-width="2.4" fill="none"/>`).join('');
-  const slats = [48, 81, 114].map((y) => `<rect x="2" y="${y}" width="146" height="29" rx="2" fill="var(--wood)"/><rect x="2" y="${y}" width="146" height="3" fill="var(--wood-hi)"/><rect x="2" y="${y + 26}" width="146" height="3" fill="var(--wood-lo)"/>`).join('');
-  const posts = [2, 136].map((x) => `<rect x="${x}" y="44" width="12" height="102" fill="var(--wood-lo)"/><circle cx="${x + 6}" cy="62" r="1.8" fill="#0006"/><circle cx="${x + 6}" cy="128" r="1.8" fill="#0006"/>`).join('');
-  return `<button class="crate" id="c-${key}" data-cat="${key}" aria-pressed="false"><svg viewBox="0 0 150 148" aria-hidden="true"><g class="goods">${fruit}</g><rect x="8" y="50" width="134" height="92" fill="var(--wood-lo)"/>${slats}${posts}</svg><span class="label"><b>${esc(label)}</b><small>${n} agents</small></span></button>`;
+const icon = (key) => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${ICONS[key]}</svg>`;
+
+// Chips fill the board in alternating columns, so each one has a clear run to the core.
+const SPOTS = [[1, 1], [2, 2], [3, 1], [4, 2], [5, 1], [6, 2], [1, 5], [2, 4], [3, 5], [4, 4], [5, 5], [6, 4]];
+$('board').innerHTML = `<svg aria-hidden="true"></svg><button class="core" data-cat="" aria-label="Show all ${agents.length} agents"><strong>${agents.length}</strong><span>AI agents</span></button>`
+  + Object.entries(CATEGORIES).map(([k, label], i) => `<button class="chip" data-cat="${k}" aria-pressed="false" style="grid-area:${SPOTS[i][0]}/${SPOTS[i][1]}/span 2/auto"><i>${icon(k)}</i><span><b>${esc(label)}</b><small>${agents.filter((a) => a.category === k).length} agents</small></span></button>`).join('');
+
+/** Measure the chips and wire each to the core with straight runs and 45° bends. */
+function drawWires() {
+  const board = $('board').getBoundingClientRect();
+  const at = (el) => { const r = el.getBoundingClientRect(); return { l: r.left - board.left, r: r.right - board.left, y: r.top - board.top + r.height / 2, b: r.bottom - board.top }; };
+  const core = at(document.querySelector('.core'));
+  const mid = (core.l + core.r) / 2;
+  const chips = [...document.querySelectorAll('.chip')];
+  const narrow = at(chips[0]).y > core.b;
+  const count = { l: 0, r: 0 };
+  $('board').firstElementChild.innerHTML = chips.map((el, i) => {
+    const c = at(el);
+    const left = (c.l + c.r) / 2 < mid;
+    const n = count[left ? 'l' : 'r']++; // 0 to 5 on each side
+    const s = left ? -1 : 1;
+    const from = left ? c.r : c.l;
+    let d;
+    if (narrow) {
+      const x = mid + s * (2 + (5 - n) * 2.4);
+      d = `M${from} ${c.y}H${x + s * 5}L${x} ${c.y - 5}V${core.b}`;
+    } else {
+      const y = core.y + (n - 2.5) * 21;
+      const edge = left ? core.l : core.r;
+      const bend = edge + s * 24;
+      d = `M${from} ${c.y}H${bend + s * Math.abs(c.y - y)}L${bend} ${y}H${edge}`;
+    }
+    const delay = `style="animation-delay:${-((i * 7) % 12) * 0.42}s"`;
+    return `<g data-wire="${el.dataset.cat}"${category === el.dataset.cat ? ' class="lit"' : ''}><path class="wire" d="${d}"/><path class="pulse halo" pathLength="100" d="${d}" ${delay}/><path class="pulse" pathLength="100" d="${d}" ${delay}/></g>`;
+  }).join('');
 }
-$('stall').innerHTML = Object.entries(CATEGORIES).map(([k, label]) => crate(k, label, agents.filter((a) => a.category === k).length)).join('');
+const wires = new ResizeObserver(drawWires);
+wires.observe($('board'));
+document.fonts?.ready.then(drawWires);
 
 // ---- Use it now ----
 const chats = new Map(); // agent id -> { draft, turns, live, error, abort }
@@ -178,8 +216,9 @@ function render() {
   const shown = searchAgents(agents, $('q').value, CATEGORIES).filter((a) => (!category || a.category === category) && (!$('chat').checked || worksInChat(a)));
   $('heading').textContent = category ? CATEGORIES[category] : 'All agents';
   $('count').textContent = `${shown.length} ${shown.length === 1 ? 'agent' : 'agents'}`;
-  for (const b of $('stall').children) b.setAttribute('aria-pressed', b.dataset.cat === category);
-  $('grid').innerHTML = shown.map((a) => `<li class="card"><h3><a href="#${a.id}">${esc(a.title)}</a></h3><p>${esc(a.summary)}</p><footer><span>${esc(CATEGORIES[a.category])}</span><b aria-hidden="true">Use it</b></footer></li>`).join('')
+  for (const b of document.querySelectorAll('.chip')) b.setAttribute('aria-pressed', b.dataset.cat === category);
+  for (const w of document.querySelectorAll('[data-wire]')) w.classList.toggle('lit', w.dataset.wire === category);
+  $('grid').innerHTML = shown.map((a) => `<li class="card"><h3><a href="#${a.id}">${esc(a.title)}</a></h3><p>${esc(a.summary)}</p><footer><span>${icon(a.category)}${esc(CATEGORIES[a.category])}</span><b aria-hidden="true">Use it</b></footer></li>`).join('')
     || '<li class="empty"><h3>Nothing matches yet</h3><p>Try fewer words, or clear the filters.</p><button id="clear">Show all agents</button></li>';
 }
 function renderBasket() {
@@ -249,12 +288,15 @@ async function copy(button) {
 document.addEventListener('click', (e) => {
   const b = e.target.closest('button');
   if (e.target.tagName === 'DIALOG') return e.target.close();
+  const jump = e.target.closest('[data-jump]');
+  // The address after # names an agent, so page links scroll without changing it.
+  if (jump) { e.preventDefault(); $(jump.dataset.jump).scrollIntoView({ block: 'start' }); return; }
   const link = e.target.closest('.card a');
   // Re-opening the agent already in the address bar fires no hashchange.
   if (link && link.hash === location.hash) route();
   if (!b) return;
   const d = b.dataset;
-  if (d.cat) { category = category === d.cat ? '' : d.cat; render(); $('heading').scrollIntoView({ block: 'start' }); }
+  if ('cat' in d) { category = category === d.cat ? '' : d.cat; render(); $('heading').scrollIntoView({ block: 'start' }); }
   else if (d.pick) {
     picked.has(d.pick) ? picked.delete(d.pick) : picked.add(d.pick);
     store.set('picked', [...picked]);
@@ -296,7 +338,7 @@ $('detail').addEventListener('close', () => {
 $('q').addEventListener('input', render);
 $('chat').addEventListener('change', render);
 addEventListener('hashchange', route);
-if (/^https:\/\//.test(config.repo)) $('repo').innerHTML = `<a href="${esc(config.repo)}">Source code and how to add an agent</a>`;
+if (/^https:\/\//.test(config.repo)) $('repo').innerHTML = `<a href="${esc(config.repo)}">Source code and how to add an agent</a>`, $('repo-top').innerHTML = `<a href="${esc(config.repo)}">Source code</a>`;
 
 // Inside Claude, a republished page reloads: carry typed text and answers over. Never the key.
 window.claude?.hot?.snapshot?.(() => ({ chats: [...chats].map(([id, c]) => [id, { draft: c.live === null ? c.draft : c.turns.at(-1).text, turns: c.live === null ? c.turns : c.turns.slice(0, -1) }]) }));

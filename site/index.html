@@ -4,21 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Agentcrate</title>
-<meta name="claude:search" content="An open-source shop of ready-made AI agents you use right on the page. Browse by job, type or paste what you need and get finished work back, ask for changes, or install the agent in a coding tool. Looks like a market stall of labelled fruit crates on marigold. Similar to an all-in-one online toolbox or prompt library.">
+<meta name="claude:search" content="An open-source shop of ready-made AI agents you use right on the page. Browse by job, type or paste what you need and get finished work back, ask for changes, or install the agent in a coding tool. Dark page lit by an orange glow, with category chips wired to a central chip like a circuit board. Similar to an all-in-one online toolbox or prompt library.">
 <meta name="description" content="An open-source shop of ready-made AI agents. Browse by job, see a real sample, install or copy.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
 <style>/*__STYLE__*/</style>
 </head>
 <body>
 <header class="band hero">
   <div class="wrap">
+    <div class="top">
+      <p class="brand"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.5 24.5 8v12L14 25.5 3.5 20V8z"/><path d="M3.5 8 14 13.5 24.5 8M14 13.5v12M8.7 5.3l10.6 5.5"/></svg>Agentcrate</p>
+      <nav aria-label="Page"><a href="#checks" data-jump="checks">How to check an agent</a><span id="repo-top"></span><a class="cta" href="#heading" data-jump="heading">Browse agents</a></nav>
+    </div>
     <div class="pitch">
-      <p class="brand">Agentcrate</p>
       <h1>Pick an agent. Put it to work.</h1>
       <p>__COUNT__ ready-made AI agents you can use right here. Say what you need, paste your material, and get finished work back.</p>
       <label class="search"><span class="sr">Search agents</span><input id="q" type="search" placeholder="I need to… clean a spreadsheet" autocomplete="off"></label>
     </div>
-    <nav id="stall" class="stall" aria-label="Browse by job"></nav>
+    <nav id="board" class="board" aria-label="Browse by job"></nav>
   </div>
 </header>
 <main class="band">
@@ -33,11 +36,11 @@
 </main>
 <section class="band how">
   <div class="wrap">
-    <h2>What you can check before you trust one</h2>
+    <h2 id="checks">What you can check before you trust one</h2>
     <div class="three">
-      <div><h3>What it can touch</h3><p>On this page an agent sees only what you type or paste. If you install it elsewhere, its access is listed in plain words, and you’re told when your tool can’t enforce it.</p></div>
-      <div><h3>What it really produces</h3><p>Each agent comes with a sample request and the answer an AI gave when following it. It’s a single run, so treat it as an example, not a benchmark.</p></div>
-      <div><h3>Every word of its instructions</h3><p>Agents are plain text, with no scripts and no hidden parts. Automated checks look for common tricks, but they can’t prove an agent is safe, so have a read.</p></div>
+      <div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5M12 14.5v2"/></svg><h3>What it can touch</h3><p>On this page an agent sees only what you type or paste. If you install it elsewhere, its access is listed in plain words, and you’re told when your tool can’t enforce it.</p></div>
+      <div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 13l2 2 4-4"/></svg><h3>What it really produces</h3><p>Each agent comes with a sample request and the answer an AI gave when following it. It’s a single run, so treat it as an example, not a benchmark.</p></div>
+      <div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></svg><h3>Every word of its instructions</h3><p>Agents are plain text, with no scripts and no hidden parts. Automated checks look for common tricks, but they can’t prove an agent is safe, so have a read.</p></div>
     </div>
   </div>
 </section>
