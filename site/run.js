@@ -8,7 +8,38 @@ export const MODELS = [
   ['claude-haiku-5-5', 'Claude Haiku 5.5 (cheapest)'],
 ];
 
+// Services a visitor can connect. All but Claude speak the common /chat/completions format.
+export const PROVIDERS = {
+  openrouter: { label: 'OpenRouter: hundreds of models, some free', url: 'https://openrouter.ai/api/v1', keys: 'https://openrouter.ai/keys', fallback: 'openrouter/free', openList: true, note: 'One key for GPT, Gemini, Claude, Grok, DeepSeek, Llama, Mistral and more. Leave the model empty to use a free one.' },
+  openai: { label: 'OpenAI (GPT)', url: 'https://api.openai.com/v1', keys: 'https://platform.openai.com/api-keys' },
+  gemini: { label: 'Google Gemini', url: 'https://generativelanguage.googleapis.com/v1beta/openai', keys: 'https://aistudio.google.com/apikey' },
+  claude: { label: 'Claude', keys: 'https://platform.claude.com' },
+  xai: { label: 'xAI (Grok)', url: 'https://api.x.ai/v1', keys: 'https://console.x.ai' },
+  deepseek: { label: 'DeepSeek', url: 'https://api.deepseek.com', keys: 'https://platform.deepseek.com/api_keys' },
+  groq: { label: 'Groq (fast open models)', url: 'https://api.groq.com/openai/v1', keys: 'https://console.groq.com/keys' },
+  ollama: { label: 'Ollama: free, on your computer', url: 'http://localhost:11434/v1', local: true, note: 'Install Ollama, download a model, and set its OLLAMA_ORIGINS to this site’s address. Smaller models give weaker answers.' },
+  lmstudio: { label: 'LM Studio: free, on your computer', url: 'http://localhost:1234/v1', local: true, note: 'Load a model, start its local server and turn on CORS in the server settings.' },
+  other: { label: 'Another service', url: '', local: true, custom: true, note: 'Any service with an OpenAI-style API.' },
+};
+
 export class RunError extends Error {}
+
+const unreachable = (cfg) => new RunError((PROVIDERS[cfg.provider] ?? PROVIDERS.other).local
+  ? `Couldn’t reach ${cfg.url}. Check that it’s running and allows requests from this site.`
+  : 'Couldn’t reach this service. It may not accept requests from websites. The same models are usually on OpenRouter, or use Copy link and paste it into the AI’s own app.');
+
+/** The models a service offers right now, or [] when it doesn't say. */
+export async function listModels(cfg) {
+  if (cfg.type === 'claude') return MODELS.map(([id]) => id);
+  let res;
+  try { res = await fetch(`${cfg.url.replace(/\/+$/, '')}/models`, { headers: cfg.key ? { authorization: `Bearer ${cfg.key}` } : {}, signal: AbortSignal.timeout(15000) }); } catch { throw unreachable(cfg); }
+  if (res.status === 401 || res.status === 403 || (res.status === 400 && cfg.key)) throw new RunError('The service didn’t accept that key.');
+  if (!res.ok) return [];
+  const { data } = await res.json().catch(() => ({}));
+  if (!Array.isArray(data)) return [];
+  return data.map((m) => String(m?.id ?? '').replace(/^models\//, ''))
+    .filter((id) => id && !/embed|whisper|tts|moderation|dall-e|image|imagen|veo|audio|realtime|transcri|guard|sora|aqa/i.test(id)).sort();
+}
 
 // 1. Inside Claude: the viewer's own account, nothing to set up.
 export const hostReady = (async () => { try { return (await window.claude?.use?.('sample')) ?? null; } catch { return null; } })();
@@ -68,7 +99,7 @@ async function runClaude(cfg, { system, turns, web, signal, onText }) {
   }
 }
 
-// 3. Anything that speaks the common /chat/completions format: Ollama, LM Studio, OpenRouter and others.
+// 3. Anything that speaks the common /chat/completions format: OpenAI, Gemini, OpenRouter, Ollama and others.
 async function runCompatible(cfg, { system, turns, signal, onText }) {
   let res;
   try {
@@ -80,8 +111,10 @@ async function runCompatible(cfg, { system, turns, signal, onText }) {
     });
   } catch (e) {
     if (signal.aborted) throw e;
-    throw new RunError(`Couldn’t reach ${cfg.url}. Check that it’s running and allows requests from this site.`);
+    throw unreachable(cfg);
   }
+  if (res.status === 401 || res.status === 403) throw new RunError('The service didn’t accept that key. Check it under Change AI.');
+  if (res.status === 429) throw new RunError('The service says you’ve reached a limit or run out of credit. Wait a little, or pick another model under Change AI.');
   if (!res.ok) throw new RunError(`The AI service returned error ${res.status}: ${(await res.text()).slice(0, 200)}`);
   const reader = res.body.pipeThrough(new TextDecoderStream()).getReader();
   let text = '';

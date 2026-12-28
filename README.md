@@ -7,16 +7,27 @@ answer or download it.
 There are 120 agents in 12 categories: engineering, writing, marketing, research, data, operations,
 design, learning and personal, jobs, money, home, and teaching.
 
+## Use an agent in the AI you already have
+
+Every agent has its own link, such as
+<https://ganeshuppula02.github.io/agentcrate/ai/scam-checker.txt>. Press **Copy link** and paste it into
+ChatGPT, Gemini, Claude, Grok or any other AI that can open links, and it works as that agent for the rest
+of the chat. If yours can't open links, use **Copy the full text**.
+
 ## How agents run on the website
 
 Agents need an AI to run, so visitors connect their own. There is no Agentcrate server or account.
 
-| Where the site is open | What runs the agent |
+| Choice | What you need |
 |---|---|
-| As a Claude artifact | The visitor's own Claude account. Nothing to set up |
-| Anywhere else | A Claude API key, sent straight from the browser to Anthropic |
-| Anywhere else, free | A model on the visitor's computer, through [Ollama](https://ollama.com) or LM Studio |
-| Anywhere else | Any service with an OpenAI-style API |
+| OpenRouter | One key for hundreds of models from many companies, including free ones |
+| OpenAI, Google Gemini, Claude, xAI, DeepSeek, Groq | A key from that company |
+| Ollama, LM Studio | A free model on your own computer |
+| Another service | Any OpenAI-style API |
+
+The page asks each service for its current list of models. A service can refuse requests from websites; the
+page then says so and suggests OpenRouter. Opened as a Claude artifact, the site uses the viewer's own
+Claude account instead.
 
 Keys stay in the page and are forgotten when it closes, unless the visitor ticks "Remember on this device".
 On the page, agents see only what is typed or pasted. They can't open files or run commands.
@@ -46,7 +57,7 @@ This runs straight from GitHub and needs Node.js 20 or newer and git. The packag
 When a limit can't be enforced, the installer and the website say so, and the limit is written into
 the agent's instructions instead. File formats and sources are in [docs/FORMATS.md](docs/FORMATS.md).
 
-No tool? Use **Copy for any chat** on the website, or `agentcrate copy <id>`.
+No tool? Use **Copy link** on the website and paste it into ChatGPT, Gemini, Claude or any other AI, or run `agentcrate copy <id>`.
 
 ## Commands
 
@@ -85,6 +96,7 @@ npm run test:browser   # needs Playwright
 | `agents/<id>/` | The catalog: `agent.md`, `sample-input.md`, `sample-output.md` |
 | `src/tools.js` | Turns one agent into each tool's file format |
 | `src/validate.js` | Quality and security checks |
+| `src/link.js` | The text behind each agent's link |
 | `site/run.js` | Runs agents on the page |
 | `site/` | Website source. `npm run build` writes `dist/` |
 

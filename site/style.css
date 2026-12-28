@@ -56,6 +56,7 @@ background:linear-gradient(155deg,#3a2e28,#120e0c 65%);box-shadow:inset 0 1px #f
 .card:hover{border-color:var(--hot)}
 .card h3 a{color:inherit;text-decoration:none}.card h3 a::after{content:"";position:absolute;inset:0;border-radius:18px}
 .card p{flex:1;color:#cfc5be}.card footer{display:flex;gap:10px;align-items:center;justify-content:space-between}
+.card footer button{position:relative;z-index:1;margin-left:auto;padding:6px 10px;border:0;background:none;color:var(--glow);font-size:15px;white-space:nowrap}.card footer button:hover{text-decoration:underline}
 .card footer span{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);line-height:1.35}.card footer .ico{flex:none;width:18px;height:18px;color:var(--glow)}
 .card footer b{flex:none;padding:7px 15px;border:1px solid var(--edge);border-radius:10px;font-weight:600}.card:hover footer b{background:var(--hot);border-color:var(--hot);color:var(--on-hot)}
 button[aria-pressed=true].add{background:var(--ink);color:var(--bg)}
@@ -68,9 +69,9 @@ footer.band{border-top:1px solid var(--line);color:var(--muted);padding-block:28
 dialog{width:min(920px,100vw);max-width:100vw;height:100dvh;max-height:100dvh;margin:0 0 0 auto;padding:0;border:0;background:var(--bg);color:var(--ink);overscroll-behavior:contain}
 dialog.small{width:min(560px,calc(100vw - 24px));height:fit-content;max-height:calc(100dvh - 24px);margin:auto;border:1px solid var(--edge);border-radius:20px;padding:24px;background:var(--card)}
 dialog::backdrop{background:#000b}
-#ai-form fieldset{border:0;padding:0;margin:12px 0}#ai-form label:not(.check){display:block;font-weight:600;margin:14px 0 6px}
+#ai-form>select,#ai-form select{width:100%}#ai-form label:not(.check){display:block;font-weight:600;margin:14px 0 6px}
 #ai-form input:not([type=radio],[type=checkbox]),textarea{width:100%;min-height:46px;padding:12px 16px;border:1px solid var(--edge);border-radius:14px;background:var(--card);color:var(--ink);font:inherit}
-#ai-form input:not([type=radio],[type=checkbox]){background:var(--bg)}#ai-form input[type=radio]{accent-color:var(--hot)}
+#ai-form input:not([type=radio],[type=checkbox]){background:var(--bg)}
 textarea{resize:vertical;display:block;margin:8px 0 12px;line-height:1.5}textarea:focus{border-color:var(--hot)}#ask>label{font-weight:600}
 .filebtn{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:1px solid var(--edge);border-radius:12px;background:var(--raised);font-weight:600;cursor:pointer}.filebtn:hover{border-color:var(--hot)}.filebtn input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}.filebtn:focus-within{outline:2px solid var(--glow);outline-offset:3px}
 .answer{margin:0 0 16px;padding:20px 22px;border:1px solid #8a3d1a;border-radius:18px;background:var(--card);box-shadow:0 0 40px #ff5a1f1f}.answer>:first-child,#live>:first-child{margin-top:0}
@@ -85,6 +86,8 @@ textarea{resize:vertical;display:block;margin:8px 0 12px;line-height:1.5}textare
 select{height:44px;padding:0 12px;border:1px solid var(--edge);border-radius:12px;background:var(--raised);max-width:100%}
 .cmd{display:flex;gap:10px;align-items:stretch;margin:14px 0 10px}.cmd code{flex:1;display:block;padding:10px 14px;background:var(--soft);border-radius:12px;overflow-wrap:anywhere;font-size:14.5px;align-content:center}
 .note{font-size:15px;margin:10px 0 0;color:var(--muted)}.warn{padding:10px 14px;background:#3a1809;border-radius:12px;color:#ffd9c4}
+.else{margin:0 0 26px;padding:18px 20px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(110deg,#1d1512,#110d0b)}.else .row{margin-top:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1px solid var(--edge);border-radius:12px;background:var(--raised);color:var(--ink);font-weight:600;text-decoration:none}.btn:hover{border-color:var(--hot)}
 .tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:20px;overflow-x:auto}
 .tabs button{flex:none;border:0;border-radius:0;background:none;color:var(--muted);border-bottom:3px solid transparent;padding-inline:12px}.tabs [aria-selected=true]{border-color:var(--hot);color:var(--ink)}
 .md{max-width:78ch;overflow-wrap:break-word}.md h3{font-size:21px;margin:24px 0 8px}.md h4{font-size:18px;margin:22px 0 6px}.md h5,.md h6{font-size:16px;margin:18px 0 4px}.md hr{border:0;border-top:1px solid var(--line);margin:24px 0}

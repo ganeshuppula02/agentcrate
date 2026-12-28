@@ -26,6 +26,7 @@ const server = http.createServer((req, res) => {
     });
     return;
   }
+  if (req.url === '/v1/models') return res.writeHead(200, { 'content-type': 'application/json' }).end('{"data":[{"id":"models/good"},{"id":"text-embedding-1"},{"id":"<b>x"}]}');
   const file = path.join(dist, req.url === '/' ? 'index.html' : req.url.split('?')[0]);
   if (!file.startsWith(dist) || !fs.existsSync(file)) return res.writeHead(404).end();
   res.writeHead(200, { 'content-type': file.endsWith('.js') ? 'text/javascript' : 'text/html; charset=utf-8' }).end(fs.readFileSync(file));
@@ -43,9 +44,9 @@ const open = async (init) => {
 };
 const connectLocal = async (page, model) => {
   await page.click('#connect');
-  await page.check('[value=compatible]');
+  await page.selectOption('#ai-provider', 'other');
   await page.fill('#ai-url', `${site}v1`);
-  await page.fill('#ai-name', model);
+  await page.fill('#ai-model', model);
   await page.click('#ai-form .go');
 };
 const answered = (page) => page.waitForSelector('#save');
@@ -94,6 +95,43 @@ try {
   await p.setInputFiles('#file', { name: 'a.pdf', mimeType: 'application/pdf', buffer: Buffer.from('%PDF-1.7') });
   await p.waitForFunction(() => /text file/.test(document.querySelector('#problem').textContent));
 
+  // Every service loads its own model list, and says so when it refuses the page.
+  await p.click('#connect');
+  assert.equal(await p.locator('#ai-provider option').count(), 10);
+  await p.selectOption('#ai-provider', 'other');
+  await p.fill('#ai-url', `${site}v1`);
+  await p.press('#ai-url', 'Tab');
+  await p.waitForFunction(() => /2 models/.test(document.querySelector('#ai-count').textContent));
+  assert.deepEqual(await p.$$eval('#ai-models option', (o) => o.map((x) => x.value)), ['<b>x', 'good']);
+  await p.route('https://api.x.ai/**', (r) => r.abort());
+  await p.selectOption('#ai-provider', 'xai');
+  await p.fill('#ai-key', 'k');
+  await p.press('#ai-key', 'Tab');
+  await p.waitForFunction(() => /OpenRouter/.test(document.querySelector('#ai-problem').textContent));
+  // OpenRouter with no model chosen uses the free router.
+  const asked = [];
+  await p.route('https://openrouter.ai/**', (r) => { asked.push(r.request().postDataJSON()); return r.request().method() === 'POST' ? r.fulfill({ headers: { 'access-control-allow-origin': '*' }, body: 'data: {"choices":[{"delta":{"content":"hi"}}]}\n\n' }) : r.fulfill({ headers: { 'access-control-allow-origin': '*' }, json: { data: [] } }); });
+  await p.selectOption('#ai-provider', 'openrouter');
+  await p.fill('#ai-key', 'k');
+  await p.click('#ai-form .go');
+  await p.click('#run');
+  await answered(p);
+  assert.equal(asked.at(-1).model, 'openrouter/free');
+
+  // Copy link, from the agent and from its card. The address it names must exist.
+  await p.context().grantPermissions(['clipboard-read', 'clipboard-write']);
+  const clip = () => p.evaluate(() => navigator.clipboard.readText());
+  await p.click('[data-copy=link]');
+  await p.waitForSelector('text=Copied');
+  assert.match(await clip(), /Be my Meal Planner\..*\/ai\/meal-planner\.txt$/);
+  assert.match(fs.readFileSync(path.join(dist, 'ai/meal-planner.txt'), 'utf8'), /INSTRUCTIONS[\s\S]*## Workflow/);
+  assert.match(await p.getAttribute('[data-open]', 'href'), /^https:\/\/chatgpt\.com\/\?q=Be%20my%20Meal/);
+  await p.click('#detail [data-close]');
+  await p.click('[data-link=scam-checker]');
+  await p.waitForSelector('text=Copied');
+  assert.match(await clip(), /ai\/scam-checker\.txt$/);
+  assert.equal(await p.evaluate(() => document.querySelector('#detail').open), false);
+
   // Claude key, through the bundled SDK.
   p = await open();
   const calls = [];
@@ -117,6 +155,7 @@ try {
   await p.evaluate(() => { location.hash = 'trip-planner'; });
   await p.waitForFunction(() => /Trip/.test(document.querySelector('#d-title').textContent));
   await p.click('#connect');
+  await p.selectOption('#ai-provider', 'claude');
   await p.fill('#ai-key', 'test-key');
   await p.click('#ai-form .go');
   await p.click('#try');
