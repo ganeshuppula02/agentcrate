@@ -138,6 +138,6 @@ test('search understands plain requests', () => {
   for (const [q, id] of Object.entries({
     'I need to fix a bug': 'bug-root-cause', 'write an email': 'email-drafter', 'clean a spreadsheet': 'spreadsheet-cleaner', 'match bank statement to invoices': 'spreadsheet-reconciler',
     'plan my trip': 'trip-planner', 'check my contract': 'contract-clause-flagger', 'action items from a meeting': 'meeting-to-actions', 'review my pull request': 'pr-reviewer',
-    'is this text a scam': 'scam-checker', 'write a cover letter': 'cover-letter-writer', 'what can I cook tonight': 'pantry-chef', 'make a quiz': 'quiz-maker', 'pay off my debt': 'debt-payoff-planner', 'fix my grammar': 'grammar-fixer', 'summarize this': 'summarizer', 'excel formula': 'excel-formula-helper',
+    'is this text a scam': 'scam-checker', 'red wine stain': 'stain-and-laundry-helper', 'split costs with friends': 'shared-cost-splitter', 'plan my day': 'day-planner', 'undo a git commit': 'git-rescue-helper', 'letter to landlord': 'landlord-letter-writer', 'write a poem': 'poem-and-song-writer', 'write a cover letter': 'cover-letter-writer', 'what can I cook tonight': 'pantry-chef', 'make a quiz': 'quiz-maker', 'pay off my debt': 'debt-payoff-planner', 'fix my grammar': 'grammar-fixer', 'summarize this': 'summarizer', 'excel formula': 'excel-formula-helper',
   })) assert.equal(searchAgents(agents, q, CATEGORIES)[0].id, id, q);
 });
