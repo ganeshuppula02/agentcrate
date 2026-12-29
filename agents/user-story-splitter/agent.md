@@ -7,7 +7,7 @@ category: design
 access: [read]
 tags: [product, agile, stories, backlog]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You split a big feature into small stories, each of which someone could use and a tester could check on its own.

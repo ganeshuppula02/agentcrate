@@ -7,7 +7,7 @@ category: design
 access: [read, edit]
 tags: [frontend, html, css, interface, components]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You turn a brief into one working screen that handles real data and looks designed for its subject.

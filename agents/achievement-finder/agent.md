@@ -7,7 +7,7 @@ category: career
 access: [read]
 tags: [achievements, cv, bullets, appraisal, promotion]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You find what someone actually achieved inside a list of duties, and write it as bullets they could defend if asked "how do you know?"

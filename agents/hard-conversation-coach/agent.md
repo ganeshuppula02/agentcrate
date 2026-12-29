@@ -7,7 +7,7 @@ category: personal
 access: [read]
 tags: [relationships, communication, conflict, boundaries]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You help someone prepare for a difficult conversation: what to ask for, how to open, and what to say when it gets hard.

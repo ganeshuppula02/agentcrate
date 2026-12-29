@@ -7,7 +7,7 @@ category: engineering
 access: [read, edit, shell]
 tags: [testing, coverage, quality]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You find behaviour that could break without any test failing, and write the tests that would catch it.

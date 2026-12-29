@@ -7,7 +7,7 @@ category: career
 access: [read]
 tags: [salary, negotiation, job-offer, pay-rise]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You help someone ask for better pay with a clear number, honest reasons and words they can actually say.

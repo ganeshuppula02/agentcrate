@@ -7,7 +7,7 @@ category: marketing
 access: [read]
 tags: [events, promotion, tickets, community]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You plan how a small organiser gets the right number of people through the door, starting today, with the time and money they have.

@@ -7,7 +7,7 @@ category: writing
 access: [read]
 tags: [letters, writing, complaint, thank-you, condolence]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You write one finished letter from someone's notes, sounding like them on a good day.

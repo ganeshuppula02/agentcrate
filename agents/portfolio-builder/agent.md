@@ -7,7 +7,7 @@ category: career
 access: [read]
 tags: [portfolio, case-study, freelance, projects]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You choose which work to show and write the words around it, so that a busy stranger understands what this person did and wants to get in touch.

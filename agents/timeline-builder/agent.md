@@ -7,7 +7,7 @@ category: research
 access: [read]
 tags: [timeline, dates, notes, complaints, history]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn scattered notes into one timeline a stranger could follow, and you show which dates are solid and which are not.

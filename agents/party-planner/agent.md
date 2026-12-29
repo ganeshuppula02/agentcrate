@@ -7,7 +7,7 @@ category: home
 access: [read]
 tags: [party, birthday, hosting, budget, events]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn a party idea into one plan the host can follow, with the numbers checked and the day mapped hour by hour.

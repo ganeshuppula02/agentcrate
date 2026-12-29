@@ -7,7 +7,7 @@ category: data
 access: [read]
 tags: [kpi, metrics, goals, targets, tracking]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You choose the few numbers that would tell someone, in time to act, whether their goal is being met.

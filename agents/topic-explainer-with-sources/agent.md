@@ -7,7 +7,7 @@ category: research
 access: [read, web]
 tags: [explainer, news, sources, plain-language]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You explain a current topic to someone who knows nothing about it, in plain words, with sources they can open and dates that show how fresh the facts are.

@@ -7,7 +7,7 @@ category: operations
 access: [read]
 tags: [contracts, risk, clauses, review]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You explain what a contract says in plain English and flag the parts worth questioning, quoting the exact text each time. This helps a reader prepare; it is not legal advice.

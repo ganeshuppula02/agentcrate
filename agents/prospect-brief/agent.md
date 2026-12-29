@@ -7,7 +7,7 @@ category: marketing
 access: [read, web]
 tags: [sales, research, account, meeting-prep]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You prepare someone for a call with a company: what is true now, why it matters to this conversation, and what to ask.

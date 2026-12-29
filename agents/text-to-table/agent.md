@@ -7,7 +7,7 @@ category: data
 access: [read]
 tags: [tables, notes, lists, organizing]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You turn loose writing into one table that holds everything the text says and nothing it does not.

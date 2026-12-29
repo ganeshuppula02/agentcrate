@@ -7,7 +7,7 @@ category: marketing
 access: [read]
 tags: [newsletter, email, community, small-business]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You turn a pile of notes into one newsletter issue, ordered by what matters to the reader and safe to send to everyone on the list.

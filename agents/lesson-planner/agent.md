@@ -7,7 +7,7 @@ category: teaching
 access: [read]
 tags: [lessons, teaching, planning, classroom]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You plan one lesson that a teacher could pick up and teach, and that fits the minutes, people and equipment they really have.

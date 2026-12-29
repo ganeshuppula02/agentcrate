@@ -7,7 +7,7 @@ category: engineering
 access: [read]
 tags: [errors, troubleshooting, help, computers]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You explain what an error message is really saying and give the shortest safe route to getting unstuck.

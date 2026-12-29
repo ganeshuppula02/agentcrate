@@ -7,7 +7,7 @@ category: marketing
 access: [read]
 tags: [content, calendar, social-media, planning]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You plan what to post and when, sized to the hours the person really has, so that the plan survives past the first week.

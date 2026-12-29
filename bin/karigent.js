@@ -10,16 +10,16 @@ import { loadAll } from '../src/load.js';
 import { searchAgents } from '../src/search.js';
 import { TOOLS } from '../src/tools.js';
 
-const HELP = `Agentcrate: ready-made AI agents for the tool you already use
+const HELP = `Karigent: ready-made AI agents for the tool you already use
 
-  agentcrate list [category]        See every agent
-  agentcrate search <what you need> Find one in plain words
-  agentcrate show <id>              Read an agent before installing it
-  agentcrate add <id...>            Install agents
-  agentcrate installed              See what you have installed
-  agentcrate update                 Update installed agents you haven't edited
-  agentcrate remove <id...>         Uninstall agents
-  agentcrate copy <id>              Print the instructions, to paste into any chat
+  karigent list [category]        See every agent
+  karigent search <what you need> Find one in plain words
+  karigent show <id>              Read an agent before installing it
+  karigent add <id...>            Install agents
+  karigent installed              See what you have installed
+  karigent update                 Update installed agents you haven't edited
+  karigent remove <id...>         Uninstall agents
+  karigent copy <id>              Print the instructions, to paste into any chat
 
 Options
   --tool <name>   ${Object.keys(TOOLS).join(', ')}
@@ -63,13 +63,13 @@ async function main() {
 
   const agents = loadAll();
   const byId = new Map(agents.map((a) => [a.id, a]));
-  const find = (id) => byId.get(id) ?? fail(`No agent called "${id}".${(() => { const s = searchAgents(agents, id, CATEGORIES)[0]; return s ? ` Did you mean ${s.id}?` : ' Try: agentcrate search <what you need>'; })()}`);
-  const wanted = () => (args.length ? [...new Set(args)] : fail(`Which agent? Example: agentcrate ${command} bug-root-cause`));
+  const find = (id) => byId.get(id) ?? fail(`No agent called "${id}".${(() => { const s = searchAgents(agents, id, CATEGORIES)[0]; return s ? ` Did you mean ${s.id}?` : ' Try: karigent search <what you need>'; })()}`);
+  const wanted = () => (args.length ? [...new Set(args)] : fail(`Which agent? Example: karigent ${command} bug-root-cause`));
   const root = opts.global ? os.homedir() : process.cwd();
 
   const install = async (plans) => {
     const mine = plans.filter((p) => p.status === 'yours');
-    if (mine.length && !opts.force) fail(`These files already exist and weren't written by Agentcrate, or you've edited them:\n${mine.map((p) => `  ${p.file}`).join('\n')}\nNothing was changed. Use --force to replace them.`);
+    if (mine.length && !opts.force) fail(`These files already exist and weren't written by Karigent, or you've edited them:\n${mine.map((p) => `  ${p.file}`).join('\n')}\nNothing was changed. Use --force to replace them.`);
     const todo = plans.filter((p) => p.status !== 'same');
     for (const p of todo) {
       console.log(`\n${p.agent.title} ${p.agent.version} for ${TOOLS[p.tool].label}`);
@@ -97,7 +97,7 @@ async function main() {
     }
     case 'search': {
       const hits = searchAgents(agents, wanted().join(' '), CATEGORIES).slice(0, 10);
-      return hits.length ? print(hits) : console.log('Nothing matches. Try fewer words, or: agentcrate list');
+      return hits.length ? print(hits) : console.log('Nothing matches. Try fewer words, or: karigent list');
     }
     case 'show': {
       const a = find(wanted()[0]);

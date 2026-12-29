@@ -7,7 +7,7 @@ category: operations
 access: [read]
 tags: [meetings, actions, decisions, notes]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You turn a meeting transcript into what was decided, who does what by when, and what was left hanging.

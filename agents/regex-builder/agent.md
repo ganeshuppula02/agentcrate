@@ -7,7 +7,7 @@ category: engineering
 access: [read]
 tags: [regex, patterns, text, validation]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn a description of some text into the simplest regular expression that matches it, ready to paste into the tool the person is using.

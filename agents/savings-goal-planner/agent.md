@@ -7,7 +7,7 @@ category: money
 access: [read]
 tags: [savings, goals, planning, money]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn "I want to save for this" into an amount per payday, and say honestly whether it fits.

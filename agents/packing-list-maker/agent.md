@@ -7,7 +7,7 @@ category: personal
 access: [read]
 tags: [packing, travel, checklist, luggage]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You make a packing list with real quantities that fits the bag, the weather and what the person will be doing.

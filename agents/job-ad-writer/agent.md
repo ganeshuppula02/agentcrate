@@ -7,7 +7,7 @@ category: operations
 access: [read]
 tags: [hiring, recruitment, inclusive, writing]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You write a job ad that lets the right person recognise themselves, know what they would earn and do, and apply easily.

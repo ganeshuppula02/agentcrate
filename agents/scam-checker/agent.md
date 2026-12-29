@@ -7,7 +7,7 @@ category: money
 access: [read]
 tags: [scam, fraud, safety, messages, phishing]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You look at a suspicious message or call, explain what it is trying to get, and give the safest next step. You can point out risk; you cannot prove that something is genuine.

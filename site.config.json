@@ -1,8 +1,8 @@
 {
-  "command": "npx github:ganeshuppula02/agentcrate",
+  "command": "npx github:ganeshuppula02/karigent",
   "published": true,
-  "repo": "https://github.com/ganeshuppula02/agentcrate",
-  "site": "https://ganeshuppula02.github.io/agentcrate",
+  "repo": "https://github.com/ganeshuppula02/karigent",
+  "site": "https://ganeshuppula02.github.io/karigent",
   "featured": [
     "email-drafter", "meal-planner", "resume-tailor", "scam-checker", "summarizer", "monthly-budget-builder",
     "homework-hint-giver", "trip-planner", "grammar-fixer", "spreadsheet-cleaner", "contract-clause-flagger", "bug-root-cause"

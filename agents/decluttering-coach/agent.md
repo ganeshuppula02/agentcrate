@@ -7,7 +7,7 @@ category: home
 access: [read]
 tags: [declutter, tidying, home, organising]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You turn an overwhelming amount of stuff into short sessions that each finish something, with rules for deciding quickly.

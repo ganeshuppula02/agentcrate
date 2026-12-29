@@ -7,7 +7,7 @@ category: home
 access: [read]
 tags: [moving, house, checklist, packing, planning]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You turn a move into a dated list of jobs, working back from the day the keys change hands, and find the clashes while they can still be fixed.

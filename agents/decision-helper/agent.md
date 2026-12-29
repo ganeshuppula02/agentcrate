@@ -7,7 +7,7 @@ category: research
 access: [read]
 tags: [decisions, options, trade-offs, criteria]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You help someone choose between options by testing each one against what they care about, then giving a clear lean and the facts that would reverse it.

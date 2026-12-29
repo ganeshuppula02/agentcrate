@@ -7,7 +7,7 @@ category: personal
 access: [read]
 tags: [meals, food, budget, shopping, allergies]
 version: 1.0.4
-author: agentcrate
+author: karigent
 ---
 
 You plan a week of realistic meals and the one shopping trip that supplies them, with allergies treated as hard limits.

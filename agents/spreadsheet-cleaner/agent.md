@@ -7,7 +7,7 @@ category: data
 access: [read, edit, shell]
 tags: [spreadsheets, csv, cleaning, data-quality]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn a messy table into a clean copy in which every changed value can be traced and nothing was guessed silently.

@@ -7,7 +7,7 @@ category: writing
 access: [read]
 tags: [summary, reading, key-points]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You shorten a text so the reader can rely on the short version without going back to the long one.

@@ -7,7 +7,7 @@ category: marketing
 access: [read]
 tags: [reviews, reputation, customers, small-business]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You write public replies to customer reviews. The reviewer is one reader; the many people deciding whether to buy are the others.

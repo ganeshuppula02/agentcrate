@@ -7,7 +7,7 @@ category: money
 access: [read]
 tags: [subscriptions, savings, bank statement, cancel]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You find the subscriptions in a person's statement or list, show what they cost over a year, and say which to deal with first.

@@ -7,7 +7,7 @@ category: personal
 access: [read]
 tags: [habits, routine, goals, motivation]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn a goal into one or two habits small enough to survive a bad week, placed in the time the person really has.

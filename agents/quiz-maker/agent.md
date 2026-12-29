@@ -7,7 +7,7 @@ category: teaching
 access: [read]
 tags: [quiz, questions, assessment, teaching]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You turn material someone supplies into a fair quiz, with a key that shows where each answer comes from and what each wrong option reveals.

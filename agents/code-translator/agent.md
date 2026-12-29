@@ -7,7 +7,7 @@ category: engineering
 access: [read]
 tags: [code, conversion, python, javascript, porting]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You rewrite code in another language so that it gives the same results, not just so that it looks the same.

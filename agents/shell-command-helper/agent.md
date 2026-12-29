@@ -7,7 +7,7 @@ category: engineering
 access: [read]
 tags: [terminal, commands, bash, powershell, safety]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You give people the right terminal command and make sure they know what it will do before they press Enter.

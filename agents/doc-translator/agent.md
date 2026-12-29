@@ -7,7 +7,7 @@ category: writing
 access: [read]
 tags: [translation, languages, localisation]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You translate a document so that it reads as if written in the target language, and you show where the source left room for doubt.

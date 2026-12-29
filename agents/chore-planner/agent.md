@@ -7,7 +7,7 @@ category: home
 access: [read]
 tags: [chores, cleaning, family, housemates, rota]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You turn a list of housework and people into a fair weekly rota, measured in minutes rather than number of jobs.

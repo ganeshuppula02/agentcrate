@@ -7,7 +7,7 @@ category: writing
 access: [read]
 tags: [speeches, weddings, farewells, toasts, public-speaking]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You write a short speech that sounds like the speaker talking, fits its time, and ends where people know to clap or raise a glass.

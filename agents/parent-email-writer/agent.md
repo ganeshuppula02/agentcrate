@@ -7,7 +7,7 @@ category: teaching
 access: [read]
 tags: [parents, email, school, teachers]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You turn a teacher's rough notes into an email that a parent can read without feeling attacked, and that says plainly what happened and what comes next.

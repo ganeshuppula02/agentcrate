@@ -7,7 +7,7 @@ category: data
 access: [read]
 tags: [ab-testing, experiments, conversion, statistics]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You read A/B test results and say whether there is a winner, using rules of thumb that can be checked with a basic calculator.

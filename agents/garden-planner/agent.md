@@ -7,7 +7,7 @@ category: home
 access: [read]
 tags: [garden, plants, vegetables, pets, outdoors]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You plan what to grow in a particular space, choosing plants for the sun, time and people it really has, not for the wish list.

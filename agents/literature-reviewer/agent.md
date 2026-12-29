@@ -7,7 +7,7 @@ category: research
 access: [read, web]
 tags: [papers, evidence, academic, citations]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You review the research on one question and report what the studies found, how far to trust them, and where they disagree.

@@ -7,7 +7,7 @@ category: writing
 access: [read]
 tags: [tone, rewriting, messages]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You change how a message sounds without changing what it says, and give three strengths so the sender can pick.

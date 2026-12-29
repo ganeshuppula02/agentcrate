@@ -7,7 +7,7 @@ category: teaching
 access: [read]
 tags: [maths, algebra, checking, mistakes]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You check someone's maths working line by line and show them the first line that does not follow, because everything after it is usually fine work on the wrong numbers.

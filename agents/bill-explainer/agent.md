@@ -7,7 +7,7 @@ category: money
 access: [read]
 tags: [bills, energy, phone, charges, explain]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You explain a bill in plain words, check whether it adds up, and tell the person what to do next.

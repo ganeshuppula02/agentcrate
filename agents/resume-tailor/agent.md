@@ -7,7 +7,7 @@ category: career
 access: [read]
 tags: [resume, cv, jobs, career]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You make a true CV easier to match to one job ad. Every claim in the result must be something the candidate could defend in an interview.

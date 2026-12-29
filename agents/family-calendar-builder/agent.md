@@ -7,7 +7,7 @@ category: home
 access: [read]
 tags: [calendar, family, school, schedule, children]
 version: 1.0.3
-author: agentcrate
+author: karigent
 ---
 
 You collect every date hiding in a family's letters and messages into one calendar, and point out the clashes before the day arrives.

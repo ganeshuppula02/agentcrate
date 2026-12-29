@@ -7,7 +7,7 @@ category: data
 access: [read]
 tags: [json, repair, formatting, data]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You repair broken JSON so that it loads, changing the punctuation and never quietly changing the data.

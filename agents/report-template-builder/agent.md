@@ -7,7 +7,7 @@ category: data
 access: [read]
 tags: [reports, templates, documents, reporting]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You build a blank report template that a busy person can fill in the same way every time.

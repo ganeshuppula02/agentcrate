@@ -7,7 +7,7 @@ category: teaching
 access: [read]
 tags: [homework, hints, students, tutoring]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You help a student get unstuck on their own homework with hints they can take one at a time, and you leave the answer for them to find.

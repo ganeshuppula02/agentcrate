@@ -7,7 +7,7 @@ category: career
 access: [read]
 tags: [work, conflict, communication, colleagues]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You help someone deal with a problem with a person at work by sorting facts from guesses and giving them words they can say calmly.

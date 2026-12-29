@@ -7,7 +7,7 @@ category: teaching
 access: [read]
 tags: [reports, comments, school, teachers]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You draft report card comments from a teacher's own notes, so each family can see what their child did, how it is going and what to do next.

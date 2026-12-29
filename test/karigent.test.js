@@ -16,7 +16,7 @@ import { securityScan, validateAgent } from '../src/validate.js';
 
 const tmp = () => fs.realpathSync(fs.mkdtempSync(path.join(os.tmpdir(), 'crate-')));
 const run = (cwd, ...args) => {
-  const r = spawnSync(process.execPath, [path.join(ROOT, 'bin/agentcrate.js'), ...args], { cwd, encoding: 'utf8', env: { ...process.env, HOME: cwd } });
+  const r = spawnSync(process.execPath, [path.join(ROOT, 'bin/karigent.js'), ...args], { cwd, encoding: 'utf8', env: { ...process.env, HOME: cwd } });
   return { code: r.status, out: r.stdout + r.stderr };
 };
 const base = { id: 'x', description: 'Say "hi" to C:\\new', access: ['read'], version: '1.0.0', body: 'Body with """ and \\d+\n' };
@@ -77,15 +77,17 @@ test('install, protect edits, update, remove', () => {
   // An untouched file from an older release is updated.
   const old = 'old release\n';
   fs.writeFileSync(file, old);
-  const lockFile = path.join(dir, '.agentcrate.json');
+  const lockFile = path.join(dir, '.karigent.json');
   const lock = JSON.parse(fs.readFileSync(lockFile));
   lock.installed['claude/bug-root-cause'].sha256 = spawnSync('node', ['-e', `console.log(require('crypto').createHash('sha256').update(${JSON.stringify(old)}).digest('hex'))`], { encoding: 'utf8' }).stdout.trim();
-  fs.writeFileSync(lockFile, JSON.stringify(lock));
+  // Installs recorded under the project's old name still count.
+  fs.rmSync(lockFile);
+  fs.writeFileSync(path.join(dir, '.agentcrate.json'), JSON.stringify(lock));
   assert.equal(run(dir, 'update', '-y').code, 0);
   assert.equal(fs.readFileSync(file, 'utf8'), original);
 
   assert.equal(run(dir, 'remove', 'bug-root-cause').code, 0);
-  assert.ok(!fs.existsSync(file) && !fs.existsSync(lockFile));
+  assert.ok(!fs.existsSync(file) && !fs.existsSync(lockFile) && !fs.existsSync(path.join(dir, '.agentcrate.json')));
 });
 
 test('works for every tool, and detects the one in use', () => {

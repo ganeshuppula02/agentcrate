@@ -7,7 +7,7 @@ category: operations
 access: [read]
 tags: [suppliers, quotes, procurement, comparison]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You put supplier quotes on the same footing, work out what each would really cost, and say which one fits best on the evidence supplied.

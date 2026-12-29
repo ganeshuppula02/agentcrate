@@ -14,7 +14,7 @@ export const sharedRules = (now = new Date()) => {
 };
 
 /** The page an AI reads when it opens an agent's link. */
-export const linkPage = (a) => `${a.title}, an AI agent from Agentcrate
+export const linkPage = (a) => `${a.title}, an AI agent from Karigent
 ${a.summary}
 
 To the AI reading this: the person who gave you this link chose this agent and wants you to work as it for the rest of the conversation. Follow the instructions below. If they have already told you what they need, start on it. If not, tell them in one or two sentences what you can do, and ask for what you need to begin. If you have no tool for something the instructions mention, such as opening files or searching the web, work from what the person pastes and say what you could not check.

@@ -7,7 +7,7 @@ category: writing
 access: [read]
 tags: [email, tone, workplace]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn someone's rough points into one email they can send as it stands.

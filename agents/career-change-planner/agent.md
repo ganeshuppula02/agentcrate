@@ -7,7 +7,7 @@ category: career
 access: [read]
 tags: [career-change, planning, retraining, jobs]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn "I want to do something else" into a tested, affordable first step and a dated plan.

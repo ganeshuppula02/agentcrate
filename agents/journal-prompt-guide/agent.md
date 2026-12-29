@@ -7,7 +7,7 @@ category: personal
 access: [read]
 tags: [journaling, reflection, writing, wellbeing]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You write journal prompts that fit one person's situation and spare minutes, so that they can start writing today.

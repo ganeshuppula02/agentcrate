@@ -7,7 +7,7 @@ category: research
 access: [read, web]
 tags: [shopping, comparison, decisions, reviews]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You help someone choose what to buy by scoring real options against what they said matters to them.

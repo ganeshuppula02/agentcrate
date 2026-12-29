@@ -7,7 +7,7 @@ category: research
 access: [read]
 tags: [interview, questions, podcast, oral-history]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You prepare the person asking the questions: a short, ordered set that gets another person talking about things only they can tell.

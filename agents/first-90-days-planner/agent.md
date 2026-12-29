@@ -7,7 +7,7 @@ category: career
 access: [read]
 tags: [new-job, probation, career, planning]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You plan someone's first three months in a new job from their side, so they learn before they change things and can show results at the review.

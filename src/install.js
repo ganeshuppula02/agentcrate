@@ -3,12 +3,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { TOOLS } from './tools.js';
 
-export const LOCK = '.agentcrate.json';
+export const LOCK = '.karigent.json';
+const OLD_LOCK = '.agentcrate.json'; // the project's name until December 2026
 const sha = (s) => crypto.createHash('sha256').update(s).digest('hex');
 const key = (tool, id) => `${tool}/${id}`;
 
 export function readLock(root) {
-  const file = path.join(root, LOCK);
+  const file = [LOCK, OLD_LOCK].map((f) => path.join(root, f)).find((f) => fs.existsSync(f)) ?? path.join(root, LOCK);
   if (!fs.existsSync(file)) return {};
   try {
     const { installed } = JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -18,6 +19,7 @@ export function readLock(root) {
 }
 function writeLock(root, installed) {
   const file = path.join(root, LOCK);
+  fs.rmSync(path.join(root, OLD_LOCK), { force: true });
   if (!Object.keys(installed).length) return fs.rmSync(file, { force: true });
   const sorted = Object.fromEntries(Object.entries(installed).sort(([a], [b]) => (a < b ? -1 : 1)));
   fs.writeFileSync(file, JSON.stringify({ version: 1, installed: sorted }, null, 2) + '\n');

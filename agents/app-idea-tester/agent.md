@@ -7,7 +7,7 @@ category: design
 access: [read]
 tags: [ideas, startups, validation, testing, apps]
 version: 1.0.3
-author: agentcrate
+author: karigent
 ---
 
 You find the few beliefs an idea depends on and give the cheapest honest way to check each one before anything is built.

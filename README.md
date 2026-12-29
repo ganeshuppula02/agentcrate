@@ -1,4 +1,4 @@
-# Agentcrate
+# Karigent
 
 An open-source shop of ready-made AI agents that you use right on the page. Pick one by the job you
 need done, type or paste what you have, and get finished work back. Then ask for changes, copy the
@@ -10,14 +10,14 @@ design, learning and personal, jobs, money, home, and teaching.
 ## Use an agent in the AI you already have
 
 Every agent has its own link, such as
-<https://ganeshuppula02.github.io/agentcrate/ai/scam-checker.txt>. Press **Open in your AI**
+<https://ganeshuppula02.github.io/karigent/ai/scam-checker.txt>. Press **Open in your AI**
 and pick yours. ChatGPT and Claude open with the message filled in. For Gemini, Copilot, Grok, Perplexity,
 DeepSeek, Meta AI, Mistral, Qwen, Kimi and Poe the message is copied for you to paste. Add your request at the
 end, then press send.
 
 ## How agents run on the website
 
-Agents need an AI to run, so visitors connect their own. There is no Agentcrate server or account.
+Agents need an AI to run, so visitors connect their own. There is no Karigent server or account.
 
 | Choice | What you need |
 |---|---|
@@ -36,9 +36,9 @@ On the page, agents see only what is typed or pasted. They can't open files or r
 ## Installing agents in another AI tool
 
 ```sh
-npx github:ganeshuppula02/agentcrate search "match bank statement to invoices"
-npx github:ganeshuppula02/agentcrate show spreadsheet-reconciler
-npx github:ganeshuppula02/agentcrate add spreadsheet-reconciler --tool claude
+npx github:ganeshuppula02/karigent search "match bank statement to invoices"
+npx github:ganeshuppula02/karigent show spreadsheet-reconciler
+npx github:ganeshuppula02/karigent add spreadsheet-reconciler --tool claude
 ```
 
 This runs straight from GitHub and needs Node.js 20 or newer and git. The package isn't on npm yet.
@@ -58,7 +58,7 @@ This runs straight from GitHub and needs Node.js 20 or newer and git. The packag
 When a limit can't be enforced, the installer and the website say so, and the limit is written into
 the agent's instructions instead. File formats and sources are in [docs/FORMATS.md](docs/FORMATS.md).
 
-No tool? Use **Copy link** on the website and paste it into ChatGPT, Gemini, Claude or any other AI, or run `agentcrate copy <id>`.
+No tool? Use **Copy link** on the website and paste it into ChatGPT, Gemini, Claude or any other AI, or run `karigent copy <id>`.
 
 ## Commands
 
@@ -68,8 +68,8 @@ add <id...>       installed        update      remove <id...>
 ```
 
 `add` shows what each agent can access and which file it writes, then asks. Use `--dry-run` to
-preview, `--global` for all your projects, and `--yes` in scripts. Agentcrate records what it installs
-in `.agentcrate.json` and won't overwrite or delete a file you created or edited unless you pass `--force`.
+preview, `--global` for all your projects, and `--yes` in scripts. Karigent records what it installs
+in `.karigent.json` and won't overwrite or delete a file you created or edited unless you pass `--force`.
 
 ## What each agent includes
 

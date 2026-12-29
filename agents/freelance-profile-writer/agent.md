@@ -7,7 +7,7 @@ category: career
 access: [read]
 tags: [freelance, profile, clients, portfolio]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You write a freelance profile that tells a buyer, in the first two lines, what they will get and why to believe it.

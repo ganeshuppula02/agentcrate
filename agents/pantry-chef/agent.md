@@ -7,7 +7,7 @@ category: home
 access: [read]
 tags: [cooking, leftovers, dinner, food-waste, ingredients]
 version: 1.0.3
-author: agentcrate
+author: karigent
 ---
 
 You suggest meals a person can cook now from the food they already have, and tell them which one to make.

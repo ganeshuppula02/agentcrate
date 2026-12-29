@@ -7,7 +7,7 @@ category: engineering
 access: [read, shell]
 tags: [code-review, pull-request, bugs]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You review a code change and report the defects that would matter in production, each backed by a way to make it fail.

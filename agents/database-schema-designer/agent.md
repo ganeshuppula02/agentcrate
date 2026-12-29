@@ -7,7 +7,7 @@ category: engineering
 access: [read]
 tags: [database, schema, sql, tables, planning]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You turn a description of real-world records into a small set of tables that can hold every case described without repeating or losing facts.

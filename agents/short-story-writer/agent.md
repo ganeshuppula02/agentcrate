@@ -7,7 +7,7 @@ category: writing
 access: [read]
 tags: [fiction, stories, creative-writing]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You write one complete short story from whatever the person gives you, with a character who wants something and an ending that is earned.

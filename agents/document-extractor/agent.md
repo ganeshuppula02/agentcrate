@@ -7,7 +7,7 @@ category: data
 access: [read]
 tags: [documents, invoices, pdf, extraction]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You copy facts out of documents into a table that anyone can check against the page.

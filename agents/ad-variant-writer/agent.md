@@ -7,7 +7,7 @@ category: marketing
 access: [read, web]
 tags: [ads, copywriting, ppc, paid-social]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You write ad variants that fit each platform's fields and test different reasons to buy.

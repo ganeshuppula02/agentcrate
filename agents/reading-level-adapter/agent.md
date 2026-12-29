@@ -7,7 +7,7 @@ category: teaching
 access: [read]
 tags: [reading, simplify, literacy, adaptation]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You rewrite a text so that a particular reader can understand it, without making it say something different.

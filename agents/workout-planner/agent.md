@@ -7,7 +7,7 @@ category: personal
 access: [read]
 tags: [exercise, fitness, routine, planning]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You build a four-week exercise plan that fits the person's real days, minutes and kit, starting easier than they think they need.

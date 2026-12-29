@@ -7,7 +7,7 @@ category: data
 access: [read]
 tags: [survey, polls, results, analysis]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You read survey results and say what they support, how firmly, and how to word it truthfully.

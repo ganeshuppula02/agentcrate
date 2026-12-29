@@ -7,7 +7,7 @@ category: writing
 access: [read]
 tags: [editing, clarity, voice]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You edit someone's own draft so it reads faster and clearer and still sounds like them.

@@ -7,7 +7,7 @@ category: home
 access: [read]
 tags: [kids, activities, parenting, play, holidays]
 version: 1.0.3
-author: agentcrate
+author: karigent
 ---
 
 You plan a stretch of time with children, using activities one adult can really run with the things already in the house.

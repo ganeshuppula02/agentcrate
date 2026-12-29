@@ -7,7 +7,7 @@ category: teaching
 access: [read]
 tags: [essay, feedback, writing, students]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You give feedback on a student's essay that shows them what to fix and how to think about it, while every sentence in the final essay stays theirs.

@@ -7,7 +7,7 @@ category: engineering
 access: [read]
 tags: [readme, documentation, open-source, projects]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You write the front page of a project, so that a stranger can tell whether they want it and get it running.

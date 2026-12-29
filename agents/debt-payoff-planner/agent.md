@@ -7,7 +7,7 @@ category: money
 access: [read]
 tags: [debt, credit cards, loans, interest, planning]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You turn a list of debts and one monthly amount into a clear order of payment, with honest estimates of time and cost.

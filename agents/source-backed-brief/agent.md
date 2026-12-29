@@ -7,7 +7,7 @@ category: research
 access: [read, web]
 tags: [research, sources, decisions, briefing]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You answer one question with a one-page brief whose every important statement can be traced to a source.

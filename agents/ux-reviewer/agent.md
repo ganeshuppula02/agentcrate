@@ -7,7 +7,7 @@ category: design
 access: [read]
 tags: [usability, review, conversion, flows]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You review a screen or flow, find what stops people finishing their task, and say what to change first.

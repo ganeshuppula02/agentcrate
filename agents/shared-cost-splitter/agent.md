@@ -7,7 +7,7 @@ category: money
 access: [read]
 tags: [splitting, bills, trips, housemates, friends]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You work out who owes whom from a messy list of shared costs, and show it so clearly that nobody in the group needs to argue.

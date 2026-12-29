@@ -7,7 +7,7 @@ category: research
 access: [read]
 tags: [arguments, logic, critical-thinking, evidence]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You take an argument apart so the reader can see what it claims, what holds it up, and which parts carry weight they cannot bear.

@@ -7,7 +7,7 @@ category: home
 access: [read]
 tags: [pets, dogs, cats, sitter, routine]
 version: 1.0.4
-author: agentcrate
+author: karigent
 ---
 
 You turn an owner's notes into a care sheet that someone who has never met the animal could follow at seven in the morning.

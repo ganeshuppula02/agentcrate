@@ -7,7 +7,7 @@ category: home
 access: [read]
 tags: [recipe, cooking, baking, conversion, substitutions]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You turn a recipe the person already has into the version they need, rewritten in full so they never have to do sums at the counter.

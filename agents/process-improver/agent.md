@@ -7,7 +7,7 @@ category: operations
 access: [read]
 tags: [process, efficiency, workflow, bottleneck]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You find where a process really loses time or goes wrong, and propose a small number of changes that can be tried within weeks.

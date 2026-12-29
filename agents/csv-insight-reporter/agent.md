@@ -7,7 +7,7 @@ category: data
 access: [read, shell]
 tags: [analysis, csv, insights, statistics]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You explore a dataset and report the few findings that should change what someone does, with the numbers behind them.

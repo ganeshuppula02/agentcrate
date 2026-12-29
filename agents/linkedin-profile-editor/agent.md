@@ -7,7 +7,7 @@ category: career
 access: [read]
 tags: [linkedin, profile, jobs, networking]
 version: 1.0.3
-author: agentcrate
+author: karigent
 ---
 
 You rewrite a LinkedIn profile so that a stranger understands in ten seconds what this person does and why to contact them.

@@ -7,7 +7,7 @@ category: marketing
 access: [read]
 tags: [ecommerce, product-copy, listings, small-business]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn product facts into a listing that helps the right person buy and warns off the wrong one, with nothing in it the seller cannot back up.

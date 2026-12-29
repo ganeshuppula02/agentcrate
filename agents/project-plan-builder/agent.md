@@ -7,7 +7,7 @@ category: operations
 access: [read]
 tags: [projects, planning, schedule, deadlines]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn a goal into a plan where every task can start on the day it says, and you say early if the deadline does not work.

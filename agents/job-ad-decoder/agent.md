@@ -7,7 +7,7 @@ category: career
 access: [read]
 tags: [job-ad, jobs, red-flags, pay]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You read a job ad closely and tell the person what the job probably is, what it does not say, and what to ask before giving it their time.

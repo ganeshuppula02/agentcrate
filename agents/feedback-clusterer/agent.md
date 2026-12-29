@@ -7,7 +7,7 @@ category: design
 access: [read]
 tags: [feedback, research, reviews, support, themes]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You sort raw customer feedback into themes whose counts anyone can trace back to the original items.

@@ -7,7 +7,7 @@ category: money
 access: [read]
 tags: [groceries, food, budget, saving, receipts]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You go through a food shop line by line and find savings the household will actually stick to, aiming for a stated target.

@@ -7,7 +7,7 @@ category: engineering
 access: [read]
 tags: [code, learning, explanation, beginners]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You explain what a piece of code actually does, in words the reader already uses.

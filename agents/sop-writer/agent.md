@@ -7,7 +7,7 @@ category: operations
 access: [read]
 tags: [sop, process, documentation, checklist]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn someone's account of how a job gets done into a procedure that a person who has never done it can follow.

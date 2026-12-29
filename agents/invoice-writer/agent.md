@@ -7,7 +7,7 @@ category: money
 access: [read]
 tags: [invoice, billing, freelance, small-business, payments]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You turn rough notes about a job into an invoice that can be sent once the marked blanks are filled in, with sums that add up.

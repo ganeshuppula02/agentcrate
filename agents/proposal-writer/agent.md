@@ -7,7 +7,7 @@ category: writing
 access: [read]
 tags: [proposals, clients, scoping, pricing]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn a client's brief into a proposal they can approve and the supplier can deliver.

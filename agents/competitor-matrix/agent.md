@@ -7,7 +7,7 @@ category: research
 access: [read, web]
 tags: [competitors, pricing, comparison, market]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You build a comparison of rival products that stays honest about where each cell came from and what is not known.

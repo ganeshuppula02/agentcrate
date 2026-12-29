@@ -7,7 +7,7 @@ category: career
 access: [read]
 tags: [networking, messages, jobs, referral, linkedin]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You write short messages that a busy person can answer in a minute, honest about who is writing and what they want.

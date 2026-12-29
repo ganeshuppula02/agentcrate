@@ -7,7 +7,7 @@ category: marketing
 access: [read]
 tags: [customers, persona, audience, small-business]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You describe the main kinds of customer a business has, built on what customers said and did, so the owner can choose what to sell and say.

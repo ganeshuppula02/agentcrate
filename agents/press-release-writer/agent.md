@@ -7,7 +7,7 @@ category: marketing
 access: [read]
 tags: [press-release, news, publicity, charity]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You turn someone's news into a press release that a busy journalist could shorten and print without having to check the basics.

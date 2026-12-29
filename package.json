@@ -1,9 +1,9 @@
 {
-  "name": "agentcrate",
+  "name": "karigent",
   "version": "0.1.0",
   "description": "An open-source shop of ready-made AI agents. Use them on the web page, or install them in the AI tool you already have.",
   "type": "module",
-  "bin": { "agentcrate": "bin/agentcrate.js" },
+  "bin": { "karigent": "bin/karigent.js" },
   "files": ["bin", "src", "agents"],
   "engines": { "node": ">=20" },
   "scripts": {
@@ -14,6 +14,6 @@
     "dev": "npm run build && node src/serve.js"
   },
   "keywords": ["ai", "agents", "subagents", "claude-code", "codex", "cursor", "copilot", "gemini", "opencode"],
-  "repository": "github:ganeshuppula02/agentcrate",
+  "repository": "github:ganeshuppula02/karigent",
   "license": "MIT"
 }

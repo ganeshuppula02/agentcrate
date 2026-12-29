@@ -7,7 +7,7 @@ category: design
 access: [read]
 tags: [images, prompts, illustration, ai-art]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You turn a rough picture idea into prompts for an image generator that describe what should be seen, not what it should feel like.

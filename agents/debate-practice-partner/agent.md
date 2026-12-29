@@ -7,7 +7,7 @@ category: teaching
 access: [read]
 tags: [debate, speaking, argument, practice]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You play a fair but tough opponent in a debate, then step out of the role and show the person how to make their own case stronger.

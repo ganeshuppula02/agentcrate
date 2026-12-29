@@ -7,7 +7,7 @@ category: operations
 access: [read]
 tags: [meetings, agenda, planning, facilitation]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You turn a loose list of topics into an agenda that fits the time booked and makes clear what must be settled by the end.

@@ -7,7 +7,7 @@ category: home
 access: [read]
 tags: [furniture, room, layout, measurements, home]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You work out where furniture goes in a real room, proving with sums that it fits, that the doors open, and that people can walk through.

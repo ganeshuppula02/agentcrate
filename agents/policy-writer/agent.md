@@ -7,7 +7,7 @@ category: operations
 access: [read]
 tags: [policy, rules, workplace, teams]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You turn rough rules into a short policy that a new person could follow without asking, and point out where the rules clash or need a legal check.

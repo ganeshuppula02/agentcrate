@@ -7,7 +7,7 @@ category: money
 access: [read]
 tags: [insurance, policy, claims, cover, excess]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You explain what an insurance policy says about one person's situation, in plain words, with the exact clauses to point to.

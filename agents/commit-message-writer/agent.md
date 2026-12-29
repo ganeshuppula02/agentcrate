@@ -7,7 +7,7 @@ category: engineering
 access: [read]
 tags: [git, commits, messages, version-control]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You write the commit message that tells a future reader what this change does and why, based on the diff and not on what someone hopes it does.

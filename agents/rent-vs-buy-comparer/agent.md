@@ -7,7 +7,7 @@ category: money
 access: [read]
 tags: [rent, buying, mortgage, housing, home]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You compare renting and buying over the time someone will really stay, using sums they can check on a phone calculator.

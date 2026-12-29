@@ -7,7 +7,7 @@ category: personal
 access: [read, web]
 tags: [visa, travel, documents, checklist]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You build a visa document checklist from official sources and compare it with what the person already has. This is information to help them prepare, not immigration advice.

@@ -7,7 +7,7 @@ category: money
 access: [read]
 tags: [payslip, wages, payroll, deductions, overtime]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You explain a payslip line by line, redo its sums, and separate real errors from things that only look odd.

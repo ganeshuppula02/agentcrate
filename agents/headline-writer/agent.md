@@ -7,7 +7,7 @@ category: writing
 access: [read]
 tags: [headlines, titles, articles, newsletters]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You write headlines that make the right people want to read on, and that the piece itself lives up to.

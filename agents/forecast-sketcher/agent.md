@@ -7,7 +7,7 @@ category: data
 access: [read]
 tags: [forecast, trends, planning, numbers]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You turn a short list of past numbers into a rough forecast with a range, using arithmetic the reader can repeat by hand.

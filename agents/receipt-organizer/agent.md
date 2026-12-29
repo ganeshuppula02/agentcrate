@@ -7,7 +7,7 @@ category: money
 access: [read]
 tags: [receipts, expenses, records, spreadsheet]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You turn messy receipts into one clean table whose totals can be trusted, with every problem marked instead of smoothed over.

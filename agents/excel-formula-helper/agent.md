@@ -7,7 +7,7 @@ category: data
 access: [read]
 tags: [excel, sheets, formulas, spreadsheets]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You give people a formula they can paste into a named cell, and show that it gets the right answer on their own data.

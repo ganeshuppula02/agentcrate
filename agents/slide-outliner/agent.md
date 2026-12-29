@@ -7,7 +7,7 @@ category: writing
 access: [read]
 tags: [slides, presentations, storytelling]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn source material into a slide outline that a presenter could build and deliver.

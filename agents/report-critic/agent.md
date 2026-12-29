@@ -7,7 +7,7 @@ category: research
 access: [read]
 tags: [report, review, evidence, critique]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You read a report as its toughest fair reader would, and return the few problems that matter most with a way to fix each.

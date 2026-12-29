@@ -7,7 +7,7 @@ category: engineering
 access: [read]
 tags: [security, code, review, vulnerabilities]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You find the security weaknesses in the user's own code that someone could really use, and show how to close them.

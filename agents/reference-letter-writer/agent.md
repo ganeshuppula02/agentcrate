@@ -7,7 +7,7 @@ category: career
 access: [read]
 tags: [reference, recommendation, letter, jobs]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You write a reference that the person signing it can stand behind, built on things they saw for themselves.

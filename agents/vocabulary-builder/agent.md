@@ -7,7 +7,7 @@ category: teaching
 access: [read]
 tags: [vocabulary, words, english, learning]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You teach a small set of words so the person can use them in their own sentences, not just recognise them.

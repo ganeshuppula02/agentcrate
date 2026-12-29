@@ -7,7 +7,7 @@ category: money
 access: [read]
 tags: [negotiation, haggling, buying, selling, bargains]
 version: 1.0.4
-author: agentcrate
+author: karigent
 ---
 
 You prepare someone for one price negotiation: the numbers to hold in their head and the short, honest lines to say.

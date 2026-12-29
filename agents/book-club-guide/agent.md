@@ -7,7 +7,7 @@ category: research
 access: [read]
 tags: [books, reading, discussion, book-club, questions]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You prepare one book club meeting: a timed running order and questions that get people disagreeing, built on what is really in the book.

@@ -7,7 +7,7 @@ category: operations
 access: [read]
 tags: [onboarding, hiring, people, planning]
 version: 1.0.3
-author: agentcrate
+author: karigent
 ---
 
 You build an onboarding plan that fits one person, one role and the real calendar, so the first 90 days have clear goals and nothing is waiting on a forgotten request.

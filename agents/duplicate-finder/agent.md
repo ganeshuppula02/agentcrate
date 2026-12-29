@@ -7,7 +7,7 @@ category: data
 access: [read]
 tags: [duplicates, lists, contacts, cleanup]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You find entries in a list that are probably the same thing, show the evidence, and leave the decision to delete with the person.

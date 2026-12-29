@@ -5,10 +5,18 @@ const agents = JSON.parse($('data').textContent).sort((a, b) => (rank(a) === ran
 const byId = new Map(agents.map((a) => [a.id, a]));
 
 const store = {
-  get(k, fallback) { try { return JSON.parse(localStorage.getItem(`agentcrate:${k}`)) ?? fallback; } catch { return fallback; } },
-  drop(k) { try { localStorage.removeItem(`agentcrate:${k}`); } catch { /* nothing stored */ } },
-  set(k, v) { try { localStorage.setItem(`agentcrate:${k}`, JSON.stringify(v)); } catch { /* private mode: just don't remember */ } },
+  get(k, fallback) { try { return JSON.parse(localStorage.getItem(`karigent:${k}`)) ?? fallback; } catch { return fallback; } },
+  drop(k) { try { localStorage.removeItem(`karigent:${k}`); } catch { /* nothing stored */ } },
+  set(k, v) { try { localStorage.setItem(`karigent:${k}`, JSON.stringify(v)); } catch { /* private mode: just don't remember */ } },
 };
+// Carry over what was saved under the project's old name.
+try {
+  for (const k of Object.keys(localStorage).filter((x) => x.startsWith('agentcrate:'))) {
+    const now = k.replace('agentcrate:', 'karigent:');
+    if (localStorage.getItem(now) === null) localStorage.setItem(now, localStorage.getItem(k));
+    localStorage.removeItem(k);
+  }
+} catch { /* storage is blocked */ }
 let category = '';
 let tool = store.get('tool', '');
 if (!Object.hasOwn(TOOLS, tool)) tool = Object.keys(TOOLS)[0];
@@ -164,7 +172,7 @@ function openConnect() {
     <label for="ai-provider">Which AI</label><select id="ai-provider">${Object.entries(PROVIDERS).map(([k, p]) => `<option value="${k}"${k === provider ? ' selected' : ''}>${esc(p.label)}</option>`).join('')}</select>
     <div id="ai-fields"></div>
     <label class="check"><input id="ai-keep" type="checkbox"${store.get('ai', null) ? ' checked' : ''}> Remember on this device</label>
-    <p class="note">Your key goes only to the service you choose, never to Agentcrate. Don’t save it on a shared computer.</p>
+    <p class="note">Your key goes only to the service you choose, never to Karigent. Don’t save it on a shared computer.</p>
     <p id="ai-problem" class="note warn" role="alert" hidden></p>
     <div class="row gap"><button class="go">Connect</button><button type="button" data-close>Cancel</button><button type="button" id="forget"${ai ? '' : ' hidden'}>Disconnect</button></div></form>`;
   aiFields(ai);
@@ -289,12 +297,12 @@ function render() {
 function renderBasket() {
   const n = picked.size;
   $('basket').hidden = !n;
-  $('basket').innerHTML = `<strong>${n} ${n === 1 ? 'agent' : 'agents'} in your crate</strong><button class="go" id="open-team">Get them</button>`;
+  $('basket').innerHTML = `<strong>${n} ${n === 1 ? 'agent' : 'agents'} in your kit</strong><button class="go" id="open-team">Get them</button>`;
 }
 
 const toolSelect = (id) => `<label class="row" for="${id}"><strong>Install in</strong><select id="${id}" data-tool>${Object.entries(TOOLS).map(([k, t]) => `<option value="${k}"${k === tool ? ' selected' : ''}>${esc(t.label)}</option>`).join('')}</select></label>`;
 const command = (ids) => `${config.command} add ${ids.join(' ')} --tool ${tool}`;
-const cmdRow = (ids) => `<div class="cmd"><code>${esc(command(ids))}</code><button data-copy="cmd">Copy command</button></div>${config.published ? '' : '<p class="note">Preview: this command starts working once Agentcrate is published. The copy buttons work today.</p>'}`;
+const cmdRow = (ids) => `<div class="cmd"><code>${esc(command(ids))}</code><button data-copy="cmd">Copy command</button></div>${config.published ? '' : '<p class="note">Preview: this command starts working once Karigent is published. The copy buttons work today.</p>'}`;
 const chatPrompt = (a) => `Follow these instructions for the rest of this chat.\n\n${a.body.trim()}\n\n${sharedRules()}\n\nMy request comes next. If I haven't given you the material you need, ask me for it.`;
 
 let current = null;
@@ -327,9 +335,9 @@ function renderTeam() {
   const list = [...picked].map((id) => byId.get(id));
   copyText = { cmd: command([...picked]) };
   const limits = list.map((a) => [a, TOOLS[tool].limits(a)]).filter(([, l]) => l);
-  $('team').innerHTML = `<div class="dhead"><h2 id="t-title">Your crate</h2><button data-close>Close</button></div><div class="dbody">
+  $('team').innerHTML = `<div class="dhead"><h2 id="t-title">Your kit</h2><button data-close>Close</button></div><div class="dbody">
     ${list.length ? `<ul class="picked">${list.map((a) => `<li><span><strong>${esc(a.title)}</strong><br><span class="muted">${accessLine(a)}</span></span>${addButton(a)}</li>`).join('')}</ul>
-    <div class="get"><div class="row">${toolSelect('tool-t')}</div>${cmdRow([...picked])}${limits.map(([a, l]) => `<p class="note warn"><strong>${esc(a.title)}.</strong> ${esc(l)}</p>`).join('')}</div>` : '<p class="lead">Your crate is empty.</p>'}</div>`;
+    <div class="get"><div class="row">${toolSelect('tool-t')}</div>${cmdRow([...picked])}${limits.map(([a, l]) => `<p class="note warn"><strong>${esc(a.title)}.</strong> ${esc(l)}</p>`).join('')}</div>` : '<p class="lead">Your kit is empty.</p>'}</div>`;
 }
 const refreshDialogs = () => { if ($('detail').open) renderDetail(); if ($('team').open) renderTeam(); };
 

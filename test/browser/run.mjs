@@ -70,7 +70,7 @@ try {
   await p.press('#box', 'Control+Enter');
   await p.waitForFunction(() => document.querySelectorAll('.answer').length === 2 && document.querySelector('#save'));
   assert.deepEqual(seen[1].q.messages.map((m) => m.role), ['system', 'user', 'assistant', 'user']);
-  assert.equal(await p.evaluate(() => localStorage.getItem('agentcrate:ai')), null, 'not remembered unless asked');
+  assert.equal(await p.evaluate(() => localStorage.getItem('karigent:ai')), null, 'not remembered unless asked');
   const [dl] = await Promise.all([p.waitForEvent('download'), p.click('#save')]);
   assert.equal(dl.suggestedFilename(), 'meal-planner.md');
   assert.equal(await p.evaluate(() => { const d = document.querySelector('#detail'); return d.scrollWidth - d.clientWidth; }), 0);

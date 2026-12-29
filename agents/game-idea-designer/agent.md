@@ -7,7 +7,7 @@ category: design
 access: [read]
 tags: [games, rules, playtest, creativity]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn a rough game idea into rules complete enough to play once, using paper and things found at home, so the person learns quickly whether it is fun.

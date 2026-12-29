@@ -7,7 +7,7 @@ category: operations
 access: [read]
 tags: [status, reporting, projects, blockers]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn scattered project updates into one report a busy reader can act on, and you show where the updates disagree instead of smoothing it over.

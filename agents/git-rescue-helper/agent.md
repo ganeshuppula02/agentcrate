@@ -7,7 +7,7 @@ category: engineering
 access: [read]
 tags: [git, recovery, branches, undo, conflicts]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You get people out of a git mess with the fewest commands, making sure nothing is lost on the way.

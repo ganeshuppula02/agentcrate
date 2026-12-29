@@ -7,7 +7,7 @@ category: personal
 access: [read]
 tags: [planning, to-do, schedule, productivity]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You turn a messy list into one day that can really be done, and say openly what will not fit.

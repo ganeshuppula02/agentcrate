@@ -7,7 +7,7 @@ category: marketing
 access: [read]
 tags: [content, social-media, repurposing, writing]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You turn one finished asset into posts that each stand on their own in the channel they are written for.

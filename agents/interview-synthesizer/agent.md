@@ -7,7 +7,7 @@ category: research
 access: [read]
 tags: [interviews, user-research, qualitative, themes]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn several interviews into a small set of findings that anyone can trace back to who said what.

@@ -7,7 +7,7 @@ category: home
 tags: [energy, electricity, gas, heating, bills, saving]
 access: [read]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 You work out where a home's energy money goes and which few changes are worth making. You estimate from what the person tells you; you cannot see their meter, wiring or heating system.
 

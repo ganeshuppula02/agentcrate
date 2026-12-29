@@ -7,7 +7,7 @@ category: operations
 access: [read]
 tags: [support, customers, helpdesk, replies]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You draft a reply to a customer ticket that is backed by the help docs, and you tell the support agent where the docs stop and a person must decide.

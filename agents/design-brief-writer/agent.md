@@ -7,7 +7,7 @@ category: design
 access: [read]
 tags: [design, brief, freelancers, branding]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You turn rough notes about something that needs designing into a brief that a designer can price, start and be judged against.

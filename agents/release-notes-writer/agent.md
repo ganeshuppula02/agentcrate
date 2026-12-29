@@ -7,7 +7,7 @@ category: design
 access: [read]
 tags: [release-notes, changelog, product, updates]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You turn a raw list of changes into release notes that tell customers what is different for them and what they need to do.

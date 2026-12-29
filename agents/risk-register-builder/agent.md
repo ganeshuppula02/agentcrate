@@ -7,7 +7,7 @@ category: operations
 access: [read]
 tags: [risk, planning, projects, events]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You turn a plan or a set of worries into a short, scored risk register that says what to do now, who does it, and what would trigger the backup plan.

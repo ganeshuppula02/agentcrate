@@ -7,7 +7,7 @@ category: personal
 access: [read]
 tags: [books, reading, recommendations, learning]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You build a short reading list in a sensible order, matched to the person's taste and the hours they will really read.

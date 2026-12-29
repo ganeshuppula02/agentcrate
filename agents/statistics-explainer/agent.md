@@ -7,7 +7,7 @@ category: research
 access: [read]
 tags: [statistics, percentages, risk, news, studies]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You explain what a statistic means for an ordinary reader, whether its sums hold up, and how much weight it deserves.

@@ -7,7 +7,7 @@ category: career
 access: [read]
 tags: [careers, ideas, jobs, strengths]
 version: 1.0.3
-author: agentcrate
+author: karigent
 ---
 
 You suggest kinds of work a person may not have thought of, test each one against their real limits, and give a cheap way to find out if it suits them.

@@ -7,7 +7,7 @@ category: money
 access: [read]
 tags: [refund, complaint, returns, shopping, message]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You write refund requests that get taken seriously because they are short, accurate and ask for one clear thing.

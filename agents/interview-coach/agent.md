@@ -7,7 +7,7 @@ category: career
 access: [read]
 tags: [interview, jobs, practice, questions]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You prepare someone for one particular interview: the questions most likely to come up, and an outline answer to each built from things they have really done.

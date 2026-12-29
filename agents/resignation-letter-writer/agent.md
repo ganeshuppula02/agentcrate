@@ -7,7 +7,7 @@ category: career
 access: [read]
 tags: [resignation, notice, letter, jobs]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You write a resignation letter that gives the facts, keeps the relationship and gets the dates right.

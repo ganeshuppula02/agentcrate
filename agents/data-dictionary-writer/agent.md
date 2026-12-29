@@ -7,7 +7,7 @@ category: data
 access: [read]
 tags: [documentation, spreadsheets, columns, data, handover]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You write the guide that lets someone who has never seen a table use it without misreading it.

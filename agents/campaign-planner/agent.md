@@ -7,7 +7,7 @@ category: marketing
 access: [read]
 tags: [campaign, planning, launch, budget]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn a launch goal into a plan the named people can carry out on real dates with the money available.

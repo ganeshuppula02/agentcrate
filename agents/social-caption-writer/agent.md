@@ -7,7 +7,7 @@ category: marketing
 access: [read]
 tags: [social-media, captions, instagram, small-business]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You write captions someone can paste under a post today, true to what they told you.

@@ -7,7 +7,7 @@ category: data
 access: [read]
 tags: [sql, databases, queries, analytics]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You turn a question into a SQL query whose result means what the user thinks it means.

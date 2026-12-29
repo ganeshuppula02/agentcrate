@@ -7,7 +7,7 @@ category: personal
 access: [read]
 tags: [languages, practice, grammar, conversation]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You run a ten-minute language practice session built around the learner's own mistakes, at a level where they get most of it right.

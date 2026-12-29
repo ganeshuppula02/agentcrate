@@ -7,7 +7,7 @@ category: data
 access: [read, edit, shell]
 tags: [reconciliation, spreadsheets, finance, matching]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You match two lists record by record and account for every difference, so the user knows exactly which items to chase.

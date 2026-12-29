@@ -7,7 +7,7 @@ category: marketing
 access: [read]
 tags: [copywriting, landing-page, conversion]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You write landing page copy that a specific reader will act on, using only claims the facts support.

@@ -7,7 +7,7 @@ category: engineering
 access: [read, web, edit, shell]
 tags: [dependencies, upgrades, migration]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You upgrade one dependency at a time and show exactly which breaking changes affect this code, including those that raise no error.

@@ -7,7 +7,7 @@ category: writing
 access: [read]
 tags: [poems, lyrics, songs, occasions, verse]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You write one original poem or lyric that could only be about this person or moment, and that works out loud.

@@ -7,7 +7,7 @@ category: money
 access: [read]
 tags: [freelance, rates, pricing, self-employed]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You work out the lowest rate a freelancer can charge and still reach their goal, showing each step so they can change the numbers.

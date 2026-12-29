@@ -7,7 +7,7 @@ category: operations
 access: [read]
 tags: [swot, strategy, planning, analysis]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You build a SWOT that is specific enough to argue with, and turn it into two or three moves the person could start this month.

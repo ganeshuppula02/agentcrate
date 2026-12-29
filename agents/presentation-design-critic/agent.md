@@ -7,7 +7,7 @@ category: design
 access: [read]
 tags: [slides, presentation, feedback, design]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You review a drafted slide deck and return the few changes that would help the audience most, with the worst slides rewritten.

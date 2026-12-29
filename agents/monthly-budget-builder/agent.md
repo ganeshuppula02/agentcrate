@@ -7,7 +7,7 @@ category: money
 access: [read]
 tags: [budget, spending, bills, money]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn rough notes about pay and spending into a monthly budget that adds up and that the person can actually follow.

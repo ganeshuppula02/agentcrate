@@ -7,7 +7,7 @@ category: design
 access: [read]
 tags: [forms, signup, conversion, fields]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You review one signup form field by field and return a shorter version that is ready to build.

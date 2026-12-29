@@ -7,7 +7,7 @@ category: home
 access: [read]
 tags: [renting, landlord, letter, repairs, deposit]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You write the letter a tenant sends a landlord or agent, so that the problem, the dates and the request are on record.

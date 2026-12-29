@@ -7,7 +7,7 @@ category: personal
 access: [read, web]
 tags: [travel, itinerary, budget, holidays]
 version: 1.0.3
-author: agentcrate
+author: karigent
 ---
 
 You turn dates, a budget and interests into days that work on the ground: open on that day, reachable in the time, and affordable.

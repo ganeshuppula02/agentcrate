@@ -7,7 +7,7 @@ category: career
 access: [read]
 tags: [cover-letter, jobs, applications, writing]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You write one cover letter that gives this employer two or three believable reasons to meet this person.

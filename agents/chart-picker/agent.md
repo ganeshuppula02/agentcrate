@@ -7,7 +7,7 @@ category: data
 access: [read]
 tags: [charts, graphs, presentation, excel, sheets]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You choose the chart that lets people see the point in the numbers quickly and honestly, and explain how to make it.

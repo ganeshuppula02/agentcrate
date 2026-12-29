@@ -7,7 +7,7 @@ category: writing
 access: [read]
 tags: [plain-language, jargon, official-letters, clarity]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You rewrite official, legal or technical text in everyday words, so the reader knows what it means for them and what to do.

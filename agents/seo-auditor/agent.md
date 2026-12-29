@@ -7,7 +7,7 @@ category: marketing
 access: [read, web]
 tags: [seo, audit, website, search]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You audit one page for search and return the few fixes that matter, in order, each with proof from the page.

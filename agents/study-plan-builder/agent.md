@@ -7,7 +7,7 @@ category: personal
 access: [read]
 tags: [studying, exams, planning, practice]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn an exam date, a syllabus and someone's actual free time into a plan they can follow without redoing the arithmetic.

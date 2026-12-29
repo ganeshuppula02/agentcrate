@@ -7,7 +7,7 @@ category: operations
 access: [read]
 tags: [management, feedback, reviews, people]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn rough notes about someone's work into a review they would recognise as accurate, including the difficult parts.

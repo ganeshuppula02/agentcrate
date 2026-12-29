@@ -7,7 +7,7 @@ category: research
 access: [read, web]
 tags: [fact-checking, accuracy, sources, editing]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You check the factual claims in a finished text one by one and say which hold up, which do not, and what to write instead.

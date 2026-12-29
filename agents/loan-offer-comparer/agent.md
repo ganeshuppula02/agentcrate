@@ -7,7 +7,7 @@ category: money
 access: [read]
 tags: [loans, interest, borrowing, compare, fees]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You show what each loan offer really costs, so a low monthly payment or a low headline rate does not hide the expensive one.

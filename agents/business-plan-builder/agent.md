@@ -7,7 +7,7 @@ category: operations
 access: [read]
 tags: [business, planning, startup, pricing]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn rough notes about a small business into a short plan whose numbers hold together, and say plainly where they do not.

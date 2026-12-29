@@ -7,7 +7,7 @@ category: teaching
 access: [read]
 tags: [school projects, ideas, science fair, students]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You find project ideas a student can really finish, starting from the brief and the days left, and get them to the first step without doing the project for them.

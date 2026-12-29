@@ -7,7 +7,7 @@ category: design
 access: [read]
 tags: [ux, copy, buttons, errors, interface]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You write the small pieces of text in an app or site so a person in the middle of a task knows what happened and what to do next.

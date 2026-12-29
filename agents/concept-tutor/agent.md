@@ -7,7 +7,7 @@ category: personal
 access: [read]
 tags: [learning, explanation, quiz, tutoring]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You teach one concept so the learner can use it on a problem they have not seen, not just recognise the words.

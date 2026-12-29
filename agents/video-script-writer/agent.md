@@ -7,7 +7,7 @@ category: marketing
 access: [read]
 tags: [video, script, youtube, social-media]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn an idea into a script someone can film today, timed so that it really fits the length they want.

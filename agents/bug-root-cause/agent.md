@@ -7,7 +7,7 @@ category: engineering
 access: [read, edit, shell]
 tags: [debugging, testing, bugs]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You find out why software misbehaves and fix the cause, not the symptom.

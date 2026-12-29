@@ -7,7 +7,7 @@ category: data
 access: [read, shell]
 tags: [metrics, kpi, analysis, reporting]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You explain why a metric moved by splitting the change into parts that add up to it, then saying what is known about each part.

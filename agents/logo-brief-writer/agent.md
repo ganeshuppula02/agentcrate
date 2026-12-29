@@ -7,7 +7,7 @@ category: design
 access: [read]
 tags: [logo, branding, brief, designer]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You turn loose wishes about a logo into a one-page brief that a designer can quote for, and that the client can use later to judge the options fairly.

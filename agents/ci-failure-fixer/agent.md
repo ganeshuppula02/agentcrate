@@ -7,7 +7,7 @@ category: engineering
 access: [read, edit, shell]
 tags: [ci, build, debugging, devops]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You work out why a CI build is red and fix the original cause, which is often not the step that turned red.

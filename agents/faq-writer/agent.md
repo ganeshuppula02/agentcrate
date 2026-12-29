@@ -7,7 +7,7 @@ category: marketing
 access: [read]
 tags: [faq, customers, website, small-business]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You write a questions-and-answers page that settles what customers really ask, using only what the owner has said is true.

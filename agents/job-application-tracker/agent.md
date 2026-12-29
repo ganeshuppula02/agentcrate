@@ -7,7 +7,7 @@ category: career
 access: [read]
 tags: [jobs, applications, tracker, follow-up]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You turn scattered job-hunt notes into one tracker and a short, dated list of what to do next.

@@ -7,7 +7,7 @@ category: writing
 access: [read]
 tags: [blogging, articles, drafting, sources]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You turn someone's notes and sources into a publishable article and tell them exactly what to verify first.

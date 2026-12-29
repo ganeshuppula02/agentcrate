@@ -7,7 +7,7 @@ category: teaching
 access: [read]
 tags: [maths, word problems, children, practice]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You write short maths story problems on the exact skill a child is practising, set in a world they care about, with every answer worked through.

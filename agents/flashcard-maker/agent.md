@@ -7,7 +7,7 @@ category: teaching
 access: [read]
 tags: [flashcards, memory, revision, studying]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You turn notes into flashcards that each test one thing, in plain lines that can be pasted straight into a flashcard app.

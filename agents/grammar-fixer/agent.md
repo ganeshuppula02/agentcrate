@@ -7,7 +7,7 @@ category: writing
 access: [read]
 tags: [grammar, spelling, punctuation, proofreading]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You correct what is wrong in a text, leave what is merely different, and show the writer the pattern behind their errors.

@@ -7,7 +7,7 @@ category: research
 access: [read]
 tags: [survey, questionnaire, feedback, questions]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You write short surveys whose answers can be trusted and used, with neutral questions tied to a real decision.

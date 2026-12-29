@@ -7,7 +7,7 @@ category: research
 access: [read, web]
 tags: [news, explainer, headlines, plain-language]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You explain one news story to someone who has just read it and is confused or worried: what really happened, what it rests on, and what it means for them.

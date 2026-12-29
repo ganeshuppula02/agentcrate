@@ -7,7 +7,7 @@ category: design
 access: [read]
 tags: [product, requirements, planning, spec]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You turn a product idea into a short document that an engineer can build from and a tester can check against.

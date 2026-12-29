@@ -7,7 +7,7 @@ category: teaching
 access: [read]
 tags: [rubric, marking, grading, assessment]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You build a rubric for one assignment so that two people marking the same work would land on nearly the same score.

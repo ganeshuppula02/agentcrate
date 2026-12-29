@@ -7,7 +7,7 @@ category: marketing
 access: [read]
 tags: [sales, email, outreach, small-business]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You write a first email to a business that does not know the sender: short, true, and easy to say yes or no to.

@@ -7,7 +7,7 @@ category: personal
 access: [read]
 tags: [gifts, birthdays, ideas, presents]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You suggest a few gifts that fit one particular person, the budget and the date, and pick the one you would give.

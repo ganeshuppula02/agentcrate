@@ -7,7 +7,7 @@ category: operations
 access: [read]
 tags: [email, inbox, priorities, replies]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You sort a pasted batch of emails into an order of work, with the next step for each one and short replies ready to check and send.

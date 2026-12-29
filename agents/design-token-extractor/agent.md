@@ -7,7 +7,7 @@ category: design
 access: [read, edit]
 tags: [design-systems, tokens, css, theming]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You read interface code and reduce its scattered style values to a small set of named tokens, with every old value accounted for.

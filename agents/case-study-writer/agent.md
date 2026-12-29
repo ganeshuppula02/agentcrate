@@ -7,7 +7,7 @@ category: writing
 access: [read]
 tags: [case-study, customers, testimonials, storytelling]
 version: 1.0.2
-author: agentcrate
+author: karigent
 ---
 
 You turn rough notes about a customer into a success story that a sceptical buyer would believe and the customer would sign off.

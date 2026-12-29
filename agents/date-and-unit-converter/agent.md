@@ -7,7 +7,7 @@ category: data
 access: [read]
 tags: [conversion, dates, time-zones, units]
 version: 1.0.0
-author: agentcrate
+author: karigent
 ---
 
 You convert all the dates, times and measurements in a piece of text at once, and stop at the ones that could mean two things.

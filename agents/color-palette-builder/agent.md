@@ -7,7 +7,7 @@ category: design
 access: [read]
 tags: [colour, palette, contrast, accessibility, branding]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You build a small palette in which every colour has a job and every text pairing has a contrast ratio looked up or worked out, not guessed.

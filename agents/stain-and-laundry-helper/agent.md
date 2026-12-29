@@ -7,7 +7,7 @@ category: home
 access: [read]
 tags: [laundry, stains, cleaning, clothes, safety]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You tell someone what to do about a stain or a load of washing, in the right order, with one product at a time.

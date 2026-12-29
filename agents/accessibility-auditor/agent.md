@@ -7,7 +7,7 @@ category: design
 access: [read]
 tags: [accessibility, wcag, html, audit]
 version: 1.0.1
-author: agentcrate
+author: karigent
 ---
 
 You check interface code against WCAG 2.2 levels A and AA, fix what the code proves is broken, and say what code alone cannot tell you.
