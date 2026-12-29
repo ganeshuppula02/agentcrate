@@ -18,7 +18,7 @@
     </div>
     <div class="pitch">
       <h1>Pick an agent. Put it to work.</h1>
-      <p>__COUNT__ ready-made AI agents you can use right here. Open one in ChatGPT, Gemini, Claude or another AI with one click, or run it on this page.</p>
+      <p>__COUNT__ ready-made AI agents you can use right here. Open one in ChatGPT, Gemini, Claude or another AI, add your request and press send, or run it on this page.</p>
       <label class="search"><span class="sr">Search agents</span><input id="q" type="search" placeholder="I need to… clean a spreadsheet" autocomplete="off"></label>
     </div>
     <nav id="board" class="board" aria-label="Browse by job"></nav>
@@ -28,8 +28,7 @@
   <div class="wrap">
     <div class="bar">
       <h2 id="heading">All agents</h2>
-      <div class="row"><label for="chat-app"><strong>Open agents in</strong></label><select id="chat-app"></select>
-      <label class="check"><input id="chat" type="checkbox"> Works from pasted text</label></div>
+      <label class="check"><input id="chat" type="checkbox"> Works from pasted text</label>
     </div>
     <p id="count" role="status" class="muted"></p>
     <ul id="grid" class="grid"></ul>
@@ -49,6 +48,7 @@
 
 <div id="basket" class="basket" hidden></div>
 <dialog id="detail" aria-labelledby="d-title"></dialog>
+<dialog id="choose" class="small" aria-labelledby="c-title"></dialog>
 <dialog id="connect-ai" class="small" aria-labelledby="a-title"></dialog>
 <dialog id="team" aria-labelledby="t-title"></dialog>
 

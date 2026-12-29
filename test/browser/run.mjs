@@ -121,32 +121,40 @@ try {
   // Copy link, from the agent and from its card. The address it names must exist.
   await p.context().grantPermissions(['clipboard-read', 'clipboard-write']);
   const clip = () => p.evaluate(() => navigator.clipboard.readText());
+  await p.click('#detail .else [data-choose]');
   await p.click('[data-copy=link]');
   await p.waitForSelector('text=Copied');
   assert.match(await clip(), /Be my Meal Planner\..*\/ai\/meal-planner\.txt$/);
   assert.match(fs.readFileSync(path.join(dist, 'ai/meal-planner.txt'), 'utf8'), /INSTRUCTIONS[\s\S]*## Workflow/);
 
-  // Open in an AI app: the message, and what the visitor typed, are filled in.
+  // Open in an AI app: the message waits in the box, with a place for the visitor's request.
   await p.context().route(/chatgpt|gemini|claude\.ai/, (r) => r.fulfill({ body: 'app' }));
   const follow = async (sel) => { const [tab] = await Promise.all([p.context().waitForEvent('page'), p.click(sel)]); await tab.waitForLoadState(); const url = tab.url(); await tab.close(); return url; };
-  if (!(await p.isVisible('#box'))) throw new Error('no box');
-  await p.fill('#box', 'dinners & lunches for 2');
-  let url = new URL(await follow('#detail [data-open=ChatGPT]'));
+  let url = new URL(await follow('#choose [data-open=ChatGPT]'));
+  await p.click('#choose [data-close]');
   assert.equal(url.host, 'chatgpt.com');
-  assert.match(url.searchParams.get('q'), /^Be my Meal Planner\.[\s\S]*My request:\ndinners & lunches for 2$/);
+  assert.equal(url.searchParams.has('q'), false); // "?q=" would send it
+  assert.match(url.searchParams.get('prompt'), /^Be my Meal Planner\.[\s\S]*My request: $/);
+  // Typed text goes along, from the button by the box too.
+  await p.fill('#box', 'dinners & lunches for 2');
+  await p.click('#ask [data-choose]');
+  url = new URL(await follow('#choose [data-open=Claude]'));
+  assert.match(url.searchParams.get('q'), /My request: dinners & lunches for 2$/);
+  await p.click('#choose [data-close]');
   // A long request doesn't fit in an address, so it goes on the clipboard.
   await p.fill('#box', 'x'.repeat(9000));
-  url = new URL(await follow('#detail [data-open=Claude]'));
+  await p.click('#ask [data-choose]');
+  url = new URL(await follow('#choose [data-open=Claude]'));
   assert.match(url.searchParams.get('q'), /paste my request/);
   assert.equal(await clip(), 'x'.repeat(9000));
-  assert.equal(await p.inputValue('#box'), 'x'.repeat(9000));
+  await p.click('#choose [data-close]');
   await p.click('#detail [data-close]');
-  // The choice is remembered on every card.
-  assert.equal(await p.textContent('[data-agent=scam-checker].open'), 'Open in Claude');
-  await p.selectOption('#chat-app', 'Gemini');
-  await p.waitForSelector('text=Open in Gemini');
-  assert.match(await follow('[data-agent=scam-checker].open'), /^https:\/\/gemini\.google\.com\/app/);
-  assert.match(await clip(), /ai\/scam-checker\.txt$/);
+  // From a card: every app is offered, and those that can't wait get no message in the address.
+  await p.click('[data-choose=scam-checker]');
+  assert.equal(await p.locator('#choose [data-open]').count(), 12);
+  for (const href of await p.$$eval('#choose [data-open]:not([data-open=ChatGPT],[data-open=Claude])', (l) => l.map((x) => x.href))) assert.equal(new URL(href).search, '');
+  assert.match(await follow('#choose [data-open=Gemini]'), /^https:\/\/gemini\.google\.com\/app$/);
+  assert.match(await clip(), /## Workflow[\s\S]*Two rules for every answer[\s\S]*My request: $/);
   assert.equal(await p.evaluate(() => document.querySelector('#detail').open), false);
 
   // Claude key, through the bundled SDK.
