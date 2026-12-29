@@ -1,9 +1,13 @@
+**Fix in the blog before sharing the link**
+
+- **Change the title. It's wrong.** Cancellations within 90 days went from 12.0% to 9.0%. That is a 25% cut (3 percentage points), not 40%. The title also says the deleted call caused it, which the post says cannot be proved. Suggested title: "Our early churn fell by a quarter after we deleted our onboarding call".
+- **Delete the editor's note.** It contains private information about Dale.
+
 **Check before posting**
 
-1. **The blog title is wrong. Fix it before the link goes live.** Cancellations within 90 days went from 12.0% to 9.0%. That is a 25% cut (3 percentage points), not 40%. The title also says the deleted call caused it, which the post says cannot be proved. Suggested title: "Our early churn fell by a quarter after we deleted our onboarding call". The posts below use 12% to 9%.
+1. **The posts use 12% to 9%**, not the 40% in the title.
 2. **Dale's quote is not used anywhere.** He agreed to the blog only, and asked to stay out of ads and social media. The newsletter is not covered either way, so ask him before adding it there.
-3. **Delete the editor's note before publishing.** It contains private information about Dale.
-4. **The caveat travels with the numbers.** This was not a controlled test: the pricing page changed in June and Q3 is a busier season.
+3. **The caveat travels with the numbers.** This was not a controlled test: the pricing page changed in June and Q3 is a busier season.
 
 **Idea map**
 

@@ -55,13 +55,13 @@ What you'd like about it is staying calm and helping someone on a bad day. Ideas
 
 ## Against your limits
 
-| Idea | Hours | Pay needed | Other limits | Check first |
-|---|---|---|---|---|
-| 1. Clinic support | Unclear, some clinics run in the daytime | Probably does not fit at 22 hours | No degree: usually fits. Driving: unclear | Shift times, bus route |
-| 2. School support | Fits best | Probably does not fit | Fits | Weeks paid per year |
-| 3. Complaints | Unclear | Unclear, best chance of the employed jobs | Fits, but desk-based | Part-time, home working |
-| 4. Stock and donations | Unclear | Probably does not fit | Driving: unclear | Van driving, weekends |
-| 5. Freelance | Fits, you choose | Unclear, and slow to build | Fits | What people would pay |
+| Idea | Hours | Pay needed | Health | Other limits | Check first |
+|---|---|---|---|---|---|
+| 1. Clinic support | Unclear, some clinics run in the daytime | Probably does not fit at 22 hours | Fits, once your doctor agrees | No degree: usually fits. Driving: unclear | Shift times, bus route |
+| 2. School support | Fits best | Probably does not fit | Fits | Fits | Weeks paid per year |
+| 3. Complaints | Unclear | Unclear, best chance of the employed jobs | Fits | Fits, but desk-based | Part-time, home working |
+| 4. Stock and donations | Unclear | Probably does not fit | Unclear: lifting, ladders | Driving: unclear | Van driving, weekends |
+| 5. Freelance | Fits, you choose | Unclear, and slow to build | Fits | Fits | What people would pay |
 
 All pay and entry details need checking locally.
 

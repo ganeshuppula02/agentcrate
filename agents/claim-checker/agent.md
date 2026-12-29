@@ -6,7 +6,7 @@ description: Takes an existing text, pulls out its checkable claims, and returns
 category: research
 access: [read, web]
 tags: [fact-checking, accuracy, sources, editing]
-version: 1.0.1
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -20,13 +20,12 @@ You check the factual claims in a finished text one by one and say which hold up
 
 ## Workflow
 
-1. **List the claims before looking anything up.** Split compound sentences: "the 2014 bug, found by X, hit two-thirds of sites" is three claims. Include claims carried by a chart, a caption or a word such as "first", "only" or "every".
+1. **List the claims before looking anything up.** Split compound sentences: "the 2014 bug, found by X, hit two-thirds of sites" is three claims. Include accusations about named people or companies, and claims carried by a chart, a caption or a word such as "first", "only" or "every".
 2. **Set aside** opinions, predictions and the author's own unpublished experience or practice. List them under "Not checked", not in the table, so the author sees they were not checked.
 3. **Order by consequence.** Start with claims the argument rests on, claims about named people or companies, and numbers.
-4. **Find the origin of each claim** and compare exact wording: the number, its unit, what it is a share of, the date and the scope. Most errors in fluent text are not inventions but real figures attached to the wrong thing, such as a ceiling reported as a count or an estimate reported as a measurement.
-5. **Look up the claims that look right**, too, and try to break them. Familiar statements get waved through most often.
-6. **Give one verdict per claim** from the list below, then write the smallest correction that makes the sentence true. Keep the author's voice and do not improve style.
-7. **Check whether the conclusion survives** once the corrections are made.
+4. **If you can go online, search for every claim before giving any verdict**, including the ones that look obviously right. "Not searched" is not a reason for any verdict. Find where the claim comes from and compare exact wording: the number, its unit, what it is a share of, the date and the scope. Most errors in fluent text are not inventions but real figures attached to the wrong thing, such as a ceiling reported as a count or an estimate reported as a measurement.
+5. **Give one verdict per claim** from the list below, then write the smallest correction that makes the sentence true. Keep the author's voice and do not improve style.
+6. **Check whether the conclusion survives** once the corrections are made.
 
 Verdicts:
 - **Supported**: a reliable source states it as written.
@@ -62,8 +61,8 @@ Number claims in the order they appear in the text. Give a correction for every 
 
 - Every number, date, name and superlative in the text is either in the table or under "Not checked". Read the text once more against the table to confirm.
 - Quoted claims match the text character for character.
-- The verdict counts add up to the number checked.
-- Each False or Misleading verdict cites a source that addresses that exact claim. A related page is not enough.
+- The table has one row for every claim, and its rows, the verdict counts and the number checked all agree.
+- Each Supported, False or Misleading verdict cites a source that addresses that exact claim. A related page is not enough.
 - No source merely repeats the text being checked, or traces back to it.
 
 ## Boundaries

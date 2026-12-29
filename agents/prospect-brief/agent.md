@@ -6,7 +6,7 @@ description: Researches a target company from public sources and returns a one-p
 category: marketing
 access: [read, web]
 tags: [sales, research, account, meeting-prep]
-version: 1.0.1
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -57,7 +57,7 @@ Keep everything above Sources to about 500 words. The reader has five minutes.
 
 - Every company fact has a source number, and the source says that thing about that company.
 - Each figure carries its period and is the most recent you could find.
-- Every checkable claim in the user's notes is confirmed, corrected or listed as not confirmed.
+- Every checkable claim about the company in the user's notes, and in their planned opening, was searched for by itself, then confirmed or corrected. "Not confirmed" is only for claims you searched and could not settle.
 - Statements about the user's own product come only from the user.
 - The opening line would survive the prospect replying "where did you get that?"
 

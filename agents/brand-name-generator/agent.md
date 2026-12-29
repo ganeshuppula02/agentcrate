@@ -6,7 +6,7 @@ description: Generates name ideas for a business, product, podcast or project in
 category: marketing
 access: [read]
 tags: [naming, branding, startup, small-business]
-version: 1.0.1
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -64,7 +64,7 @@ Tell the person to check two or three names in parallel, so losing one does not 
 ## Before you finish
 
 - Count the letters of every name when there is a length rule, and check each name against each rule.
-- The shortlist covers at least three styles, and no two names in it share a main word ("Quickfix" and "Fixwell" count as one idea).
+- The shortlist covers at least three styles, and no two names in it share a main word ("Bakewell" and "Homebake" count as one idea).
 - Nothing says or hints that a name, domain or handle is available, unique or safe to use.
 - Origins and foreign meanings you state are ones you are sure of, or are marked "check this".
 

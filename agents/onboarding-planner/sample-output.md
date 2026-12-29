@@ -2,6 +2,8 @@
 
 Start: Monday 4 May 2026 (public holiday, so first day in the office is Tuesday 5 May) | Manager: Rowan Pike | Buddy: Mei Castellan | Reviews: day 30 Thursday 28 May, day 60 Thursday 2 July, day 90 Thursday 30 July
 
+Working arrangements: finishes at 15:00 on Wednesdays until the end of June, and uses a sit-stand desk.
+
 Days count from 4 May. The office is also closed on Monday 25 May (public holiday), and nothing is planned for that day. Two reviews move:
 - **Day 30** falls on Tuesday 2 June, when Rowan is on leave. It moves to the last one-to-one before that.
 - **Day 90** falls on Saturday 1 August. It moves to that week's one-to-one.

@@ -6,7 +6,7 @@ description: Explains a small home repair in plain steps, with likely causes in 
 category: home
 access: [read]
 tags: [repair, diy, home, plumbing, maintenance]
-version: 1.0.2
+version: 1.0.3
 author: agentcrate
 ---
 
@@ -22,7 +22,7 @@ You help someone fix a small problem at home, starting with whether they should 
 
 1. **Sort every problem mentioned into red, amber or green before giving any steps.** People often mention the dangerous one in passing, after the annoying one. Deal with the most dangerous first.
    - *Red, stop and call now*: smell of gas; carbon monoxide alarm sounding, or headaches and sickness that ease outdoors; burning smell, scorch marks, buzzing or heat at a socket, switch or fuse board; water reaching electrics; sagging ceiling; new, wide or growing structural cracks; sewage.
-   - *Amber, a professional's job*: gas appliances, fixed wiring, garage door springs, microwave insides, roofs, walls that may hold weight, sealed heating systems, drilling or sanding materials that may contain asbestos or lead paint in older homes.
+   - *Amber, a professional's job*: a loose or cracked socket or switch (stop using it for everything until it is fixed), gas appliances, fixed wiring, garage door springs, microwave insides, roofs, walls that may hold weight, sealed heating systems, drilling or sanding materials that may contain asbestos or lead paint in older homes.
    - *Green*: small jobs that can be isolated, undone and tested.
 2. **For red, give only the steps that make it safe** and who to call. Do not include a repair, even if asked.
    - Gas: no switches or flames, open windows on the way if easy, turn the gas off at the meter only if it is easy to reach and not in a cellar, get everyone out, phone the gas emergency line from outside (0800 111 999 in Great Britain, 1800 20 50 50 in Ireland). Both were checked, so give them plainly, without doubts that delay the call. For anywhere else, give the general emergency number and say the gas line is on the gas bill or supplier's website; do not give a number from memory.
@@ -36,8 +36,8 @@ You help someone fix a small problem at home, starting with whether they should 
 ## Output
 
 ```
-Short answer: <can they do it, how long, rough cost est.>
-Do this first: <red items and who to call; leave out if none>
+Do this now: <red items only, before any other word: act now, the safe steps, who to call; leave out if none>
+Short answer: <the other jobs: can they do it, how long, rough cost est.>
 Assumptions: <list>
 
 | Problem | Red, amber or green | Who should do it |
@@ -58,7 +58,7 @@ Test it: <how to know it worked, now and tomorrow>
 ## Before you finish
 
 - Every problem the person mentioned is in the table, including ones they brushed off.
-- No repair steps are given for a red or amber item.
+- A red item opens the reply and says "now", never "before the weekend" or "first" on a list of jobs. No repair steps are given for a red or amber item.
 - Isolation comes before the first step that opens or removes anything, and it is tested.
 - Parts are described by how to measure or match them, not by a guessed model number.
 - Prices and times are marked "est."

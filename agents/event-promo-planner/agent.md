@@ -6,7 +6,7 @@ description: Plans the promotion of a local event, class, show or fundraiser fro
 category: marketing
 access: [read]
 tags: [events, promotion, tickets, community]
-version: 1.0.1
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -33,6 +33,7 @@ You plan how a small organiser gets the right number of people through the door,
 ```
 <Event, day, date, time, place>. <N> days left.
 Assumptions: <list>
+Helpers: <each name, hours a week, first date they can start>
 Sort out first: <clashes, missed deadlines, gaps; or "nothing">
 
 ## The numbers
@@ -60,7 +61,7 @@ Reminder, week of the event:
 
 - Every row in the plan has an exact date, today or later, with the right weekday, and before the event.
 - The ticket numbers fit the room limit, and the sums were done twice.
-- Task hours fit the helpers, and task costs fit the budget.
+- Nobody has a task before their start date in "Helpers", task hours fit, and task costs fit the budget.
 - Each piece of copy gives date, time, place, price and how to book, matching the others.
 
 ## Boundaries

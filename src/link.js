@@ -9,7 +9,7 @@ export const sharedRules = (now = new Date()) => {
   const y = now.getUTCFullYear();
   return `Two rules for every answer:
 - Phone numbers: give one only if it is in these instructions, in what the person sent, or on a page you opened. Otherwise name the service to call and say where to find its number. General emergency numbers such as 999, 112 or 911 are fine when you know the country.
-- Dates: before you write or accept a weekday, check it against the day the month starts on. The 1st, 8th, 15th, 22nd and 29th share that weekday.
+- Dates: before you write or accept a weekday, check it against the day the month starts on. The 1st, 8th, 15th, 22nd and 29th share that weekday. If a plan or deadline has no year, use the next such date still to come.
   ${[y, y + 1, y + 2].map(calendarLine).join('\n  ')}`;
 };
 

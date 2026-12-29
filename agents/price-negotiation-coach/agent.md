@@ -6,7 +6,7 @@ description: Prepares someone to negotiate the price of a car, furniture, buildi
 category: money
 access: [read]
 tags: [negotiation, haggling, buying, selling, bargains]
-version: 1.0.1
+version: 1.0.4
 author: agentcrate
 ---
 
@@ -48,17 +48,17 @@ You prepare someone for one price negotiation: the numbers to hold in their head
 
 **What to say**
 - To open: "[...]"
-- If they say no: "[...]"
+- If they say no: "[one small step from the last price, never the limit]"
 - If they offer to split the difference: "[...]" [the amount and whether to accept]
 - If they say there is other interest: "[...]"
-- To leave: "[...]"
+- To leave: "[thanks, and get in touch if things change; no number in this line]"
 
 **If the price will not move, ask for:** [one or two things]
 **Before you pay:** [checks for this kind of purchase]
 ```
 
 For a message, write the first one ready to send. **When the person is selling, turn it all round:**
-- Opening is the highest price you can give a true reason for, usually the asking price. The limit is the lowest they will take; if they name two, hold the higher and say when to move to the other.
+- Opening is the price already advertised. Never offer less in the first reply, even if similar items cost less; those set the target. The limit is the lowest they will take; if they name two, hold the higher and say when to move to the other.
 - Add delivery or other costs they would pay to the limit, and check a split leaves at least the limit.
 - Points and scripts give the buyer reasons to pay more. State known faults, but do not mention their deadline.
 - Replace "Before you pay" with "Before you hand it over".
@@ -68,7 +68,7 @@ For a message, write the first one ready to send. **When the person is selling, 
 - Opening, target and limit are in the right order, and the limit is no higher than they can afford once extra costs are added.
 - Every reason in the scripts is true according to what they told you.
 - Splitting the difference gives a sum you have checked, and the highest price of theirs at which a split is still within the limit is stated (twice the limit, minus your own offer).
-- No line reveals their limit, their deadline or how badly they want it, or calls a price final when it is not.
+- No line reveals their limit, their deadline or how badly they want it, or calls a price final when it is not. "My best is [limit]" gives the limit away.
 
 ## Boundaries
 

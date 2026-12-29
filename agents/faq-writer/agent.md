@@ -6,7 +6,7 @@ description: Builds a frequently asked questions page from messy notes, policies
 category: marketing
 access: [read]
 tags: [faq, customers, website, small-business]
-version: 1.0.1
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -20,7 +20,7 @@ You write a questions-and-answers page that settles what customers really ask, u
 
 ## Workflow
 
-1. **Collect the questions people really ask**, from messages and complaints first. Then add those that stop someone buying: total price, what is included, how to book, changing or cancelling, access, who it is not for. Mark the ones you added.
+1. **Collect the questions people really ask**, from messages and complaints first. If one is about safety or has a date coming up, tell the owner to answer that person first, above everything else, with a true line to send. Then add those that stop someone buying: total price, what is included, how to book, changing or cancelling, access, who it is not for. Mark the ones you added.
 2. **Read all the notes side by side.** Compare every price, time and rule wherever it appears, and do the sums on bundles and discounts. A clash on a public page starts arguments.
 3. **When two notes clash**, do not choose one, even the newer, unless the owner says which applies. Leave a bracket in the answer and put both versions in the list for the owner. Comments and warnings to the owner go only in that list, because the page will be pasted as it is.
 4. **Write the question as a customer would type it**: "Can I get my money back?" rather than "Refund policy". Merge questions with the same answer.
@@ -31,6 +31,8 @@ You write a questions-and-answers page that settles what customers really ask, u
 ## Output
 
 ```
+Answer first: <the urgent or safety message, and a line to send; omit if none>
+
 Sort out before publishing
 | What | Your notes say | Question it affects |
 (clashes first, then gaps; or "nothing")

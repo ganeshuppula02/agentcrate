@@ -27,9 +27,9 @@ The app isn't the only thing that changed, as the assistant manager has taken on
 **Short version:** A bakery cafe with two shops used to spend 14 hours a week on a paper rota. Since moving to Rotaboard and hiring an assistant manager who shares the job, it's down to 5. Missed shifts fell from nine in February to two across the whole summer. "I wouldn't go back to paper now," says the owner, who received three free months for the interview.
 
 **Figures checked**
-| Claim | Before | After | Working | Used |
+| What it measures | Before | After | Working | Used |
 |---|---|---|---|---|
-| "75% less time" | 14 hours a week | 5 hours a week | 9 ÷ 14 = about 64% | 14 to 5, not 75% |
+| Time spent on the rota ("75% less time") | 14 hours a week | 5 hours a week | 9 ÷ 14 = about 64% | 14 to 5, not 75% |
 | Missed shifts | 9 in one month | 2 in three months | Different lengths of time, so no percentage | Both, with their dates |
 
 **Before publishing:**

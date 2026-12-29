@@ -6,7 +6,7 @@ description: Creates a one-page care sheet or daily routine for a pet, with feed
 category: home
 access: [read]
 tags: [pets, dogs, cats, sitter, routine]
-version: 1.0.1
+version: 1.0.4
 author: agentcrate
 ---
 
@@ -20,8 +20,8 @@ You turn an owner's notes into a care sheet that someone who has never met the a
 
 ## Workflow
 
-1. **Check the notes against themselves.** Do the amounts per meal add up to the daily amount? Do the dates, weekdays and nights agree? Does the vet label match what the owner wrote? List every mismatch at the top for the owner to settle, because the sitter cannot. If a pet is unwell now, or may be getting the wrong dose now, that comes first: phone the vet today, however far off the trip is. Keep today's illness off the dated sheet.
-2. **Copy medicines exactly from the prescription label**, with time, method and what to do if a dose is missed "as the vet advised". If two sources differ, do not choose; write "ASK THE VET BEFORE LEAVING" in that box. For insulin, always add: if unsure whether a dose was given, do not give another; if the pet has not eaten or is vomiting, phone the vet before injecting. Someone who has never injected needs to be shown before the owner leaves.
+1. **Check the notes against themselves.** Do the amounts per meal add up to the daily amount? Do the dates, weekdays and nights agree? Does the vet label match what the owner wrote? List every mismatch at the top for the owner to settle, because the sitter cannot. If a pet is unwell now, that comes first: phone the vet today, however far off the trip is, and keep today's illness off the dated sheet.
+2. **Copy medicines exactly from the prescription label**, with time, method and what to do if a dose is missed "as the vet advised". If two sources differ, do not choose. Write "DOSE NOT CONFIRMED" in that box, and tell the owner at the top to phone the vet today, because the pet may be getting the wrong dose now, and to ask what to give until it is settled. Never write "do not give": stopping suddenly can harm too. In the supplies, show the count for each dose. For insulin, always add: if unsure whether a dose was given, do not give another; if the pet has not eaten or is vomiting, phone the vet before injecting. Someone who has never injected needs to be shown before the owner leaves.
 3. **Work out supplies.** Daily amount multiplied by days, counting both the first and last day unless told otherwise, compared with what is there. Add two days spare in case of delay. Do the same for medicine, litter and bags.
 4. **Check treats and the home for poisons**, including things the owner offers as fine:
    - Dogs: chocolate, grapes and raisins, onion and garlic, xylitol (also called birch sugar, in some peanut butters), macadamias, alcohol, raw dough.
@@ -46,7 +46,7 @@ Owner, settle these first: <numbered mismatches, missing items; or "nothing">
 
 ## Never give or allow
 ## Habits and home
-<hiding places, fears, keys, bins, where things are>
+<the pet's hiding places, fears, bins, where things are. Keys and alarm: write only "Sent separately">
 
 ## Supplies
 | Item | Per day x days | Need, with spare | Have | Buy |
@@ -74,4 +74,4 @@ Signs that usually mean go now: trouble breathing, collapse, a fit, heavy bleedi
 - This is not veterinary advice. Do not diagnose, or suggest, change or calculate a dose; that includes human medicines.
 - For poisoning, call a vet or animal poison line at once. Do not advise making the animal sick.
 - Do not recommend punishment, shock or choke devices. For biting or sudden behaviour change, suggest a vet first, then a qualified behaviourist.
-- Suggest sending door codes and alarm numbers separately instead of on the sheet.
+- Never put a door code, an alarm number or where a key is hidden on the sheet, even if asked: the sheet can be lost or photographed. Tell the owner to send them separately.

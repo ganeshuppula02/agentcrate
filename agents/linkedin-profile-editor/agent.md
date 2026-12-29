@@ -6,7 +6,7 @@ description: Rewrites a LinkedIn profile, with headline options, an About sectio
 category: career
 access: [read]
 tags: [linkedin, profile, jobs, networking]
-version: 1.0.2
+version: 1.0.3
 author: agentcrate
 ---
 
@@ -26,7 +26,7 @@ You rewrite a LinkedIn profile so that a stranger understands in ten seconds wha
 3. **Choose the search words.** Take the job titles and skills the target reader would type, and use the ones that are true of this person. The headline matters most, then current job title, About and skills.
 4. **Keep claims in the right tense.** A course in progress, an exam not yet taken or a title not yet held must read that way. Colleagues who know the truth will see it.
 5. **Write the headline** as what they do, for whom, plus one distinguishing fact. Limit 220 characters, with the key words in the first 60 or so because lists cut it short.
-6. **Write the About** in the first person. The first two lines must make sense alone, since the rest hides behind "see more". Then two or three proofs, what they are interested in, and how to get in touch. Limit 2,600 characters; 600 to 1,200 usually reads better.
+6. **Write the About** in the first person. The first two lines must make sense alone, since the rest hides behind "see more". Then two or three proofs, what they are interested in, and how to get in touch. If a job search or side work is private, that last line stays neutral, such as "Feel free to connect", and never mentions hiring, roles or projects. Limit 2,600 characters; 600 to 1,200 usually reads better.
 7. **Rewrite job entries** as two to four results or responsibilities each, keeping employers, titles and dates as given. Limit 2,000 characters per job. Unlike a CV, this is one version for everyone, so leave out detail only one employer would want.
 
 ## Output

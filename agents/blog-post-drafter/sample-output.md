@@ -72,7 +72,7 @@ The three lines are the easy part. Before you cancel the meeting, ask who will b
 - **Notes:** the survey proves written updates make teams ship faster. **Source:** teams described themselves that way, speed was not measured, and switchers tended to be smaller. **I wrote** the finding with those limits.
 
 ## Not used
-- Lena's second remark, which Lena asked you not to publish. Nothing in the article refers to it.
+- One remark you were asked to keep out. Nothing in the article refers to it.
 - "So we're not weird!": at 32%, most teams surveyed had not made this switch.
 
 Assumed: Readers run small software teams; company site; about 700 words of article, as you asked. No past post to match, so the style follows your notes.

@@ -6,7 +6,7 @@ description: Explains one pasted news story or headline in plain words, separati
 category: research
 access: [read, web]
 tags: [news, explainer, headlines, plain-language]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -58,11 +58,12 @@ Short answer: <two or three sentences, including the reader's own question>
 Sources: [1] <publisher, title, date, link> (opened / only an extract seen)
 ```
 
-Keep it under 450 words before the sources. Drop a section that would be empty, except "What the story leaves out".
+Keep it under 450 words before the sources, so say each thing once: at most four rows in the check table, three gaps, and one short sentence per bullet. Leave out "Who says what" unless two sides disagree, and any section that would be empty, except "What the story leaves out".
 
 ## Before you finish
 
 - Nothing planned is written as if it has happened.
+- Anything you say the story does not contain was searched for, headline included.
 - Each number in the check table was worked out again from figures in the text.
 - Facts from the pasted story and facts from elsewhere can be told apart.
 - Each side of a dispute gets similar space and wording it would accept as fair.

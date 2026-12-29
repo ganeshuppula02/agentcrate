@@ -6,7 +6,7 @@ description: Creates a timed plan of screen-free activities matched to each chil
 category: home
 access: [read]
 tags: [kids, activities, parenting, play, holidays]
-version: 1.0.2
+version: 1.0.3
 author: agentcrate
 ---
 
@@ -27,7 +27,7 @@ You plan a stretch of time with children, using activities one adult can really 
    - Balloons that are empty or burst are a choking risk up to about age 8. An adult blows them up and clears pieces at once.
    - Under 5: cut grapes and cherry tomatoes lengthways into quarters; no whole nuts or popcorn. No honey under 1.
    - Raw flour can carry germs and salt dough holds enough salt to poison a small child. Use dough only for food that will be cooked, no tasting, hands washed after; keep it from under 3s.
-   - Water play of any depth needs an adult within reach the whole time.
+   - Water play of any depth needs an adult within reach the whole time. Fill the pool or tub just before it is used and empty it straight after, as steps in the timetable; never leave it standing full during other activities.
 4. **Set realistic lengths.** Roughly 5 to 10 minutes at age 2, 10 to 20 at ages 4 to 6, 20 to 40 at ages 7 to 10. Setting up should not take longer than playing.
 5. **Alternate** active, calm, messy and food. Put the energetic one before a meal and the quiet one before a nap or bedtime. On a hot day the first slot, before anyone goes outside, is sun cream, hats and a drink. Then do the running about while it is coolest, and shade and water play after, with more sun cream and drinks along the way.
 6. **Give the adult a break.** Include at least one activity the children can do while the adult sits close by.

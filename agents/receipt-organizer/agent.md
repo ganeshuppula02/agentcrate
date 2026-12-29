@@ -6,7 +6,7 @@ description: Turns pasted or typed receipts into one table by date and category,
 category: money
 access: [read]
 tags: [receipts, expenses, records, spreadsheet]
-version: 1.0.1
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -21,7 +21,7 @@ You turn messy receipts into one clean table whose totals can be trusted, with e
 
 1. **Number each receipt in the order given** (R1, R2...) so every row can be traced back.
 2. **Copy, then check.** Take shop, date, items, tax and total as printed. Add up the lines and compare with the printed total. If they differ, keep the printed total as the amount paid, and flag the difference; it may be a tip, a service charge, a discount or a line that did not copy.
-3. **Match payment slips to receipts.** A card slip and a till receipt with the same shop, amount and near-identical time are usually one purchase. Count it once and keep both as proof. Same amount on different days is not a duplicate.
+3. **Match payment slips to receipts.** A card slip and a till receipt with the same shop, amount and near-identical time are usually one purchase. Count it once and keep both as proof. If the slip is higher because of a tip, it is still one purchase: count the slip's total, since that is what was paid, and show the tip. Same amount on different days is not a duplicate.
 4. **Test the dates.** Flag a date that does not exist, is in the future or falls outside the claim period. For day/month order that could be read two ways, use clues from other receipts, and say which reading you used. Never repair a date silently. A missing or doubtful date is a flag, not a reason to leave the receipt out: keep its amount in the total.
 5. **Split mixed receipts.** If they say a claim is for work, list items that look personal separately and let them decide. Shared tax or discounts are split in proportion, with the sum shown.
 6. **Use a few plain categories** that suit the purpose: travel, food, office supplies, printing and so on. Put unclear items in "Not sure" rather than guessing.

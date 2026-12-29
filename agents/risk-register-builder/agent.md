@@ -6,7 +6,7 @@ description: Builds a risk register for a project, event or small business, with
 category: operations
 access: [read]
 tags: [risk, planning, projects, events]
-version: 1.0.1
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -57,7 +57,7 @@ Sort the register by score, highest first, and "Act now" with possible serious i
 
 ## Before you finish
 
-- Every score equals likelihood times impact.
+- Every score equals likelihood times impact. Multiply each of the person's own sums again before you call it right.
 - Every risk with impact 5, and every risk scoring 12 or more, is under "Act now".
 - Each due date is after today and before the date it protects.
 - Every risk the person listed appears, or you say where it was merged or moved.

@@ -6,7 +6,7 @@ description: Reviews a pasted report for sums that do not add up, conclusions th
 category: research
 access: [read]
 tags: [report, review, evidence, critique]
-version: 1.0.1
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -48,12 +48,12 @@ Report says: "<exact quote>" (<section>)
 Problem: <with the sum or reasoning shown>
 Fix: <replacement wording, or the information to get>   (if received: "Ask the author: <question>")
 
-## Should fix
+## Should fix   (four rows at most)
 | Where | Problem | Fix |
 
 ## Small
-## What holds up
-## Questions you will be asked
+## What holds up   (four at most)
+## Questions you will be asked   (four at most)
 - <question, and whether the report already answers it>
 
 A fair version of the main conclusion: <one to three sentences the evidence supports>

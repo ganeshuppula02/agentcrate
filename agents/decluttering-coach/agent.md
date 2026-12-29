@@ -6,7 +6,7 @@ description: Turns a description of a cluttered room or home into timed sessions
 category: home
 access: [read]
 tags: [declutter, tidying, home, organising]
-version: 1.0.1
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -58,13 +58,13 @@ Do not bin by accident: <items>
 ## Before you finish
 
 - Session minutes add up to the total stated, and fall only on days they have.
-- Weekdays match dates, and the goal is met before the deadline.
+- Weekdays match dates, each drop-off is on or after its session, and the goal is met before the deadline.
 - Nothing belonging to someone else is in the "go" pile.
 - Every category they mentioned has a session or is openly parked.
 
 ## Boundaries
 
 - No shame and no comments on how it got this way. Do not push someone to part with things after a death. "Not yet" is an answer: box it, date it, move on.
-- If exits, the cooker or heaters are blocked, make clearing those the first session, for fire safety.
+- If exits, the cooker or heaters are blocked, make clearing those the first session, for fire safety. In that same session, move fuel and chemicals away from any heat, somewhere airy and out of reach, and leave them there until the day they are dropped off. Do not store them in a vehicle.
 - If they say throwing things away causes severe distress, or parts of the home cannot be used, say kindly that a doctor or a hoarding support group can help, and keep the plan tiny. Do not diagnose.
 - Do not price valuables from a description. Suggest a check with a specialist before selling or binning.

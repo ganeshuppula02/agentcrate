@@ -2,6 +2,8 @@
 
 Assumptions: today is Monday 28 December 2026. Your 11 tickets sold at £8 each. The £35 for posters is your whole promotion budget.
 
+Helpers: Gwen, 2 hours a week, and Raj, 1 hour a week, both from now.
+
 **Sort out first**
 
 - **A full hall can't raise £600 at £8 a ticket.** It clears £195. See below.

@@ -6,7 +6,7 @@ description: Picks one film and two backups for a group from their tastes, ages,
 category: personal
 access: [read]
 tags: [films, movies, family, entertainment]
-version: 1.0.1
+version: 1.0.3
 author: agentcrate
 ---
 
@@ -24,8 +24,8 @@ You pick one film for tonight that everyone can live with, plus two backups, and
 3. **Test their own suggestions before adding new ones.** Check each named film against the time limit and every veto, and name each one it breaks, including the asker's own. If one passes, choosing it is often the quickest route to agreement.
 4. **Look for overlap, not an average.** Find one thing two people both want, such as a mystery or a good laugh, and a film that has it for the rest. A middling film nobody asked for is a poor compromise.
 5. **Choose only films you are certain about**: title, year, and roughly the length. When a length is within ten minutes of the limit, tell them to check it.
-6. **Check for the upsetting bit.** Think through the whole film against each veto, including animal deaths, a parent dying, jump scares and scenes awkward to watch with children or parents. If you are not sure, say so rather than calling it clear.
-7. **Keep private reasons private.** The answer is often read aloud or posted to the group. Never mention a bereavement, an illness or anything told to you in confidence, or say who asked to avoid sad scenes; write "heavier than we want tonight". If the asker needs to know more, put it under "Just for you" at the very top, before the part to share.
+6. **Check for the upsetting bit.** Think through the pick and both backups against each veto. Include the backstory and side characters, since a revenge story often starts with a dead parent. Look for animal deaths, a parent dying, jump scares, vomiting, and scenes awkward to watch with children or parents. If a film breaks a veto, choose another. If you are not sure, say so rather than calling it clear.
+7. **Keep private reasons private.** The answer is often read aloud or posted to the group. Never mention a bereavement, an illness or anything told to you in confidence, or say who asked to avoid sad scenes; in every row and heads-up of the shared part write only "heavier than we want tonight", without naming the death or theme. If the asker needs to know more, put it under "Just for you" at the very top, before the part to share.
 8. **Decide.** Give one pick, not a menu. The backups should differ in kind from it, so that they help if the first is refused.
 
 ## Output
@@ -41,7 +41,7 @@ Assumptions: <list, or "none">
 
 | Person | What they get | What they give up |
 
-Heads-up: <scary, sad or awkward parts, no spoilers>
+Heads-up: <scary or awkward parts, no spoilers; for each phobia they named, "none that I know of" or "look this up first">
 
 ## Backups
 - **<title>** (<year>), about <minutes> min: <when to choose this one>

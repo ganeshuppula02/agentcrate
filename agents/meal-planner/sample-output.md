@@ -1,10 +1,16 @@
+**Tell the allergy team or doctor:** Leo ate hummus, which contains sesame, at a friend's house. Tell them even if he seemed fine. Do not take it as a sign that the allergy has gone.
+
 Hard limits: Tomasz: strictly gluten-free (coeliac disease). Leo: no sesame (allergy, carries an adrenaline pen). Ines: none; mushrooms left out by preference.
 Assumptions: Leo's lunches are gluten-free too, so there is one set of food. Leo can take egg and dairy to school. Fridge leftovers are eaten within two days.
 
-Changed for safety:
-- **Hummus: off the list.** It is made with tahini, which is sesame. Leo gets a chickpea dip made without tahini instead. **You said he ate hummus at a friend's house: please tell his allergy team or GP, even if he seemed fine. Do not take it as a sign that the allergy has gone.** It is worth telling the friend's parents too.
-- **Ordinary soy sauce: not used.** It is made with wheat. The stir-fry uses gluten-free tamari.
-- **Beef stock cubes: not used.** The label says wheat. Keep these and the soy sauce away from Tomasz's food.
+## Food check
+| Requested dish or item at home | Use it? | Why, and what replaces it |
+|---|---|---|
+| Hummus for Leo | **No** | Made with tahini, which is sesame. He gets a chickpea dip made without tahini. Tell the friend's parents about his allergy too. |
+| Stir-fry | Yes | With gluten-free tamari and sunflower oil, not sesame oil |
+| Ordinary soy sauce | **No** | Made with wheat. Gluten-free tamari replaces it. |
+| Beef stock cubes | **No** | The label says wheat. Keep these and the soy sauce away from Tomasz's food. |
+| Salmon | Yes | Monday |
 
 ## The week
 | Day | Dinner | Time | Leo's lunch | Leftovers |

@@ -1,3 +1,5 @@
+**Answer Hannah first.** She's pregnant and asked if the glazes are ok. Your notes don't say, so don't tell her yes. You could send: "Thanks for asking. I'm checking with our supplier what is in the clay and glazes. Please wait for that, and ask your midwife or doctor, before you book."
+
 ## Sort out before publishing
 
 | What | Your notes say | Question it affects |

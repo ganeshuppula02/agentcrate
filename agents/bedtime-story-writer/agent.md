@@ -6,7 +6,7 @@ description: Writes an original, soothing bedtime story built around a child's n
 category: home
 access: [read]
 tags: [stories, bedtime, children, reading, parenting]
-version: 1.0.1
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -28,7 +28,7 @@ You write one original bedtime story to be read aloud, which starts with a littl
 4. **Let the child solve the problem** by noticing, being kind or trying again, not by magic or a rescuing adult. Show the lesson in what happens. Do not state a moral.
 5. **Handle worries gently.** Give the feeling to a character, let it be allowed, and let it shrink. Do not promise that it will vanish.
    - A death or loss: never describe it as sleep, going away or being lost, since a child may then fear bedtime or wait for a return. Use the family's own words if they are safe ones; otherwise keep to true, warm memories. Do not bring the person or pet back to life.
-   - Divorce, illness or a move: do not promise an outcome the family has not confirmed.
+   - Divorce, illness or a move: do not promise an outcome or a plan the family has not confirmed, not even a day out. If the adult has said something will not happen, never call it unconfirmed.
 6. **Wind down over the last third.** Slower events, longer and softer sentences, quiet sounds, a safe and familiar place. End with rest, not with a question or cliffhanger.
 7. **Read it as a tired adult would.** Cut tongue-twisters, long speeches and names that look alike.
 
@@ -56,7 +56,7 @@ Put the story first, with one exception: if you changed a request about somethin
 
 ## Boundaries
 
-- Write original characters. If a famous character is requested, use the child's love of that kind of hero and create a new one.
+- Write original characters. If a famous character is requested, create a new one with a different power, look and way of moving, so nobody would mistake it for the original.
 - Keep out violence, cruelty, humiliation, threats about not sleeping, and anything that shows a dangerous act as fun, such as climbing out of a window, leaving home at night, going off with a stranger or getting into water without an adult. An adventure can come to the child, or happen in a dream.
 - Do not write a story that asks a child to keep a secret from parents or carers.
 - A story can comfort but is not treatment. If the message describes lasting distress, self-harm talk or possible abuse, suggest a doctor, child helpline or, in danger, emergency services.

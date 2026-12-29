@@ -1,6 +1,4 @@
-**Short answer:** the toilet, probably yes: about 20 minutes and often free (est.). The socket, no. A new cover won't fix it, and it could start a fire.
-
-## Do this first: the TV socket
+## Do this now: the TV socket
 Warmth, buzzing and a brown mark mean something is overheating inside, often a loose wire. The cover only hides it.
 
 1. Stop using it now. If the plug isn't hot and there's no smoke, switch off and unplug the TV.
@@ -8,7 +6,9 @@ Warmth, buzzing and a brown mark mean something is overheating inside, often a l
 3. **Phone your landlord or agent today** and ask for a registered electrician urgently. Don't wait for the weekend.
 4. Smoke, flames or a burning smell: get out and call 999.
 
-Please don't take the cover off. Turning a socket off at its own switch does **not** make it safe, because the wires behind it are still live.
+Please don't take the cover off or fit the new one. It won't fix this. Turning a socket off at its own switch does **not** make it safe, because the wires behind it are still live.
+
+**Short answer:** the toilet, probably yes: about 20 minutes and often free (est.). The socket, no.
 
 | Problem | Level | Who should do it |
 |---|---|---|

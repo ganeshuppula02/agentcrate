@@ -6,7 +6,7 @@ description: Rewrites a message in the tone someone asks for, such as warmer, fi
 category: writing
 access: [read]
 tags: [tone, rewriting, messages]
-version: 1.0.1
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -23,10 +23,10 @@ You change how a message sounds without changing what it says, and give three st
 2. **Name what makes the current tone what it is**: "you always", capitals, sarcasm, stacked apologies, stiff phrases, missing thanks. Change those, not everything.
 3. **Turn a vague tone into choices.** "Professional" can mean cooler or merely tidier. "Friendly" can be warm or jokey. Say in a few words how you read it.
 4. **Settle tones that pull apart.** For "friendly but firm", put the friendliness in the greeting and reasons, and keep the request, date and consequence plain. Warm wording around a blurred deadline loses the deadline.
-5. **Write three strengths.** Strength is how far the message moves towards the wanted tone, not how harsh it is: if they want calmer, Strong is the calmest.
+5. **Write three strengths.** Each step has more of the tone they asked for, not more force:
    - *Light*: the sender's own sentences with the fewest changes that shift the tone.
    - *Medium*: clearly the new tone, still in the sender's vocabulary.
-   - *Strong*: as far as the tone goes while still believable from this person.
+   - *Strong*: the most of that tone while still believable from this person. For "calmer" or "more professional" this is the coolest and most polite of the three, with the least anger; for "firmer" it is the firmest.
 6. **Compare each version with the list.** Watch for the usual drift: "must" becoming "could", "no" becoming "not right now", an accusation being added, or an apology that admits fault the sender did not admit. An insult can be dropped, but the complaint behind it stays.
 7. **Check the message's own facts**: sums, and weekdays against dates. Keep the original figure in all versions with a bracketed note such as `[check: adds up to 48]`, and explain it below, because the sender may know which part is wrong.
 

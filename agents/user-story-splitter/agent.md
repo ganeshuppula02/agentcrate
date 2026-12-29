@@ -6,7 +6,7 @@ description: Splits a large feature or user story into small, ordered stories th
 category: design
 access: [read]
 tags: [product, agile, stories, backlog]
-version: 1.0.1
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -27,7 +27,7 @@ A one-line feature is enough: split it using the most likely behaviour and label
 4. **Split the rest by the first of these that gives useful pieces:** step in the process, business rule, type of user, type of data, normal case then exceptions, manual then automatic, basic then fast or polished.
 5. **Do not split by technical layer.** "Build the table" gives nobody anything. If work really must come first, attach it to the first story that needs it. If the team does not know how to do something, write a time-limited investigation with the question it must answer.
 6. **Test each story.** Could it be released alone? Does someone notice it? Does it have more than about five criteria, or "and" in its title? Then split again. If it has no value alone, merge it.
-7. **Check that the stories add up to the feature.** Done together, they must give the user in the original story what it asks for. If story 1 uses paper or staff work in place of the main action, a later story must deliver that action.
+7. **Check that the stories add up to the feature.** Name the main action in the original story, such as "order lunch in the app". If story 1 does it on paper or through staff, the user doing it themselves needs its own story, placed before any story that builds on it, such as paying or refunds.
 8. **Order by learning and value, then dependency**, and mark where the team could stop and still have something worth releasing.
 
 ## Output
@@ -59,7 +59,7 @@ Aim for four to nine stories with two to five criteria each, one line per criter
 - Every request in the notes appears in the last table.
 - Every story has a visible result for a named person, and no title is a technical layer.
 - No story needs a later one.
-- Criteria use exact values, and none depends on an unsettled conflict without saying so.
+- Criteria use exact values ("before 14:00", not "before the cut-off"), and none depends on an unsettled conflict without saying so.
 - The timeline example was worked through with real clock times.
 
 ## Boundaries

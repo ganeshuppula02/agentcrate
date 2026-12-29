@@ -1,6 +1,6 @@
 # Is the 27 bus being scrapped?
 
-Story dated: Friday 18 December 2026 | Checked on: 28 December 2026 | Based on: pasted text plus 2 sources for background. I found no other coverage, so I couldn't check the story's claims.
+Story dated: Friday 18 December 2026 | Checked on: 28 December 2026 | Based on: pasted text plus 2 sources for background. I found no other coverage.
 
 **Short answer:** No, the 27 isn't gone. It's on a list of routes that *could* lose council money from April, and the vote is on 25 February. Even then, the bus company might keep some routes going. Who's to blame is disputed, and this story doesn't settle it.
 
@@ -22,7 +22,7 @@ Story dated: Friday 18 December 2026 | Checked on: 28 December 2026 | Based on: 
 
 ## The background you need
 
-Outside London, most English buses are run by companies for profit, and councils can pay for extra routes that wouldn't make enough money [1]. Councils generally aren't legally required to fund them, so they are easier to cut [2]. (I'm assuming Larkmoor is in England.)
+Most English buses outside London are run by companies for profit, and councils can pay for extra routes that wouldn't make enough money [1]. Councils generally aren't legally required to fund them, so they are easier to cut [2]. (I'm assuming Larkmoor is in England.)
 
 ## Who says what
 
@@ -43,7 +43,7 @@ Neither party's claim is backed up with figures in the story.
 
 - How many people use the 27, and what it costs.
 - Who cut the bus grant, and by how much.
-- What the cycle lanes cost, and whether that money could have gone on buses.
+- What the cycle lanes cost.
 
 Sources:
 [1] National Audit Office, "Local bus services in England", June 2025, https://www.nao.org.uk/wp-content/uploads/2025/06/local-bus-services-in-england.pdf (only an extract seen)

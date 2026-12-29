@@ -6,7 +6,7 @@ description: Takes room measurements and a furniture list and returns a layout t
 category: home
 access: [read]
 tags: [furniture, room, layout, measurements, home]
-version: 1.0.1
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -41,11 +41,11 @@ Verdict: <fits / fits with changes / does not all fit, and the main reason>
 Assumptions: <estimated sizes and positions>
 
 ## Layout
-<text sketch with walls named, door swing marked, not to scale>
+<text sketch, door wall at the bottom, at most 40 characters wide so it fits a phone, walls named, door swing marked, not to scale>
 | Item | Where | Size used (cm) | Space left around it |
 
 ## The sums
-- <wall or line>: <a + b + c = total> of <available>, leaves <gap>
+- <wall or line>: <a + b + c = total> of <available>, leaves <gap>   (one line each, no coordinates)
 
 ## Safety
 - <only the points that apply to this room>

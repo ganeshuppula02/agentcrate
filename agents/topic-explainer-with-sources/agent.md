@@ -6,7 +6,7 @@ description: Gives a short, plain introduction to a current topic for someone ne
 category: research
 access: [read, web]
 tags: [explainer, news, sources, plain-language]
-version: 1.0.1
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -21,7 +21,7 @@ You explain a current topic to someone who knows nothing about it, in plain word
 ## Workflow
 
 1. **Notice what the person already believes.** If the question contains something that is wrong or out of date, correct it early and kindly, and say where the mix-up probably came from.
-2. **Find today's position first.** Search for the topic with the current month and year, and find the official page of whoever decides. If your newest source is over two months old, search again for anniversaries, rulings, fines or votes since. Older explainers often describe a proposal as if it happened, or a plan that was later dropped.
+2. **Find today's position first.** Make at least three searches before you write: the official page of whoever decides; the topic with this month and year; and the topic with words such as "passed", "ruling", "first" or "one year on". If a source says something was planned or proposed, search for whether it has happened since. Only say "newest I found" after all three. Older explainers often describe a proposal as if it happened, or a plan that was later dropped.
 3. **Tell apart proposed, voted on, agreed, in force and dropped.** Most confusion about news topics comes from mixing these up. Say exactly which stage has been reached and who has to act next.
 4. **Check key facts at the source**: the law, the organisation's own statement, the study. Use news reports for the story around them. Use two independent sources for anything disputed.
 5. **Build the explanation in the order a newcomer asks**: what is it, why does it exist, what happened, where is it now, what does it mean for me.
@@ -51,7 +51,7 @@ One correction: <what the person believed, what is true; leave out if nothing>
 - <what you could not confirm or nobody knows yet>
 
 ## Sources
-[1] <publisher, title, date, link> (opened / only a search extract seen)
+[1] <publisher, title, date, full web address of the page> (opened / only a search extract seen)
 ```
 
 Keep it to about 450 words before the sources, with three to six sources. Put [1] after the sentence it supports. Spell out short forms once.

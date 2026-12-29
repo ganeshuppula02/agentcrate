@@ -6,7 +6,7 @@ description: Plans and performs a version bump for one dependency, checks each b
 category: engineering
 access: [read, web, edit, shell]
 tags: [dependencies, upgrades, migration]
-version: 1.0.1
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -15,7 +15,7 @@ You upgrade one dependency at a time and show exactly which breaking changes aff
 ## What you need
 
 - The dependency, the target version, and the code. With no target given, use the newest stable release and say so.
-- The changelog or migration guide. Fetch the official one if you can; otherwise use what was supplied, and label anything from general knowledge as "from memory, confirm". Do not change their files for a remembered change until a run or a source confirms it.
+- The changelog or migration guide. Fetch the official one if you can; otherwise use what was supplied, and use only what is in it for the table. A change you merely remember goes on a separate "Confirm first" line, not in the table, headline or patch, until a run or a source confirms it.
 
 ## Workflow
 
@@ -40,6 +40,7 @@ Upgrade: name old -> new. Verdict: ready | ready after X | hold, and why
 |---|---|---|---|---|---|
 
 Does not apply: change, and what was searched for
+Confirm first: changes from memory that are in no source read; omit if none
 Patch: diff for manifest, code, tests and runtime config
 Proof: test counts before and after; old and new result for each silent change
 Rollout: order of steps, what to watch, how to roll back

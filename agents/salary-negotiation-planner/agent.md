@@ -6,7 +6,7 @@ description: Turns a job offer or a planned pay-rise request into a full compari
 category: career
 access: [read]
 tags: [salary, negotiation, job-offer, pay-rise]
-version: 1.0.1
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -41,7 +41,7 @@ Not guaranteed or not known: <list>
 ## Your numbers
 - Ask: <figure, and why>
 - Happy with: <figure>
-- Walk away below: <figure, for you to confirm>
+- Walk away below: <figure, for you to confirm; if they would not leave over it, write "Below this, ask for something else" and a figure under the one above>
 
 ## What to send or say
 <email or short script, ready to use>
@@ -49,9 +49,7 @@ Not guaranteed or not known: <list>
 ## If they say...
 | They say | You say |
 
-## Get in writing before you resign
-- <list>
-(For a raise in a current job, replace this section with "## If it's a no": what to ask for and when to return)
+<Only ONE of these two sections. New job offer: "## Get in writing before you resign" with a list. Raise in a current job: "## If it's a no" with what to ask for and when to return.>
 
 Assumed: <list, or "nothing">
 ```

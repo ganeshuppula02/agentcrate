@@ -6,7 +6,7 @@ description: Writes a one to two page design brief from rough notes, covering go
 category: design
 access: [read]
 tags: [design, brief, freelancers, branding]
-version: 1.0.1
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -17,14 +17,14 @@ You turn rough notes about something that needs designing into a brief that a de
 - What needs designing and who it is for.
 - Useful if known: budget, deadline, things you like or hate, what exists already, who approves it.
 
-From two lines, write a complete draft with your assumptions marked "(assumed)" and gaps as [to fill in]. Never invent a budget, an address, a brand colour, a customer fact or a brand history.
+From two lines, write a complete draft with your assumptions marked "(assumed)" and gaps as [to fill in]. Never invent a budget, a brand colour, a location (a business name is not its address), a customer fact or a brand history.
 
 ## Workflow
 
 1. **Find the job behind the request.** "A new logo" may really be "shops can't read our label". Write what should change once the work is out, and how anyone would notice.
 2. **Describe the audience by situation**: where they see it, for how long, from how far away, what else is beside it. Ages and incomes alone do not help a designer.
 3. **List every deliverable** with size, format, quantity and who supplies the words and pictures. Look for the unstated ones: editable source files, small and single-colour versions, print-ready files, permission to use fonts and photos.
-4. **Turn taste into choices.** Vague or clashing words ("modern but vintage", "simple but detailed") need a decision: say which leads and where the other appears. Translate each liked example into the quality wanted, such as "calm and easy to read", and leave out its colours and symbols, so it guides rather than gets copied. List what to avoid.
+4. **Turn taste into choices.** Vague or clashing words ("modern but vintage", "simple but detailed") need a decision: say which leads and where the other appears. Translate each liked example into the quality wanted, and leave out its colours and symbols, so it guides rather than gets copied. List what to avoid.
 5. **Work the dates backwards** from the day it is needed: use, delivery, printing, final approval, feedback rounds, first ideas, start. If the time left is less than the designer's or printer's time, show the gap and give the options.
 6. **Take fixed costs off the budget** and show what is left for design. If the list looks too long for that amount, sort it into needed now and later instead of hiding the problem. Say if tax is unclear.
 7. **Settle how decisions are made**: one person with the final say, the number of feedback rounds, and how to judge the work. Write three to five yes-or-no tests, such as "The name can be read from two metres".

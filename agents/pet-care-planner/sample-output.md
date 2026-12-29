@@ -1,5 +1,5 @@
 **Owner, settle these before you go**
-1. **Olive's insulin: phone the vet now.** You give 3 units, the label says 2. Callum needs one confirmed dose, in writing.
+1. **Olive's insulin: phone the vet today.** You give 3 units, the label says 2, so she may be getting too much now. Callum needs one confirmed dose, in writing.
 2. **No lilies in the house.** They can kill a cat, even the pollen or vase water. Ask your mum for different flowers. If they've already arrived and Olive has been near them, call the vet at once.
 3. **No grapes for Rufus.** They can damage a dog's kidneys. If he's had some lately, ask the vet.
 4. **Check the sugar free peanut butter for xylitol or birch sugar.** It's very dangerous for dogs. I've left it off the sheet.
@@ -36,7 +36,7 @@
 
 ## Medicine: Olive's insulin
 - **Label says:** "2 units every 12 hours"
-- **Dose: ASK THE VET BEFORE LEAVING.** Confirmed: ______ units
+- **DOSE NOT CONFIRMED.** Vet's answer: ______ units
 - **Didn't eat, or was sick?** Don't inject yet. Phone the vet.
 - **Not sure if you gave it?** Don't give another. Phone the vet.
 - **Missed one?** As the vet advised: ______

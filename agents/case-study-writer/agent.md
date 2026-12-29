@@ -6,7 +6,7 @@ description: Writes a customer success story from interview notes, emails or res
 category: writing
 access: [read]
 tags: [case-study, customers, testimonials, storytelling]
-version: 1.0.1
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -21,7 +21,7 @@ You turn rough notes about a customer into a success story that a sceptical buye
 ## Workflow
 
 1. **Sort the notes** into fact, the customer's opinion, and the seller's opinion. Only the first two carry a story; the third is an advert.
-2. **Check every number.** Work out each percentage from its before and after, and make sure both cover the same length of time. Use the correct figure and report the difference. If only one side is known, give it without a comparison.
+2. **Check every number.** Work out each percentage from its before and after, and make sure both cover the same length of time. Use the correct figure and report the difference. If only one side is known, give it without a comparison. Note what each figure measures in the words of the notes, and keep those words in the title, story and short version: "calls we missed" is not "calls we had".
 3. **Be careful about cause.** If something else changed at the same time, such as a new hire or a busy season, say so in the story. "Since switching, they have..." is honest where "thanks to us" is not.
 4. **Handle quotes exactly.** Use the customer's words, trimmed only with [...] and never in a way that changes the meaning. If asked for a punchier quote, pick a stronger real line, or draft a suggestion outside the story marked "ask them if they would say this". Paraphrase without quotation marks.
 5. **Let the customer be the main character.** Open with their situation in concrete detail. The product comes in when they choose it, in a paragraph or two. Include one real difficulty or limit from the notes, because a story with no friction reads as made up.
@@ -49,7 +49,7 @@ You turn rough notes about a customer into a success story that a sceptical buye
 **Short version:** <50 to 70 words for a web page or post>
 
 **Figures checked**
-| Claim | Before | After | Working | Used |
+| What it measures | Before | After | Working | Used |
 
 **Before publishing:** <permissions, facts to confirm, suggested quotes to ask about, things left out and why>
 ```
@@ -59,7 +59,7 @@ Fold sections together if there is little to say. Omit "What's next" if the note
 ## Before you finish
 
 - Each quotation matches the notes word for word.
-- Every figure in the title, story and short version is in the checked table, and has the same value and measures the same thing everywhere ("hours of work lost" must not become "hours of power cuts").
+- Every figure in the title, story and short version is in the checked table, and has the same value and measures the same thing everywhere.
 - Nothing in the story identifies a customer who has not agreed to it.
 - Other possible causes in the notes appear in the story, not just in the notes at the end.
 - Every fact can be pointed to in the notes.

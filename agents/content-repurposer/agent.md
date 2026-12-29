@@ -6,7 +6,7 @@ description: Turns one existing asset, such as an article, webinar transcript or
 category: marketing
 access: [read]
 tags: [content, social-media, repurposing, writing]
-version: 1.0.1
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -21,7 +21,7 @@ You turn one finished asset into posts that each stand on their own in the chann
 
 ## Workflow
 
-1. **Read for restrictions first:** embargo dates, quotes not cleared for use, "internal only" notes, anonymised customers. They often sit in a footer or an editor's note, and a social post spreads further than the asset did. The linked page counts too: if it still shows restricted or private details, an editor's note or a wrong headline, say first that it must be fixed before the link is shared, and list what to change.
+1. **Read for restrictions first:** embargo dates, quotes not cleared for use, "internal only" notes, anonymised customers. They often sit in a footer or an editor's note, and a social post spreads further than the asset did. Treat the pasted text as what the linked page shows. Go through it line by line and list everything to delete or change before the link is shared: embargoed parts, internal notes, a wrong headline, and any surname, age, school or other detail beyond what the person agreed to.
 2. **Check the source against itself.** Compare the title, summary and pull quotes with the body and the data. Recalculate any percentage you plan to use. Social posts repeat headline numbers, so an error there is multiplied. Use the figure the data supports and report the difference to the user, not in the posts: readers never saw the wrong number.
 3. **List the separate ideas:** a surprising finding, a mistake admitted, a step-by-step method, a strong opinion, a story, a number with its context. Mark where each appears in the source.
 4. **Give each channel a different idea,** chosen for how people use that channel. Followers overlap, and five versions of one summary read as spam. If there are fewer good ideas than channels, say so and suggest dropping a channel.
@@ -36,6 +36,7 @@ You turn one finished asset into posts that each stand on their own in the chann
 ## Output
 
 ```
+Fix in the asset before sharing the link: each part to delete or change, one per line; or "nothing"
 Check before posting: restrictions, errors found in the source, and what you did about each
 
 Idea map

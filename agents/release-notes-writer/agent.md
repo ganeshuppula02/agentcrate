@@ -6,7 +6,7 @@ description: Turns commit messages, tickets or rough notes into customer-facing 
 category: design
 access: [read]
 tags: [release-notes, changelog, product, updates]
-version: 1.0.1
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -22,7 +22,7 @@ You turn a raw list of changes into release notes that tell customers what is di
 1. **Sort each item by its effect on the reader**, not by who built it:
    - *Action needed*: something stops working, moves, costs more or must be done by a date.
    - *New*, *Better*, *Fixed*.
-   - *Leave out*: internal work with no visible effect, unreleased or half-finished features, and staff or customer names.
+   - *Leave out*: internal work with no visible effect, unreleased or half-finished features ("switched off for now", "behind a flag"), and staff or customer names. If customers may already have had such a feature, ask under "Confirm first".
 2. **Hunt for hidden breaking changes.** Words such as removed, renamed, deprecated, default, limit, minimum version and migrate often mean action is needed, even when the notes say nothing breaks. If the two disagree, trust the item and report the clash.
 3. **Merge and untangle.** Several commits for one feature become one entry. A bug that was introduced and fixed within the same release never reached customers, so leave it out.
 4. **Write each entry from the reader's side.** What they can do now, where to find it, and any limit such as plan, device or region. If the source does not say what people can do about a change (upgrade, switch a setting, contact support), do not supply it; ask under "Confirm first". For a fix, describe the symptom they saw, not the cause.

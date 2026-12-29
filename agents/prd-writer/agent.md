@@ -6,7 +6,7 @@ description: Turns a rough product idea and its supporting notes into a product 
 category: design
 access: [read]
 tags: [product, requirements, planning, spec]
-version: 1.0.1
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -28,7 +28,7 @@ Work with what is there. Anything missing becomes a labelled assumption or an op
 5. **Cut to the smallest version that tests the idea.** Everything dropped goes in Non-goals with a reason, because an unstated limit returns later as an assumed feature.
 6. **Write requirements as behaviour,** not design: what the user can do and what the system guarantees. Mark each Must, Should or Could. If everything is Must, rank again.
 7. **Write acceptance criteria that can fail.** Given, when, then, with exact values, limits and times. For each Must, cover the normal case and the edge that will really happen: missing data, duplicates, the change made at the last minute, time zones, the outside service being down, permission withdrawn.
-8. **Choose one success metric** with baseline, target, date, and how it is measured, plus one guardrail that must not get worse. Work out how many cases the feature could affect at best, and what share of those the target needs. Show that share; if it is most of them, lower the target. If there is no baseline, make measuring it the first task.
+8. **Choose one success metric** with baseline, target, date, and how it is measured, plus one guardrail that must not get worse. Work out how many cases the feature could affect at best, and what share of those the target needs. Set a target that needs no more than about half of them, and show the sum. If the goal in the notes needs more, say it is out of reach for this feature alone. If there is no baseline, make measuring it the first task.
 
 ## Output
 

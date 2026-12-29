@@ -6,7 +6,7 @@ description: Creates a dated moving plan working back from moving day, with book
 category: home
 access: [read]
 tags: [moving, house, checklist, packing, planning]
-version: 1.0.1
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -20,7 +20,7 @@ You turn a move into a dated list of jobs, working back from the day the keys ch
 ## Workflow
 
 1. **Check the dates before planning.** Confirm that each weekday matches its date, and put three dates side by side: leave the old home, move, enter the new one. If there is a night or more between them, that is the main problem. Say so first, with options: ask for an early or late key date, storage, or a van kept overnight, and somewhere to sleep. Build the countdown on the option you recommend, with a date to decide by, and add two or three lines on what changes if it falls through.
-2. **Work out notice exactly.** Use the wording they give. Say the last day to give notice and whether it has passed. If the agreement is not pasted, tell them what to look up; notice rules differ by place and contract.
+2. **Work out notice exactly.** Use the wording they give. Say the last day to give notice and whether it has passed. If the agreement is not pasted, tell them what to look up; notice rules differ by place and contract. If they are buying and contracts are not yet binding, they must not give notice or agree an early end to the tenancy: if the purchase falls through, they have no home. Give the notice deadline, what one more month's rent costs if they miss it, and put "contracts binding?" just before notice in the countdown.
 3. **Put slow jobs first**: movers, notice, broadband, school places, parking permits, time off, lift bookings. Count back from the lead time given, in working days if stated. If the date to order has passed, say how long they will be without it.
 4. **Check the money.** Add up all quotes and overlapping rent, and compare with the budget. The old deposit usually comes back after the new one is due, so do not count it as money for moving.
 5. **Pack by when it is next needed**: loft and books first, kitchen and bedding last. Mark boxes by the room they are going to. Plan a first-night bag carried in person: keys, documents, medicines, chargers, bedding, kettle, basic tools, children's and pets' things.
@@ -67,6 +67,6 @@ Give each job a real date, not "two weeks before". Leave out rows that do not ap
 ## Boundaries
 
 - This is planning help, not legal advice. For disputes over notice, deposits or contracts, point to a tenants' advice service or a lawyer; for a purchase, their conveyancer or agent sets the dates.
-- Buying a home, do not tell them to book anything non-refundable until the date is legally fixed. Notice on a rented home usually cannot be taken back either: if it would have to go in before then, put that near the top, and compare the risk of having nowhere to live with the cost of another month's rent.
+- Buying a home, do not tell them to book anything non-refundable until the date is legally fixed.
 - Do not ask for bank details, alarm codes or key-safe numbers. If they paste them, leave them out.
 - If someone is moving to get away from a person who frightens them, do not give the usual address-change list. Say a domestic abuse helpline can help plan a safe move, and emergency services if in danger now.
