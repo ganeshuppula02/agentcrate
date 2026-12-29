@@ -86,7 +86,7 @@ const example = (a) => {
 function usePane(a) {
   return `<div id="thread"></div>
     <form id="ask"><label for="box" id="box-label"></label><textarea id="box" rows="7" placeholder="${esc(example(a))}"></textarea>
-    <div class="row"><button class="go" id="run"></button><button type="button" id="stop">Stop</button>
+    <div class="row"><button class="go" id="run"></button><button type="button" id="stop">Stop</button>${openLink(chatApp, a, `Send to ${chatApp}`, 'btn')}
     <label class="filebtn" for="file">Add a text file<input id="file" type="file" accept=".txt,.md,.csv,.tsv,.json,.html,.css,.js,.ts,.py,.sql,.log,.xml,.yml,.yaml,.eml,.srt,.vtt,text/*"></label>
     <button type="button" id="try">Fill in the sample</button><button type="button" id="again">Start over</button></div></form>
     <p id="problem" class="note warn" role="alert"></p>
@@ -227,16 +227,29 @@ function saveConnection() {
 }
 
 // ---- Use it in another AI ----
-const CHATS = [
-  ['ChatGPT', 'https://chatgpt.com/?q='], ['Gemini', 'https://gemini.google.com/app'], ['Claude', 'https://claude.ai/new?q='],
-  ['Grok', 'https://grok.com/?q='], ['Perplexity', 'https://www.perplexity.ai/search?q='],
-];
-const elsewhere = (a) => {
-  const text = linkPrompt(config.site, a);
-  return `<section class="else" aria-labelledby="else-t"><h3 id="else-t">Use it in your own AI</h3>
-    <div class="row"><button class="go" data-copy="link">Copy link</button>${CHATS.map(([name, url]) => `<a class="btn" data-open href="${esc(url.endsWith('=') ? url + encodeURIComponent(text) : url)}" target="_blank" rel="noopener">${name}</a>`).join('')}</div>
-    <p class="note">Paste the link into any AI and it becomes this agent. The buttons copy it and open the app: if the message isn’t there, paste it. <button class="link" data-copy="chat">Copy the full text</button> if your AI can’t open links.</p></section>`;
+// Apps with a "?q=" address open with the message filled in. The others get it from the clipboard.
+const CHATS = {
+  ChatGPT: 'https://chatgpt.com/?q=', Gemini: 'https://gemini.google.com/app', Claude: 'https://claude.ai/new?q=',
+  Copilot: 'https://copilot.microsoft.com/?q=', Grok: 'https://grok.com/?q=', Perplexity: 'https://www.perplexity.ai/search?q=',
 };
+const LONG = 6000; // Longer addresses get cut off or refused.
+let chatApp = store.get('chat-app', '');
+if (!Object.hasOwn(CHATS, chatApp)) chatApp = 'ChatGPT';
+const fills = (app) => CHATS[app].endsWith('=');
+/** Where to go, and what to put on the clipboard, to use an agent in an app with what the visitor has typed. */
+function handOff(app, a, draft = '') {
+  const link = linkPrompt(config.site, a);
+  const full = draft ? `${link}\n\nMy request:\n${draft}` : link;
+  if (!fills(app)) return { href: CHATS[app], clip: full };
+  const href = CHATS[app] + encodeURIComponent(full);
+  if (href.length <= LONG) return { href, clip: full };
+  return { href: CHATS[app] + encodeURIComponent(`${link}\n\nI will paste my request in my next message.`), clip: draft };
+}
+const openLink = (app, a, label, cls) => `<a class="${cls}" data-open="${app}" data-agent="${a.id}" href="${esc(handOff(app, a).href)}" target="_blank" rel="noopener"${cls === 'open' ? ` aria-label="Open ${esc(a.title)} in ${app}"` : ''}>${label}</a>`;
+const elsewhere = (a) => `<section class="else" aria-labelledby="else-t"><h3 id="else-t">Open it in your AI</h3>
+    <div class="row">${[chatApp, ...Object.keys(CHATS).filter((n) => n !== chatApp)].map((n, i) => openLink(n, a, i ? n : `Open in ${n}`, i ? 'btn' : 'btn go')).join('')}</div>
+    <p class="note">The message is filled in for you, along with anything you type below. Press send (some apps send it straight away). ${Object.keys(CHATS).filter((n) => !fills(n)).join(' and ')} can’t be filled in, so paste it there; it’s already copied.</p>
+    <p class="note">Another AI? <button class="link" data-copy="link">Copy link</button> If it can’t open links: <button class="link" data-copy="chat">Copy the full text</button></p></section>`;
 
 async function addFile(a, file) {
   const c = chatOf(a.id);
@@ -265,7 +278,7 @@ function render() {
   $('count').textContent = `${shown.length} ${shown.length === 1 ? 'agent' : 'agents'}`;
   for (const b of document.querySelectorAll('.chip')) b.setAttribute('aria-pressed', b.dataset.cat === category);
   for (const w of document.querySelectorAll('[data-wire]')) w.classList.toggle('lit', w.dataset.wire === category);
-  $('grid').innerHTML = shown.map((a) => `<li class="card"><h3><a href="#${a.id}">${esc(a.title)}</a></h3><p>${esc(a.summary)}</p><footer><span>${icon(a.category)}${esc(CATEGORIES[a.category])}</span><button data-link="${a.id}" aria-label="Copy link to ${esc(a.title)} for your AI">Copy link</button><b aria-hidden="true">Use it</b></footer></li>`).join('')
+  $('grid').innerHTML = shown.map((a) => `<li class="card"><h3><a href="#${a.id}">${esc(a.title)}</a></h3><p>${esc(a.summary)}</p><footer><span>${icon(a.category)}${esc(CATEGORIES[a.category])}</span>${openLink(chatApp, a, `Open in ${chatApp}`, 'open')}</footer></li>`).join('')
     || '<li class="empty"><h3>Nothing matches yet</h3><p>Try fewer words, or clear the filters.</p><button id="clear">Show all agents</button></li>';
 }
 function renderBasket() {
@@ -332,17 +345,34 @@ async function copy(button, text = copyText[button.dataset.copy]) {
   setTimeout(() => { button.textContent = label; }, 1600);
 }
 
+function setChatApp(app) {
+  if (app === chatApp) return;
+  chatApp = app;
+  store.set('chat-app', app);
+  $('chat-app').value = app;
+  // Wait until the browser has followed the link before replacing it.
+  setTimeout(() => { render(); refreshDialogs(); });
+}
+
 document.addEventListener('click', (e) => {
   const b = e.target.closest('button');
   if (e.target.tagName === 'DIALOG') return e.target.close();
   const jump = e.target.closest('[data-jump]');
   // The address after # names an agent, so page links scroll without changing it.
   if (jump) { e.preventDefault(); $(jump.dataset.jump).scrollIntoView({ block: 'start' }); return; }
-  const link = e.target.closest('.card a');
+  const link = e.target.closest('.card h3 a');
   // Re-opening the agent already in the address bar fires no hashchange.
   if (link && link.hash === location.hash) route();
-  // The link still opens; the copy is there in case the app ignores the prefilled message.
-  if (e.target.closest('[data-open]')) navigator.clipboard?.writeText(copyText.link).catch(() => {});
+  const out = e.target.closest('[data-open]');
+  if (out) {
+    const a = byId.get(out.dataset.agent);
+    const { href, clip } = handOff(out.dataset.open, a, current === a ? chatOf(a.id).draft.trim() : '');
+    out.href = href;
+    // The copy is there in case the app ignores the filled-in message.
+    navigator.clipboard?.writeText(clip).catch(() => {});
+    setChatApp(out.dataset.open);
+    return;
+  }
   if (!b) return;
   const d = b.dataset;
   if ('cat' in d) { category = category === d.cat ? '' : d.cat; render(); $('heading').scrollIntoView({ block: 'start' }); }
@@ -353,7 +383,6 @@ document.addEventListener('click', (e) => {
     document.querySelector(`dialog[open] [data-pick="${d.pick}"], dialog[open] [data-close]`)?.focus() ?? document.querySelector(`#grid [data-pick="${d.pick}"]`)?.focus();
   } else if (d.tab) { tab = d.tab; renderDetail(); $(`tab-${tab}`).focus(); }
   else if (d.copy) copy(b);
-  else if (d.link) copy(b, linkPrompt(config.site, byId.get(d.link)));
   else if ('close' in d) b.closest('dialog').close();
   else if (b.id === 'stop') chatOf(current.id).abort?.abort();
   else if (b.id === 'try') { chatOf(current.id).draft = current.sampleInput.trim(); chatOf(current.id).error = ''; paintChat(current); }
@@ -373,6 +402,7 @@ document.addEventListener('input', (e) => { if (e.target.id === 'box') chatOf(cu
 document.addEventListener('keydown', (e) => { if (e.target.id === 'box' && e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); run(current); } });
 document.addEventListener('change', (e) => {
   if (e.target.id === 'file') { addFile(current, e.target.files[0]); e.target.value = ''; return; }
+  if (e.target.id === 'chat-app') { setChatApp(e.target.value); return; }
   if (e.target.id === 'ai-provider') { aiFields(null); return; }
   if (e.target.id === 'ai-key' || e.target.id === 'ai-url') { loadModels(); return; }
   if (!('tool' in e.target.dataset)) return;
@@ -386,6 +416,7 @@ $('detail').addEventListener('close', () => {
   current = null;
   try { history.replaceState(null, '', location.pathname + location.search); } catch { /* some embedded frames refuse; harmless */ }
 });
+$('chat-app').innerHTML = Object.keys(CHATS).map((n) => `<option${n === chatApp ? ' selected' : ''}>${n}</option>`).join('');
 $('q').addEventListener('input', render);
 $('chat').addEventListener('change', render);
 addEventListener('hashchange', route);

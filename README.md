@@ -10,9 +10,10 @@ design, learning and personal, jobs, money, home, and teaching.
 ## Use an agent in the AI you already have
 
 Every agent has its own link, such as
-<https://ganeshuppula02.github.io/agentcrate/ai/scam-checker.txt>. Press **Copy link** and paste it into
-ChatGPT, Gemini, Claude, Grok or any other AI that can open links, and it works as that agent for the rest
-of the chat. If yours can't open links, use **Copy the full text**.
+<https://ganeshuppula02.github.io/agentcrate/ai/scam-checker.txt>. Press **Open in ChatGPT**
+(or Claude, Copilot, Grok, Perplexity) and the message is filled in for you, with anything you typed. Gemini
+can't be filled in from a link, so the message is copied for you to paste. For any other AI use **Copy link**,
+or **Copy the full text** if it can't open links.
 
 ## How agents run on the website
 

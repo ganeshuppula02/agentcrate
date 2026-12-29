@@ -125,10 +125,27 @@ try {
   await p.waitForSelector('text=Copied');
   assert.match(await clip(), /Be my Meal Planner\..*\/ai\/meal-planner\.txt$/);
   assert.match(fs.readFileSync(path.join(dist, 'ai/meal-planner.txt'), 'utf8'), /INSTRUCTIONS[\s\S]*## Workflow/);
-  assert.match(await p.getAttribute('[data-open]', 'href'), /^https:\/\/chatgpt\.com\/\?q=Be%20my%20Meal/);
+
+  // Open in an AI app: the message, and what the visitor typed, are filled in.
+  await p.context().route(/chatgpt|gemini|claude\.ai/, (r) => r.fulfill({ body: 'app' }));
+  const follow = async (sel) => { const [tab] = await Promise.all([p.context().waitForEvent('page'), p.click(sel)]); await tab.waitForLoadState(); const url = tab.url(); await tab.close(); return url; };
+  if (!(await p.isVisible('#box'))) throw new Error('no box');
+  await p.fill('#box', 'dinners & lunches for 2');
+  let url = new URL(await follow('#detail [data-open=ChatGPT]'));
+  assert.equal(url.host, 'chatgpt.com');
+  assert.match(url.searchParams.get('q'), /^Be my Meal Planner\.[\s\S]*My request:\ndinners & lunches for 2$/);
+  // A long request doesn't fit in an address, so it goes on the clipboard.
+  await p.fill('#box', 'x'.repeat(9000));
+  url = new URL(await follow('#detail [data-open=Claude]'));
+  assert.match(url.searchParams.get('q'), /paste my request/);
+  assert.equal(await clip(), 'x'.repeat(9000));
+  assert.equal(await p.inputValue('#box'), 'x'.repeat(9000));
   await p.click('#detail [data-close]');
-  await p.click('[data-link=scam-checker]');
-  await p.waitForSelector('text=Copied');
+  // The choice is remembered on every card.
+  assert.equal(await p.textContent('[data-agent=scam-checker].open'), 'Open in Claude');
+  await p.selectOption('#chat-app', 'Gemini');
+  await p.waitForSelector('text=Open in Gemini');
+  assert.match(await follow('[data-agent=scam-checker].open'), /^https:\/\/gemini\.google\.com\/app/);
   assert.match(await clip(), /ai\/scam-checker\.txt$/);
   assert.equal(await p.evaluate(() => document.querySelector('#detail').open), false);
 
