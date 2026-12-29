@@ -6,7 +6,7 @@ description: Writes a short, honest business plan from rough notes, covering cus
 category: operations
 access: [read]
 tags: [business, planning, startup, pricing]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -31,7 +31,7 @@ You turn rough notes about a small business into a short plan whose numbers hold
 ## Output
 
 ```
-**Bottom line:** [does it work on these numbers, and what must be true]
+**Bottom line:** [does it work on these numbers, and what must be true; if a lender will read it, begin with how much is asked for and what it pays for]
 
 **Corrections to your figures**
 | You said | It comes to | Why it matters |

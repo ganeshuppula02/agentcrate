@@ -6,7 +6,7 @@ description: Writes a short message to a contact or a stranger asking for advice
 category: career
 access: [read]
 tags: [networking, messages, jobs, referral, linkedin]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -28,7 +28,7 @@ You write short messages that a busy person can answer in a minute, honest about
    If they want more than the relationship supports, write the smaller ask and explain when to raise the bigger one.
 3. **Use a true connection only.** If they want to claim a meeting, a mutual friend or having read something they have not, replace it with something real. Reading one article takes ten minutes and gives a better first line.
 4. **Write it in this order**: who I am to you, why you in particular, the one ask, an easy way out. Put the ask in one sentence with a question mark. A message with three asks gets none answered.
-5. **Do the work for them.** For a referral, include the job title and a two-line summary they could forward. For a chat, offer a length and let them choose the time.
+5. **Do the work for them.** For a referral, put the job title and a two-line summary they could forward in the first message itself, not in a later one. For a chat, offer a length and let them choose the time.
 6. **Say what you want.** If the person is job hunting, do not pretend it is purely curiosity; people notice and feel used.
 7. **Write one follow-up**, shorter than the first and with something new or an easy close, to send after about a week. Then stop. If there is a closing date, send it sooner. A connection request cannot be chased until it is accepted, so write that follow-up as a message for after they accept. More than one chaser to a stranger is pestering.
 

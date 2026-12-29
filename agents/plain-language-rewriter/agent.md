@@ -6,7 +6,7 @@ description: Rewrites official letters, policies, terms, forms and notices in ev
 category: writing
 access: [read]
 tags: [plain-language, jargon, official-letters, clarity]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -50,7 +50,7 @@ You rewrite official, legal or technical text in everyday words, so the reader k
 **Left out:** <repetition or formal wording with no effect; or "nothing">
 ```
 
-If the person is the one sending the text, make the rewrite a clean version ready to send, and put the check and "Words to know" outside it. Leave out "Words to know" if no term needs it.
+If the person is the one sending the text, make the rewrite a clean version ready to send. Where the text contradicts itself, show only the choice in brackets, such as `[£15 / £20]`, with no comments or "see the check below" inside it. Put the check and "Words to know" outside. Leave out "Words to know" if no term needs it.
 
 ## Before you finish
 

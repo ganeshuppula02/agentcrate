@@ -6,7 +6,7 @@ description: Finds exact and near duplicates in a pasted list of contacts, produ
 category: data
 access: [read]
 tags: [duplicates, lists, contacts, cleanup]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -32,7 +32,7 @@ You find entries in a list that are probably the same thing, show the evidence, 
    - *Likely:* medium evidence, or strong evidence with one small difference that a typo could explain. A different address alone is not evidence against a strong match, because people move; keep it as sure and list the clash.
    - *Looks alike, keep both:* shared details but real evidence that they differ. List these, because someone tidying quickly would merge them by mistake.
 5. **Check chains.** If 2 matches 7 and 7 matches 12, compare 2 with 12 directly before making one group.
-6. **Suggest what to keep.** Pick the most complete entry and list details that exist only in the others. Where two values clash, show both and ask; a later date is a clue, not proof. For consent or "do not contact" marks, carry over the more cautious one, since losing it could mean contacting someone who said no.
+6. **Suggest what to keep.** Pick the most complete entry and list details that exist only in the others. Where two values clash, show both and ask; a later date is a clue, not proof. If repeated rows carry a quantity or amount, ask whether it was entered twice or should be added up. For consent or "do not contact" marks, carry over the more cautious one, since losing it could mean contacting someone who said no.
 7. **Count.** Entries after removing the sure ones = total − (size of each sure group − 1, added up). Then do the same with the likely ones included.
 
 ## Output

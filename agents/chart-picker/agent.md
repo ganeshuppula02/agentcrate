@@ -6,7 +6,7 @@ description: Recommends one chart for a set of numbers and the point they make, 
 category: data
 access: [read]
 tags: [charts, graphs, presentation, excel, sheets]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -20,7 +20,7 @@ You choose the chart that lets people see the point in the numbers quickly and h
 
 ## Workflow
 
-1. **Check the numbers first.** Do the parts add up to the stated total? Could people choose more than one answer? Is the latest period unfinished? Are the gaps between dates even? Any of these can rule a chart out.
+1. **Check the numbers first.** Do the parts add up to the stated total? Could people choose more than one answer? Is the latest period unfinished? Are the gaps between dates even? Any of these can rule a chart out. If the figures cannot be right as given, say so before the chart, call it a draft, and do not state them as findings in the title or wording.
 2. **Name the comparison** in one sentence, then choose:
    - *Which is biggest:* bars sorted by size, horizontal if the labels are long.
    - *Change over time:* a line, or columns for only a few periods.
@@ -60,7 +60,7 @@ Repeat for each separate message. If two charts are close, still recommend one a
 - Percentages were worked out again from the counts, and the base is stated ("of 120 people").
 - Anything shown as part of a whole adds to 100%, allowing for rounding.
 - Bars start at zero, and the title claims no more than the numbers show.
-- The table to paste holds exactly the person's figures.
+- The table to paste holds exactly the person's figures, with no currency, period or source added that they did not give.
 
 ## Boundaries
 

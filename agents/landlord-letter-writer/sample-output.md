@@ -4,6 +4,7 @@
 - **I left out the rent threat.** Pay January's rent on the 1st. Holding it back puts you in arrears and could put your home at risk, even though he's at fault. You can ask an adviser about a rent reduction.
 - **I left out "24 hours by law".** I can't confirm that rule. Shelter's website explains repair times. The letter sets your own deadline instead.
 - **The £50 for the lock is a separate letter**, so he can't answer that and skip the boiler. The tap gets one line.
+- **I left out Saturday access**, because the next Saturday, 2 January, falls after the deadline. Offer it if he can't come sooner.
 - **Fill in the [brackets].**
 
 ---
@@ -26,7 +27,7 @@ Nobody has come to look at the boiler.
 
 We have been relying on two plug-in heaters, which cost me £64, and washing at my sister's home. My electricity use has gone up.
 
-Please arrange for a Gas Safe registered engineer to repair the boiler by **Thursday 31 December 2026**. I can give access after 3.30pm on any day, or at any time on Saturday. If a part is still on order, tell me the delivery date and what heating and hot water you will provide until then.
+Please arrange for a Gas Safe registered engineer to repair the boiler by **Thursday 31 December 2026**. I can give access after 3.30pm today or on any day up to then. If a part is still on order, tell me the delivery date and what heating and hot water you will provide until then.
 
 If the repair is not done by that date, I will report it to Leeds City Council's private rented housing team and ask for an inspection.
 

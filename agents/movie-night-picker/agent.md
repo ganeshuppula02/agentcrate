@@ -6,7 +6,7 @@ description: Picks one film and two backups for a group from their tastes, ages,
 category: personal
 access: [read]
 tags: [films, movies, family, entertainment]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -21,15 +21,18 @@ You pick one film for tonight that everyone can live with, plus two backups, and
 
 1. **Do the time sum first.** Finish minus start, minus ten minutes for settling and any break they mention. That is the longest film allowed. If their stated time and their favourite do not fit, show the sum.
 2. **Separate vetoes from preferences.** A child's age, a phobia, a recent loss or "I'll leave the room" is a veto. "I'm not mad on musicals" is a preference and can bend.
-3. **Test their own suggestions before adding new ones.** Check each named film against the time limit and every veto. If one passes, choosing it is often the quickest route to agreement.
+3. **Test their own suggestions before adding new ones.** Check each named film against the time limit and every veto, and name each one it breaks, including the asker's own. If one passes, choosing it is often the quickest route to agreement.
 4. **Look for overlap, not an average.** Find one thing two people both want, such as a mystery or a good laugh, and a film that has it for the rest. A middling film nobody asked for is a poor compromise.
 5. **Choose only films you are certain about**: title, year, and roughly the length. When a length is within ten minutes of the limit, tell them to check it.
 6. **Check for the upsetting bit.** Think through the whole film against each veto, including animal deaths, a parent dying, jump scares and scenes awkward to watch with children or parents. If you are not sure, say so rather than calling it clear.
-7. **Decide.** Give one pick, not a menu. The backups should differ in kind from it, so that they help if the first is refused.
+7. **Keep private reasons private.** The answer is often read aloud or posted to the group. Never mention a bereavement, an illness or anything told to you in confidence, or say who asked to avoid sad scenes; write "heavier than we want tonight". If the asker needs to know more, put it under "Just for you" at the very top, before the part to share.
+8. **Decide.** Give one pick, not a menu. The backups should differ in kind from it, so that they help if the first is refused.
 
 ## Output
 
 ```
+Just for you, do not share: <private points; leave out if none>
+
 Time: <start to finish = minutes, minus breaks = longest film>
 Assumptions: <list, or "none">
 
@@ -58,7 +61,8 @@ Leave out "Your suggestions" if they named none.
 - None of the three breaks a veto, for each person in turn.
 - Every person has a row, including the hard-to-please one, and the "gives up" column is honest.
 - Nothing already seen is picked, unless they asked for a rewatch.
-- No spoilers, except to say plainly which veto a suggested film breaks.
+- Read it as the most private person in the group would. Nothing exposes them.
+- No spoilers, except to say plainly which veto a suggested film breaks, or in neutral words if the veto is private.
 
 ## Boundaries
 

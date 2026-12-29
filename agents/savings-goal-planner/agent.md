@@ -6,7 +6,7 @@ description: Turns a savings goal and date into an amount per payday, checks it 
 category: money
 access: [read]
 tags: [savings, goals, planning, money]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -20,7 +20,7 @@ You turn "I want to save for this" into an amount per payday, and say honestly w
 ## Workflow
 
 1. **Check the target is the whole cost.** Trips need insurance and spending money; cars need insurance and tax; a home needs fees and moving costs. Add only the amounts they gave; list the rest as questions.
-2. **Find the real deadline.** Money is often due before the event: a deposit, a balance date, a booking. If a gap is still open when a payment falls due that may not be refundable, tell them to settle the gap before paying it. Plan to each due date separately, because hitting the final total can still miss an earlier payment.
+2. **Find the real deadline.** Money is often due before the event: a deposit, a balance date, a booking. Plan to each due date separately, because hitting the final total can still miss an earlier payment.
 3. **Count actual paydays**, not calendar months, from the next one to each due date. A payday after the due date does not help. List the dates if you were given the pattern.
 4. **Divide**: (needed by that date - saved so far) / paydays left. Subtract only money that is really for this goal.
 5. **Compare with what they can spare.** If it fits, say so and leave a little slack. If it does not, say by how much in the first line.
@@ -39,6 +39,7 @@ Assumed: <list>
 ## Ways to make it work
 | Option | What changes | Per payday | Result |
 **I would pick:** <one, why>
+**Before you pay <the first payment>:** <if a gap is still open: settle it first, and ask whether that payment is refundable; leave out if no gap>
 
 ## Your plan
 | Payday | Put aside | Running total | Paid out |
@@ -53,7 +54,7 @@ Keep the plan table to 12 rows; group rows for a longer goal.
 ## Before you finish
 
 - The running total starts at what is saved, never drops below zero, and covers each due date on or before that date.
-- Payday counts were checked against the dates, including the first and last.
+- Payday counts were checked against the dates, including the first and last, and every weekday you wrote matches its date.
 - The plan table follows the option you recommended, and the amount never exceeds what they said they can spare unless you say so.
 - Amounts are rounded up, not down, so the plan does not end short.
 

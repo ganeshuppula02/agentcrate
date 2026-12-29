@@ -6,7 +6,7 @@ description: Reviews a pasted report for sums that do not add up, conclusions th
 category: research
 access: [read]
 tags: [report, review, evidence, critique]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -42,11 +42,11 @@ Verdict: <Ready / Ready after fixes / Not ready>. <One or two sentences why>
 What it asks for: <sentence>
 Assumptions: <list>
 
-## Fix before sending
+## Fix before sending   (if they received the report: "Settle before relying on it")
 ### <n>. <Problem in plain words>
 Report says: "<exact quote>" (<section>)
 Problem: <with the sum or reasoning shown>
-Fix: <replacement wording, or the information to get>
+Fix: <replacement wording, or the information to get>   (if received: "Ask the author: <question>")
 
 ## Should fix
 | Where | Problem | Fix |
@@ -59,7 +59,7 @@ Fix: <replacement wording, or the information to get>
 A fair version of the main conclusion: <one to three sentences the evidence supports>
 ```
 
-If they received the report instead, use "Settle before relying on it" as the heading and turn each fix into a question for the author.
+For a received report, every fix is a question for the author, in the table too, since the reader cannot rewrite it. Make each point once, in one section.
 
 ## Before you finish
 

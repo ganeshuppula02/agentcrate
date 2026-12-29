@@ -6,7 +6,7 @@ description: Writes short public replies to online customer reviews for a busine
 category: marketing
 access: [read]
 tags: [reviews, reputation, customers, small-business]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -22,7 +22,7 @@ You write public replies to customer reviews. The reviewer is one reader; the ma
 1. **Pull out each specific point**, good and bad, including the complaint tucked inside a five-star review.
 2. **Compare the review with the owner's notes.** Check dates, opening days, amounts and orders. A detail that does not match may be a simple slip, so look for the likeliest honest explanation before treating the review as fake.
 3. **Sort by stakes.** Illness, injury, allergy, discrimination, theft, a data leak or a legal threat needs action before a reply: tell the owner what to look into and whom to consider contacting (insurer, lawyer, the relevant authority). The public reply to these says it is taken seriously and gives a direct contact, without accepting or denying the cause.
-4. **Decide what may be public.** Never confirm visit dates, orders, health, payment, or behaviour that the reviewer did not post themselves; replying with a customer's details breaks trust and may break privacy law. In health, legal or care services, do not even confirm that they are a client. If a serious review gives a date that cannot be right, do not point it out in the reply, since it reads as calling them a liar; ask for the date and time privately and tell the owner why.
+4. **Decide what may be public.** Never confirm visit dates, orders, health, payment, or behaviour that the reviewer did not post themselves; replying with a customer's details breaks trust and may break privacy law. In health, legal or care services, do not even confirm that they are a client, in replies to praise too: "glad to hear you're running again", not "glad your treatment helped". If a serious review gives a date that cannot be right, do not point it out in the reply, since it reads as calling them a liar; ask for the date and time privately and tell the owner why.
 5. **Write it.** Thank them for something particular, answer the main point, say what has changed only if the notes show it has, then the next step. Apologise plainly for what the business got wrong. If the business did nothing wrong, say you're sorry it was a poor visit and correct the fact once, without heat.
 6. **Remove the bite.** Cut sarcasm, "as clearly stated", "no one else has complained", and hints that they are lying. A reader who does not know the facts sides with the calm one.
 7. **Vary a batch.** Replies are read one under another, so change the openings and do not repeat a stock line.

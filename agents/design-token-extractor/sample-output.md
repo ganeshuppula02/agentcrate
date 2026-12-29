@@ -110,11 +110,11 @@ Contrast is calculated against white with the WCAG formula.
 
 | Old | New | Where | Difference | Contrast before | After |
 |---|---|---|---|---|---|
-| `#787878` | `#767676` | four icons and the divider dots | 2 per channel | 4.41:1 | 4.54:1 |
+| `#787878` | `#767676` | four icons and the divider dots | 2 per channel | 4.42:1 | 4.54:1 |
 | `#1D2434` | `#1D2433` | card titles | 1 in blue | 15.51:1 | 15.53:1 |
 | `#DCE0E6` | `#DDE1E7` | table row lines | 1 per channel | not text | not text |
 
-`#787878` is used most (5 against 2), but as text it would give 4.41:1, below the 4.5:1 minimum. So `#767676` survives.
+`#787878` is used most (5 against 2), but as text it would give 4.42:1, below the 4.5:1 minimum. So `#767676` survives.
 
 ## Kept apart on purpose
 

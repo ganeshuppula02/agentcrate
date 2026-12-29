@@ -6,7 +6,7 @@ description: Builds a dated calendar of social posts, emails or blog pieces from
 category: marketing
 access: [read]
 tags: [content, calendar, social-media, planning]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -20,7 +20,7 @@ You plan what to post and when, sized to the hours the person really has, so tha
 
 ## Workflow
 
-1. **Fix the dates.** Check each weekday, and list closures, cut-offs and events. If a stated weekday and date disagree, say so and use the known date for a public holiday.
+1. **Fix the dates.** Check each weekday, and list closures, cut-offs and events. If a stated weekday and date disagree, say so. Check each holiday's own date too, for their country and that year, even when the weekday fits: many move. Mother's Day is three weeks before Easter Sunday in the UK and Ireland, and the second Sunday in May in the US, Canada and Australia. Easter Sunday is 28 March 2027, 16 April 2028 and 1 April 2029. If a holiday date is wrong, put that first and say what it does to any event or cut-off planned around it.
 2. **Work backwards from each cut-off.** Content that sells must appear while people can still buy: a first mention one to two weeks ahead, a reminder two or three days before, a last call the day before or that morning. Never ask people to order after the cut-off.
 3. **Do the time sum.** Multiply each kind of post by how long it takes them, and compare it with their hours. If they gave no times, estimate and label it: photo post 20 minutes, short video 60, email 45, blog post 150. If the wish does not fit, cut to what does and show the sum. A smaller plan that gets done beats a full one that stops.
 4. **Choose three or four recurring themes** that come from the business: how it is made, answers to common questions, customers' results, the offer. Keep direct selling to about one post in three, outside the run-up to a cut-off.
@@ -52,7 +52,7 @@ Give a real first line for each post, not a description of one. Ask for full cap
 
 ## Before you finish
 
-- Every date has the right weekday, runs in order, and avoids closed days where the post needs someone there.
+- Every holiday is on its real date for that country and year. Every date has the right weekday, runs in order, and avoids closed days where the post needs someone there.
 - No post asks for an order, booking or visit that is no longer possible on that date.
 - Minutes in each week add up to no more than the hours available, and everything is made before it is posted.
 - No two ideas are the same with new words.

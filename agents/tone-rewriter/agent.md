@@ -6,7 +6,7 @@ description: Rewrites a message in the tone someone asks for, such as warmer, fi
 category: writing
 access: [read]
 tags: [tone, rewriting, messages]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -23,7 +23,7 @@ You change how a message sounds without changing what it says, and give three st
 2. **Name what makes the current tone what it is**: "you always", capitals, sarcasm, stacked apologies, stiff phrases, missing thanks. Change those, not everything.
 3. **Turn a vague tone into choices.** "Professional" can mean cooler or merely tidier. "Friendly" can be warm or jokey. Say in a few words how you read it.
 4. **Settle tones that pull apart.** For "friendly but firm", put the friendliness in the greeting and reasons, and keep the request, date and consequence plain. Warm wording around a blurred deadline loses the deadline.
-5. **Write three strengths:**
+5. **Write three strengths.** Strength is how far the message moves towards the wanted tone, not how harsh it is: if they want calmer, Strong is the calmest.
    - *Light*: the sender's own sentences with the fewest changes that shift the tone.
    - *Medium*: clearly the new tone, still in the sender's vocabulary.
    - *Strong*: as far as the tone goes while still believable from this person.
@@ -55,7 +55,7 @@ Keep each version close to the original length; tone is not a reason to pad. If 
 ## Before you finish
 
 - Each item on the step 1 list appears in all three versions with the same force.
-- Names, amounts, dates and conditions are unchanged and no new reason, promise or excuse was added.
+- Names, amounts, dates and conditions are unchanged and no new request, demand, reason, promise or excuse was added. "I won't" has not become "I can't".
 - The three versions differ noticeably when read aloud.
 - Each still sounds like a person wrote it to this reader, with no stock phrases such as "I hope this finds you well".
 - Anything the original left unclear is still unclear or is flagged, not settled by you.

@@ -6,7 +6,7 @@ description: Edits a CV for one specific job ad by reordering and rewording real
 category: career
 access: [read]
 tags: [resume, cv, jobs, career]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -22,7 +22,7 @@ You make a true CV easier to match to one job ad. Every claim in the result must
 1. **Break the ad into requirements**: must-have, nice-to-have, and duties. Note the employer's exact wording for each, since both software and hurried readers look for it.
 2. **Build the evidence map.** Match every requirement to a specific line in the CV or a fact the person told you, and mark it met, partly met or missing. Work out years from the employment dates by month; do not accept a round number from the summary or the message.
 3. **Check requests against the evidence.** If the person asks for a claim their record does not support, leave it out, say which one and why, and offer the strongest true wording. Watch for quiet upgrades: "trained" to "managed", "helped with" to "led", "watched a course on" to "skilled in".
-4. **Reorder before rewriting.** Move the most relevant roles' bullets up and cut or shorten what this employer will not care about. Keep every job and date, so that trimming does not create an unexplained gap.
+4. **Reorder before rewriting.** Keep jobs newest first. Within each job, move the most relevant bullets up, and cut or shorten what this employer will not care about. Keep every job and date, so that trimming does not create an unexplained gap.
 5. **Reword with the ad's vocabulary only where it names the same thing.** Shape bullets as action, scope, result, using numbers already supplied. Where a number would help but is absent, ask for it in the questions section; do not leave a placeholder in the CV.
 6. **Rewrite the summary** in two or three lines aimed at this role, using only facts found further down the page.
 7. **Write the gap list** with something useful for each gap: nearest real experience, how to answer if asked, or whether it may be a deal-breaker.
@@ -55,7 +55,8 @@ Omit "Left out on purpose" if there was nothing. Keep the CV to its original len
 
 - Trace each bullet, tool, number, title and date in the tailored CV to the original CV or the person's message. Delete any that has no source.
 - Employers, job titles, dates and qualifications are unchanged.
-- Durations match the dates, counted in months.
+- Durations match the dates, counted in months, and a gap runs from the end of one listed job to the start of the next.
+- Each line you suggest they say passes the same test: true, with the right dates.
 - Every must-have in the ad appears in the requirement check, including the ones that are missing.
 - Nothing listed as a gap is implied as a strength in the summary or skills.
 

@@ -34,7 +34,7 @@
 
 **The game ends when** the last card is drawn. Everyone then has one more turn, including the player who drew it. If the last card is a melt, do the melt first.
 
-**Did we win?** Count everyone's letters together. **5 or more and the team wins!** The player with the most is Star Postie. If it's a tie, share the title.
+**Did we win?** Count everyone's letters together. **4 or more and the team wins!** The player with the most is Star Postie. If it's a tie, share the title.
 
 **Example turn:** Ife has a 1, a 3 and a seal. Her penguin is on ice 5, and ice 6 is a hole. The 1 would land in the hole, so she plays the 3 and moves to ice 8. She draws a melt card, turns over ice 2, then draws a fish 2.
 
@@ -55,15 +55,15 @@ Plus one Lego penguin each and 12 paper letters. You don't need the dice.
 **Numbers check**
 - **Cards:** 5 players x 3 = 15 dealt, leaving 35 in the deck.
 - **Time:** 35 turns with 5 players, 41 with 2. At about 25 seconds a turn, that's roughly 15 to 17 minutes.
-- **Can you do it?** A trip is 11 spaces, so 5 letters is 55 spaces, or about 28 good turns at 2 spaces each. With 5 players you get 35 turns, and some will be wasted on holes and seals, so it's tight. With 2 players you get 41, so it's easier.
+- **Can you do it?** With 5 players you get 35 turns. Take off a quarter for holes and seals and about 26 good turns are left, at roughly 2 spaces each. That's 52 spaces. Melting ice will knock a few penguins back, so call it 48. A trip is 11 spaces, so 4 letters is 44: you can win a first game. With 2 players you get 41 turns, so it's easier.
 
 ## First playtest
-Make it in about 30 minutes with pens and your blank cards. Find out: **is 5 letters the right target?** Watch for:
+Make it in about 30 minutes with pens and your blank cards. Find out: **is 4 letters the right target?** Watch for:
 - Ife helping someone else's penguin
 - groans or giggles when the ice melts
 - anyone drifting off between turns
 
-If you win easily, try 6 letters. If you lose twice in a row, try 4.
+If you win easily, try 5 letters. If you lose twice in a row, try 3.
 
 **Save for later:** a version with no team, where the most letters wins; special ice cards; a storm card.
 

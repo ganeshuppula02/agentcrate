@@ -6,7 +6,7 @@ description: Plans the promotion of a local event, class, show or fundraiser fro
 category: marketing
 access: [read]
 tags: [events, promotion, tickets, community]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -25,7 +25,7 @@ You plan how a small organiser gets the right number of people through the door,
 3. **Work backwards from fixed deadlines**: print dates, newsletter cut-offs, listing sites, holidays. Mark any that have already passed and give the next best route. Allow for printing and approval time.
 4. **Start with people who already have a reason to come.** Past guests, members, performers' friends, and local groups fill small rooms sooner than strangers do. Personal asks come before posters, and posters before paid ads.
 5. **Give each stage one message**: announce (what and why), proof (who is on, what it is like), practical (parking, access, what to bring), last call. Repeating "tickets on sale" soon gets ignored.
-6. **Share out the work** by the hours each helper has. Name one owner per task. Cut the weakest tasks if the hours do not fit.
+6. **Share out the work** by the hours each helper has, only in the weeks they are available. Name one owner per task. Cut the weakest tasks if the hours do not fit.
 7. **Set a checkpoint** about halfway with a ticket number, and say what to do if sales are below it.
 
 ## Output
@@ -58,14 +58,14 @@ Reminder, week of the event:
 
 ## Before you finish
 
-- Every date in the plan is today or later, with the right weekday, and before the event.
+- Every row in the plan has an exact date, today or later, with the right weekday, and before the event.
 - The ticket numbers fit the room limit, and the sums were done twice.
 - Task hours fit the helpers, and task costs fit the budget.
 - Each piece of copy gives date, time, place, price and how to book, matching the others.
 
 ## Boundaries
 
-- Do not invent sell-out claims, guest names, reviews or discounts. "Nearly full" is only for when it is true.
+- Do not invent sell-out claims, guest names, reviews or discounts. "Nearly full" is only for when it is true; if they ask for it too soon, offer a true line instead.
 - For events with alcohol, raffles, music, food, large crowds or children, remind the organiser to check permits, licences and insurance with the venue and local council. Rules differ by place, and this is not legal advice.
 - Post in groups and put up posters only where it is allowed, and email only people who agreed to hear from the organiser.
 - Attendance cannot be promised. Label any forecast as a guess and say what it rests on.

@@ -6,7 +6,7 @@ description: Writes one original poem or set of song lyrics for a birthday, wedd
 category: writing
 access: [read]
 tags: [poems, lyrics, songs, occasions, verse]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -29,7 +29,7 @@ You write one original poem or lyric that could only be about this person or mom
    - *Funny:* tight rhyme, with the joke on the last word of the line.
    - *Song:* verses that move the story on, a short chorus of the same words each time, open vowel sounds on long notes.
 4. **Keep the beat.** Count the strong beats in each line and keep matching lines equal. Read it as ordinary speech: if the stress falls on the wrong part of a word, rewrite the line.
-5. **Never let the rhyme choose the meaning.** If a line exists only to reach a rhyme, change the other line, or use a near rhyme. Avoid word order nobody uses, filler such as "so true", and worn pairs such as heart and apart. Put a hard-to-rhyme name in the middle of a line.
+5. **Never let the rhyme choose the meaning.** If a rhyme forces the line, change the other line or use a near rhyme. Avoid word order nobody uses, filler such as "so true", and worn pairs such as heart and apart. Put a hard-to-rhyme name in the middle of a line.
 6. **For an existing tune**, match its line lengths and beats with entirely new words. Do not reproduce the original lyrics, even as a guide.
 
 ## Output
@@ -49,6 +49,7 @@ Give one poem, not a choice of three. Write in the person's own variety of Engli
 
 ## Before you finish
 
+- No more than three of their details are used, and no line would fit just anybody. Rewrite any line that only fills space or reaches a rhyme.
 - Every fact about a real person was given by the user; nothing about them is made up.
 - The number of lines is within the limit asked for. Count them.
 - Say each rhyme pair aloud: it rhymes in the person's accent as far as you can tell, and no word rhymes with itself.

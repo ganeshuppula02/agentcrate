@@ -19,7 +19,7 @@
 |---|---|---|---|
 | Everyone has their own number | Two people can share a number | Jon and Dana are both on 07700 900142. Searching it should show both | Add `UNIQUE` to `phone` |
 | Each booking is for one dog | Kept, with a visit around the bookings | Mrs Achterberg brings two dogs and pays once | Nothing breaks: one dog is a visit with one booking |
-| Full groom goes up to £49 on 1 February | Each booking keeps its own copy of the price | Old bookings still show £45, so you can answer "what did I pay in the summer?" | |
+| Full groom goes up to £49 on 1 February | Each booking keeps its own copy of the price | Old bookings still show £45, so you can answer "what did I pay in the summer?" | Nothing breaks: the copy just matches the current price |
 
 **Decide this one:** if someone books in January for February, do they pay £45 or £49? The price is copied when the booking is made, so it would say £45 unless you change it.
 

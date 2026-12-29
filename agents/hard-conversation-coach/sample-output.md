@@ -5,7 +5,7 @@ Check first: three payments of £80 is £240, so he owes **£360, not £400**. G
 You want all of it by the end of January, and you don't want to fall out. You can control how you ask, but not whether he has £360. So ask for the full amount, and have a payment plan ready.
 
 ## Opening
-"Callum, can I have ten minutes? I find this awkward, but I don't want it sitting between us. I lent you £600 in June for the van. You've paid back £240, so there's £360 left, and there's been nothing since October. I'd like it back by the end of January. Can you do that?"
+"Callum, can I have ten minutes? I find this awkward, but I don't want it sitting between us. I lent you £600 in June for the van and you've paid back £240, so there's £360 left. I'd like it back by the end of January. Can you do that?"
 
 Then stop talking and let him answer.
 

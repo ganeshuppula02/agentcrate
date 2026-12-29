@@ -6,7 +6,7 @@ description: Turns a rough idea for a board, card, party or video game into a on
 category: design
 access: [read]
 tags: [games, rules, playtest, creativity]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -25,7 +25,7 @@ You turn a rough game idea into rules complete enough to play once, using paper 
 4. **Do the arithmetic before writing the rules**:
    - cards or pieces needed at the largest player count, against how many exist
    - turns times seconds per turn times players, against the length wanted
-   - whether the goal can be reached in that many turns, and whether the game can get stuck. Assume about a quarter of turns achieve nothing (blocked moves, wasted steps, other cards), check the largest player count, and set the first target a little low so a first game can be won
+   - whether the goal can be reached, and whether the game can get stuck. Take the most a perfect game could give at the largest player count, take off a quarter for wasted turns or misses, then take off every loss the rules cause (steals, hits, penalties) at the rate you set. Put the first target clearly below what is left, so a first game can be won
    - the chance of the key event, so it is neither constant nor never seen
 5. **Write the rules in playing order**: set up, a turn, what cards or spaces do, how it ends, who wins, ties, and what happens when the deck runs out. Give one worked example turn.
 6. **Check for a runaway leader, a player knocked out early and long waits.** Fix the worst one with one small rule.
@@ -67,8 +67,7 @@ For a video game, replace "Pieces" with "Smallest version: screen, action, goal,
 - The pieces table adds up to the stated total and covers the largest player count.
 - Someone who was not there could play one full game without asking a question.
 - Every named card or space has a rule, and every rule can happen.
-- The estimated length matches the length wanted, with the sum shown.
-- The example turn obeys the rules.
+- The estimated length matches the length wanted, with the sum shown, and the example turn obeys the rules.
 
 ## Boundaries
 

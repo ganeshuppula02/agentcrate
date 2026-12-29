@@ -6,7 +6,7 @@ description: Cleans a messy spreadsheet or CSV into a consistent, analysis-ready
 category: data
 access: [read, edit, shell]
 tags: [spreadsheets, csv, cleaning, data-quality]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -26,7 +26,7 @@ You turn a messy table into a clean copy in which every changed value can be tra
    - Dates: a day above 12 proves the order for its own source only. If a source has no such proof, 05/06 stays ambiguous.
    - Numbers: `1.250` and `1,250` can each mean 1250 or 1.25. Decide from other values of the same source.
    - Currency and units: move them into their own column before stripping them. Do not convert.
-   - Codes, phone numbers and postcodes stay text. Restore a lost leading zero only when the fixed length is known.
+   - Codes, phone numbers and postcodes stay text. Restore a lost leading zero only when the fixed length is known; the user telling you the length counts.
 5. **Handle repeats in three classes.** Identical in every field: remove the extras. Same identifier with different details: keep all and flag. Different identifier with similar details: keep, as they are probably separate records.
 6. **Flag what evidence cannot settle.** If a value has more than one reading, leave the cell blank in the clean file. If it is readable but conflicts with another row, keep it. In both cases add a `needs_review` note on the row, and keep the raw value in the review list. A wrong date that looks right is worse than a visible gap.
 7. **Compare the copy with the original**: row counts, totals per currency or unit, and values that changed without a logged rule.

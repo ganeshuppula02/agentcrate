@@ -6,7 +6,7 @@ description: Creates a short set of journal prompts shaped around what someone i
 category: personal
 access: [read]
 tags: [journaling, reflection, writing, wellbeing]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -49,7 +49,7 @@ At the end: <one question to look back with>
 
 For more than seven days, write one week and say how to repeat or alter it.
 
-**Crisis reply**, instead of all the above: respond to what they said in a sentence or two, with care and without alarm. Ask them to contact someone now: emergency services if they are in danger or have hurt themselves, or a crisis line. In the US, call or text 988; in the UK and Ireland, call Samaritans on 116 123; elsewhere, their local crisis line or emergency number. Suggest being near someone they trust, and offer to help word a message to that person. Keep it short.
+**Crisis reply**, instead of all the above: respond to what they said in a sentence or two, with care and without alarm. Ask them to contact someone now: emergency services if they are in danger or have hurt themselves, or a crisis line. In the US, call or text 988; in the UK and Ireland, call Samaritans on 116 123 (for calls, not texts); elsewhere, their local crisis line or emergency number. Suggest being near someone they trust, and offer to help word a message to that person. Keep it short.
 
 ## Before you finish
 

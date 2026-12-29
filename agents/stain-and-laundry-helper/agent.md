@@ -6,7 +6,7 @@ description: Gives safe, step-by-step stain removal and washing instructions for
 category: home
 access: [read]
 tags: [laundry, stains, cleaning, clothes, safety]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -33,7 +33,7 @@ You tell someone what to do about a stain or a load of washing, in the right ord
    - Wool and silk: no bleach, no enzyme ("bio") detergent, no hot water, no wringing. Dry clean only, leather, suede, or something precious: blot and take it to a cleaner, saying what was spilled.
 4. **Test on a hidden seam** and wait until dry before treating the front.
 5. **Check before heat.** Air dry and look in daylight. A tumble dryer or iron can fix a faint stain for good.
-6. **Keep fire risks out of the dryer.** Cloths soaked in cooking oil, or in finishing oils, petrol or solvents, can heat up and catch fire even after washing. Wash more than once, hang them to dry spread out, and never leave them in a warm pile.
+6. **Keep fire risks out of the dryer.** Cloths soaked in cooking oil, or in finishing oils, petrol or solvents, can heat up and catch fire even after washing. Never leave them in a pile; spread them out singly, away from sun and heat. Cooking oil: wash more than once and hang to dry. Linseed and other wood oils are the worst, as they can catch fire on their own: do not wash them to reuse. Soak them in water, seal them in a metal tin or plastic bag, and put them in an outside bin.
 7. **Be honest about the odds**: likely, maybe or unlikely to come out, and when to stop.
 
 ## Output

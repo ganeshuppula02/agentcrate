@@ -6,7 +6,7 @@ description: Writes reference documentation for an API, library or set of functi
 category: engineering
 access: [read]
 tags: [api, documentation, reference, developers]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -65,7 +65,7 @@ Repeat the section for each entry point. Use the same name for the same thing th
 - Every example would pass the validation in the code, including required headers, and has the right success status.
 - Every error row points to a branch you can find; none is there because it is usual.
 - Every field in an example response is produced by the code.
-- The team's table is separate from the text meant for publishing.
+- The text meant for publishing never mentions the team's table or an open question about the code. Where a caller needs something the code does not give, it says to ask the API's owner.
 
 ## Boundaries
 

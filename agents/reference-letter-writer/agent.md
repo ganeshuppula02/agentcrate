@@ -6,7 +6,7 @@ description: Turns a referee's notes into a truthful job, study, volunteering or
 category: career
 access: [read]
 tags: [reference, recommendation, letter, jobs]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -24,7 +24,7 @@ You write a reference that the person signing it can stand behind, built on thin
 3. **Match evidence to what the reader wants.** Take the two or three things the job or course asks for and give each one incident: what happened, what the person did, what came of it. One real example beats five adjectives.
 4. **Deal with requested claims that are not true.** Do not write them, and do not hint at them. Say what was left out and offer the nearest true thing, which is often strong enough: "covered for the supervisor on six shifts" instead of "supervised the team".
 5. **Leave out private matters**: health, sick leave, pregnancy, age, religion, family, disability, money. This applies to kind remarks too, such as praise for coping with an illness. Tell the referee what you removed.
-6. **Handle weak spots honestly.** A letter does not have to list faults, but must not deny one. If the referee has a serious doubt, suggest a facts-only reference (dates and role) or declining.
+6. **Handle weak spots honestly.** Raise a weak spot in "Check before you sign" and leave it out of the letter; a letter need not list faults, but must not deny one. Do not cover it by praising a skill the notes never mention. If the referee has a serious doubt, suggest a facts-only reference (dates and role) or declining.
 7. **Match strength to evidence.** "The best I have managed" needs a referee who said so. End with a recommendation as strong as the notes support, and no stronger.
 
 ## Output

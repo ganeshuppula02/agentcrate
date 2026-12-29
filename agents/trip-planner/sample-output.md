@@ -76,6 +76,7 @@ There is no time for sightseeing today. If trains are disrupted, book a car or c
 | Buffer | About 10% | €58 | |
 
 Total still to spend: **€639** of €650
+Cut to fit: the dome climb for you alone, €30 to put back
 
 This fits, but only with market lunches and simple dinners. City tax rises with the hotel's star rating, so check that first. If you need to cut:
 - Nice dinner at €60: saves €30

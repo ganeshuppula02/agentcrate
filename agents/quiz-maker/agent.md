@@ -6,7 +6,7 @@ description: Turns supplied notes, a chapter or an article into a quiz where eve
 category: teaching
 access: [read]
 tags: [quiz, questions, assessment, teaching]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -54,6 +54,7 @@ From the text: "<short exact quote>"
 (one line for each wrong option)
 
 **<n>. Short answer** (<marks>)
+From the text: "<short exact quote>"
 Give marks for: <each point>. Accept: <other wordings>. Do not accept: <common wrong answer, why>
 ```
 
@@ -62,6 +63,7 @@ Problems come first, so the teacher sees them before printing. Keep the key full
 ## Before you finish
 
 - Answer the quiz using only the text. Each question has exactly one right option, and it matches the key.
+- Count the questions a pupil could answer by finding one sentence. If that is more than half, turn some into why, compare or new-example questions.
 - Every quote is word for word from the material.
 - The number and types of questions match the request, or the difference is explained, and marks add up to the total.
 - Correct letters are spread, and right answers are not usually the longest option.

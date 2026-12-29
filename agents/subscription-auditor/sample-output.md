@@ -3,7 +3,7 @@
 ## Do these first
 
 1. **Cancel the LingoJet trial today or tomorrow.** You did two lessons, and the charge is for a full year. Check whether it needs to be cancelled a day or more before the trial ends.
-2. **Give FitLoop Gym notice this week.** If it is 30 days, notice today ends around January 27, so the January 15 payment will probably still go out. Give notice by January 16 at the latest to avoid February's. Check your contract for the real notice period.
+2. **Give FitLoop Gym notice this week.** If it is 30 days, notice today ends around January 27, so the January 15 payment will probably still go out. Give notice by January 15 at the latest, so the 30 days end before February 15 and you avoid that charge. Check your contract for the real notice period.
 3. **Cancel your own Tunely Premium**, once you have checked you can use your husband's family plan on your own login.
 
 ## Everything I found

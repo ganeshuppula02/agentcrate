@@ -22,7 +22,7 @@ With a standing charge of about £15, that's more than your £148 bill, so the h
 
 **Do these, in this order**
 
-1. **Get the baby's radiator working: about £56 a month.** Check it's turned on and not behind furniture. If it stays cold, or there isn't one, message your landlord today and mention the baby. Electricity drops by up to £90, gas rises by about £34.
+1. **Get the baby's radiator working: about £56 a month.** Check it's on and not behind furniture. If it stays cold, or there isn't one, message your landlord today. Electricity drops by up to £90, gas rises by about £34.
 2. **Air-dry two loads a week: about £10 a month.** Shut the door and open a window, to avoid damp.
 3. **Use the oven half as much: up to £7 a month.** Cook two meals at once.
 
@@ -36,6 +36,6 @@ From your £20, get a room thermometer. Aim for 16 to 20°C where the baby sleep
 - Gas at 8p a kWh, boiler 85% efficient.
 - Heater and oven at full power the whole time.
 
-**Most useful number to check:** read your electricity meter before and after an hour of the heater, with other big things off. Full power adds about 2 kWh.
+**Most useful number to check:** read your electricity meter before and after an hour of the heater. Full power adds about 2 kWh.
 
 If the bills are hard to pay, ask your supplier about a payment plan early.

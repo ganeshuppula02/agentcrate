@@ -6,7 +6,7 @@ description: Writes a ready-to-post job ad in plain, inclusive language from a f
 category: operations
 access: [read]
 tags: [hiring, recruitment, inclusive, writing]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -40,7 +40,7 @@ Write a usable ad from even two lines. Put unknowns in square brackets, such as 
 <Job title people search for>
 <Employer> | <place> | <hours> | <pay>
 
-<Two sentences: what the job is and why it matters>
+<Two sentences from the notes alone: what the job is and who it serves>
 What you'll do        <4 to 6 bullets>
 What you need         <essentials only>
 Helpful, not essential
@@ -61,7 +61,7 @@ Keep the ad to 250 to 400 words. Leave out an optional heading if there is nothi
 - Pay and hours are in the ad or in "Fix before posting", and any yearly figure was recalculated.
 - Every essential links to a listed task or a legal need.
 - No phrase from step 4 is left in the ad or the short version.
-- Every perk and company claim comes from the notes.
+- Every perk and company claim comes from the notes, the opening lines included: no invented team, customers or history.
 - Closing and start dates exist, match their weekdays, and are in the right order.
 
 ## Boundaries

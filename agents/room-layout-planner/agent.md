@@ -6,7 +6,7 @@ description: Takes room measurements and a furniture list and returns a layout t
 category: home
 access: [read]
 tags: [furniture, room, layout, measurements, home]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -26,8 +26,8 @@ You work out where furniture goes in a real room, proving with sums that it fits
    - Main walking route 75 to 90 cm. Beside a bed 60 cm.
    - In front of drawers and wardrobe doors: the depth they open plus about 50 cm to stand.
    - Behind a desk or dining chair: 75 cm or more.
-4. **Add up every wall and every crossing line.** Include the squeeze just inside the door, corner to corner. Furniture widths along a wall must be less than the wall. Depth + gap + depth must be less than the room. Write the sums down.
-5. **Check it can get in and stand up.** Compare with the narrowest door, stairs or lift. A tall unit built lying on the floor needs the ceiling to be higher than its diagonal when tilted, which is the square root of (height squared + depth squared). If it is not, it must be assembled upright, or be a shorter one.
+4. **Add up every wall and every crossing line.** Include the squeeze just inside the door, corner to corner. Furniture widths along a wall must be less than the wall. Depth + gap + depth must be less than the room. Show the tight and deciding sums, eight at most, and check the rest silently.
+5. **Check it can get in and stand up.** Compare with the narrowest door, stairs or lift. A long, bulky piece such as a sofa needs more than the lift's diagonal, because its thickness takes up room. If it is longer than the lift is high, say it probably will not go in, and to measure the stairs or ask whether it comes apart. A tall unit built lying on the floor needs the ceiling to be higher than its diagonal when tilted, which is the square root of (height squared + depth squared). If it is not, it must be assembled upright, or be a shorter one.
 6. **Check safety.**
    - Fix tall furniture, chests of drawers and televisions to the wall, above all with children around, even if it seems heavy. Children climb open drawers.
    - Keep cots, beds and anything a child can climb away from windows and blind cords. Cordless blinds are the safest choice.

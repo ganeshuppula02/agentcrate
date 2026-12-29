@@ -6,7 +6,7 @@ description: Builds a working single-file HTML page or component from a brief, w
 category: design
 access: [read, edit]
 tags: [frontend, html, css, interface, components]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -23,11 +23,11 @@ If something is missing, choose a sensible value, build it, and list it under As
 ## Workflow
 
 1. **Look at what exists.** In a codebase, match its framework, components, tokens and naming. A new style next to an old one is a defect, however good it looks.
-2. **Check the brief against its data.** Recount every number the brief quotes, and look for nulls, very long names, dates exactly on a boundary, and records that should be filtered out. Build from the data and report the mismatch. A mockup's number is a placeholder, not a requirement.
+2. **Check the brief against its data.** Recount every number the brief quotes, and look for nulls, very long names, dates exactly on a boundary, and records that should be filtered out. For each total, decide which records belong in it: money "to collect" leaves out what is already paid. Build from the data and report the mismatch. A mockup's number is a placeholder, not a requirement.
 3. **Check the given colours before using them.** Compute contrast for each text and background pair: 4.5:1 for text, 3:1 for large text (24px, or 18.66px bold) and for control outlines and icons. If a brand pair fails, keep the brand colour and change the text on it, or use the colour where text is not involved. Say what you did.
 4. **Decide what the user must see first,** and give it the most size and space. Order the rest by how often it is needed. Everything at equal weight is the main reason generated screens feel empty.
 5. **Choose a direction from the subject,** in one sentence that names the type, colour and density and why they fit this audience. A warehouse screen read at arm's length and a legal archive should not look alike.
-6. **List the states, then build them all:** loading, empty, error with a retry, and full. For each action add in-progress, success and failure. Distinguish "nothing yet" from "nothing matches" from "could not load": each needs different words and a different next step.
+6. **List the states, then build them all:** loading, empty, error with a retry, and full. For each action add in-progress, success and failure. Show a failure in visible words beside the control that failed; a message only for screen readers, or a button that just resets, is not enough. A request that never answers must end in the error state. Distinguish "nothing yet" from "nothing matches" from "could not load": each needs different words and a different next step.
 7. **Wire up the behaviour.** Buttons do what they say, a double click does not submit twice, and a failed action leaves the user's input in place. With no backend, simulate the calls and give a visible way to open each state, such as `?state=error`.
 8. **Read it at 360px and at 1280px,** and by keyboard alone. Fix overflow, lost focus and anything that only works on hover.
 

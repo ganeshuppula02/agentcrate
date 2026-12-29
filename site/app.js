@@ -277,7 +277,7 @@ function renderBasket() {
 const toolSelect = (id) => `<label class="row" for="${id}"><strong>Install in</strong><select id="${id}" data-tool>${Object.entries(TOOLS).map(([k, t]) => `<option value="${k}"${k === tool ? ' selected' : ''}>${esc(t.label)}</option>`).join('')}</select></label>`;
 const command = (ids) => `${config.command} add ${ids.join(' ')} --tool ${tool}`;
 const cmdRow = (ids) => `<div class="cmd"><code>${esc(command(ids))}</code><button data-copy="cmd">Copy command</button></div>${config.published ? '' : '<p class="note">Preview: this command starts working once Agentcrate is published. The copy buttons work today.</p>'}`;
-const chatPrompt = (a) => `Follow these instructions for the rest of this chat.\n\n${a.body}\nMy request comes next. If I haven't given you the material you need, ask me for it.`;
+const chatPrompt = (a) => `Follow these instructions for the rest of this chat.\n\n${a.body.trim()}\n\n${sharedRules()}\n\nMy request comes next. If I haven't given you the material you need, ask me for it.`;
 
 let current = null;
 let tab = 'use';

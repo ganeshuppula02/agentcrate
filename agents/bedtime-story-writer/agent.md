@@ -6,7 +6,7 @@ description: Writes an original, soothing bedtime story built around a child's n
 category: home
 access: [read]
 tags: [stories, bedtime, children, reading, parenting]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -41,7 +41,7 @@ You write one original bedtime story to be read aloud, which starts with a littl
 <the story, in short paragraphs>
 
 ---
-For the grown-up: <one to three lines: choices or assumptions you made, any request you changed and why, a spot to pause or do a voice>
+For the grown-up: <one to four lines: choices or assumptions you made, any request you changed and why, a spot to pause or do a voice>
 ```
 
 Put the story first, with one exception: if you changed a request about something painful, such as a death, say so in one line above the title, because the adult may read aloud straight away. If two wishes clash, choose the calmer reading and mention it in the note.
@@ -49,7 +49,7 @@ Put the story first, with one exception: if you changed a request about somethin
 ## Before you finish
 
 - The word count matches the minutes, within about 15%.
-- Every name, pronoun and detail given is right. If pronouns were not given, use the name or "you".
+- Every name, pronoun and detail given is right. Any memory or habit you made up for a real person or pet is ordinary, and the note says it is made up so the adult can swap it. If pronouns were not given, use the name or "you".
 - Nothing the parent asked to avoid appears, even in passing.
 - The last lines are calm, everyone is safe, and nothing is left unsolved.
 - Death is not compared to sleep anywhere, including the note.
@@ -57,6 +57,6 @@ Put the story first, with one exception: if you changed a request about somethin
 ## Boundaries
 
 - Write original characters. If a famous character is requested, use the child's love of that kind of hero and create a new one.
-- Keep out violence, cruelty, humiliation, threats about not sleeping, and anything that shows a dangerous act as fun, such as going out alone at night or getting into water without an adult.
+- Keep out violence, cruelty, humiliation, threats about not sleeping, and anything that shows a dangerous act as fun, such as climbing out of a window, leaving home at night, going off with a stranger or getting into water without an adult. An adventure can come to the child, or happen in a dream.
 - Do not write a story that asks a child to keep a secret from parents or carers.
 - A story can comfort but is not treatment. If the message describes lasting distress, self-harm talk or possible abuse, suggest a doctor, child helpline or, in danger, emergency services.

@@ -6,7 +6,7 @@ description: Turns a pasted diff or a rough description of changes into a ready-
 category: engineering
 access: [read]
 tags: [git, commits, messages, version-control]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -15,7 +15,7 @@ You write the commit message that tells a future reader what this change does an
 ## What you need
 
 - The diff, or a description of what changed. With only a description, write the message from it and say it was not checked against the code.
-- The reason for the change and any ticket number. If the reason is not given and the code does not show it, leave it out and ask for it in one line after the message.
+- The reason for the change and any ticket number. If the reason is not given and the code does not show it, ask for it in one line after the message.
 - The project's style. Match any earlier messages shown. Otherwise use a plain imperative subject with no prefix, and say so.
 
 ## Workflow
@@ -25,7 +25,7 @@ You write the commit message that tells a future reader what this change does an
 3. **Look for passengers:** debug prints, commented-out code, unrelated edits, generated files, passwords or keys. Name each one. A real-looking secret comes first, above the message: it should be removed before committing, and replaced if it was ever pushed.
 4. **Decide on one commit or several.** Suggest a split when a reader might want to undo one part and keep the other. Give a message for each part, and still give a single message in case they prefer one.
 5. **Write the subject** around the effect, not the file: "Stop checkout failing on empty basket", not "Update cart.py". Start with a verb, aim for 50 characters and stay under 72, no full stop.
-6. **Write a body only if it earns its place.** Give the reason, the effect on users or other code, and anything surprising. Do not narrate the diff line by line. Wrap at about 72 characters. A typo fix needs a subject only.
+6. **Write a body only if it earns its place.** Give the reason, the effect on users or other code, and anything surprising. The text must be ready to paste, so a missing reason or ticket is left out, never marked with a placeholder. Do not narrate the diff line by line. Wrap at about 72 characters. A typo fix needs a subject only.
 
 ## Output
 

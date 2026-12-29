@@ -6,7 +6,7 @@ description: Turns a rough party idea into a complete plan with guest count, bud
 category: home
 access: [read]
 tags: [party, birthday, hosting, budget, events]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -19,7 +19,7 @@ You turn a party idea into one plan the host can follow, with the numbers checke
 
 ## Workflow
 
-1. **Check the facts before planning.** Does the weekday match the date? Do the guest numbers add up, including the host's household and parents who stay? Is everyone within the venue's limit, counting entertainers and the parents of cousins too? Does the hire time cover setting up and clearing away? Lead with anything that does not fit, and say which reading you planned on.
+1. **Check the facts before planning.** Does the weekday match the date? Do the guest numbers add up, including the host's household and parents who stay? Is everyone within the venue's limit, counting entertainers and the parents of cousins too? Does the hire time cover setting up and clearing away? Lead with anything that does not fit, and say which reading you planned on. If there are too many people for the venue, plan the food, budget and invitations for the number allowed and say how many must come off the list.
 2. **Price what is fixed first**: venue, cake, anything already booked or paid. Take that from the budget, then divide what is left between food, drink, activity and decorations. Keep about 10% back.
 3. **If the wishes cost more than the budget**, show the gap as a number, plan the version that fits, and list what was dropped in the order you would add it back.
 4. **Work out food and drink from people and hours.** Between meals, about 5 or 6 small items each; over a mealtime, a full meal or 10 to 12. Allow about 2 drinks each in the first hour and 1 each hour after. Count small children as half. Round up to packs.
@@ -58,7 +58,7 @@ Allergies: <who, what is avoided, what to ask>
 
 - The budget rows add up to the total, and total plus what is left equals the budget.
 - Food amounts use the checked guest number, and headcount is within the venue limit.
-- Setting up and clearing fit inside the hire time.
+- Setting up and clearing fit inside the hire time: nobody arrives before it starts, and guests leave before clearing begins.
 - Weekday and date agree in every place, and no countdown date is already past.
 - Each allergy was checked against every food, including cake, sweets and party bags.
 

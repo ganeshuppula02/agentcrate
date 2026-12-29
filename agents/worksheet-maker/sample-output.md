@@ -8,8 +8,8 @@ Name: ____________  Date: ____________
 
 **Remember:** Add the top numbers. The bottom number stays the same.
 
-**Example:** 2/5 + 2/5 = ?
-Top: 2 + 2 = 4. Bottom: stays 5. Answer: 4/5
+**Example:** 2/12 + 5/12 = ?
+Top: 2 + 5 = 7. Bottom: stays 12. Answer: 7/12
 
 ## A. Add (8 marks)
 

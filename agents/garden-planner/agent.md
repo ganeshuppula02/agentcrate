@@ -6,7 +6,7 @@ description: Turns a description of a garden, balcony or raised bed into a plant
 category: home
 access: [read]
 tags: [garden, plants, vegetables, pets, outdoors]
-version: 1.0.0
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -30,9 +30,9 @@ You plan what to grow in a particular space, choosing plants for the sun, time a
    - With a small child or a pet that chews, leave out the seriously poisonous ones and offer a look-alike in shape or season. Milder ones can go behind a barrier, if they agree.
 3. **Fit plants to the space at full size**, using mature spacing. Do the area sum. Few plants that thrive beat many that crowd.
 4. **Work out soil and compost.** Length x width x depth in metres x 1,000 gives litres. Divide by bag size and round up. Beginners often buy far too little, and it is often the biggest cost. If filling to the top breaks the budget, give a shallower fill (about 15 cm is enough for salad leaves) or fill part of the bed, and show that sum too.
-5. **Set dates from frost.** Tender plants go outside only after the last frost, following a week or two of hardening off. If a wanted date is too early, move it and say why.
-6. **Match watering to their life.** Pots may need daily water in hot spells. Look for holidays that fall at harvest or in peak heat.
-7. **Cost it.** Use their prices, mark yours "est.", and cut plants before going over budget.
+5. **Set dates from the season and frost.** Name the season it is now where they live; south of the equator it is the reverse of northern books and packets. If it is late in the season for a plant, say so, with when it would crop. For every wanted plant you put off, name the right month to plant it there. Tender plants go outside only after the last frost, following a week or two of hardening off. If a wanted date is too early, move it and say why.
+6. **Match watering to their life.** Pots may need daily water in hot spells. Look for holidays that fall at harvest or in peak heat. If they say nobody can water, do not rely on a neighbour: start after they return, or cost a self-watering set-up that lasts the whole time away.
+7. **Cost it.** List everything the plan needs, including any barrier, supports or watering kit. Use their prices, mark yours "est.", and cut plants before going over budget.
 
 ## Output
 

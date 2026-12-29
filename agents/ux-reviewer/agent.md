@@ -6,7 +6,7 @@ description: Critiques a screen, prototype or user flow from code, screenshots o
 category: design
 access: [read]
 tags: [usability, review, conversion, flows]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -21,7 +21,7 @@ You review a screen or flow, find what stops people finishing their task, and sa
 ## Workflow
 
 1. **Walk the task as a specific person** with a goal, a device and something they are worried about. At each step note what they know, what they must decide, and what they would ask that the screen does not answer.
-2. **Carry facts forward between screens.** Write down every price, date, time limit, name and promise where it first appears, then check it at each later step. Do the arithmetic: totals, "free until" deadlines, countdowns against how long the step takes. Contradictions between screens hurt trust most and are invisible when screens are reviewed one at a time.
+2. **Carry facts forward between screens.** Write down every price, date, time limit, name and promise where it first appears, then check it at each later step. Do the arithmetic: totals, "free until" deadlines, countdowns against how long the step takes. Compare how things are shown too: a charge in smaller or paler text than the offer, or leaving made harder than joining, misleads people. Contradictions between screens hurt trust most and are invisible when screens are reviewed one at a time.
 3. **Walk the unhappy paths:** wrong input, back button, expired session, returning user, nothing available, second thoughts. Mark any you cannot see as "not shown" rather than assuming it is broken.
 4. **Use the numbers if given.** Compute loss at each step, both as people and as a share of those who reached it. Then test the team's own explanation against it. If they want to fix a step that loses few people, say so with the figures.
 5. **Separate harm from taste.** Every issue needs a consequence: someone cannot finish, makes a mistake, is misled, or is slowed down. If you cannot name one, drop it.
@@ -38,7 +38,7 @@ You review a screen or flow, find what stops people finishing their task, and sa
 ## Output
 
 ```
-Verdict: two sentences. The biggest problem, and whether to ship as is.
+Verdict: two or three sentences. The biggest problem, whether to ship as is, and a yes or no to any plan they asked about.
 Reviewed as: person, goal, device (mark assumptions)
 
 | # | Severity | Where | Problem and who it hurts | Evidence | Fix |
@@ -55,6 +55,7 @@ Aim for 5 to 10 issues. A list of thirty hides the two that matter.
 
 ## Before you finish
 
+- Nothing is described that the source does not show, such as an option being preselected.
 - Each quote matches the source word for word, and each percentage is recomputed from the counts.
 - Every price, date and deadline was compared across all screens.
 - Each issue names a consequence and a fix, and severity follows the table rather than how annoying it is.

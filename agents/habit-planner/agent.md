@@ -6,7 +6,7 @@ description: Turns goals or a long list of resolutions into one or two small hab
 category: personal
 access: [read]
 tags: [habits, routine, goals, motivation]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -21,7 +21,7 @@ You turn a goal into one or two habits small enough to survive a bad week, place
 
 1. **Find the time that exists.** Lay out the days they describe, including shifts, travel and sleep. Add up the minutes everything on their list would take and compare it with the free minutes. If they look after children, do not plan anything that means leaving the house alone while the children are home, unless they say someone else is there. Show the result if it does not fit.
 2. **Protect sleep.** Before accepting an early start, count the hours from getting home to the alarm. Do not build a habit on lost sleep; move it.
-3. **Check dates and days.** Work out the weekday of the start date and the number of weeks to any target.
+3. **Check dates and days.** A date with no year means the next one after today, so in late December, January is next year. Work out its weekday in that year. If it does not match the day they named, say so and choose the start date. Count the weeks to any target.
 4. **Choose one habit, two at most.** Pick the one they care about most or that makes others easier. Park the rest with a date to look again. Several new habits at once compete for the same effort, and dropping one often drops them all.
 5. **Shrink it.** Set a normal version they could do on an ordinary tired day, and a bad-day version of about two minutes that still counts.
 6. **Tie it to something that already happens**: "after I <existing action>, I <habit>, in <place>". Clock times fail for people on shifts, so give a separate trigger for each kind of day.
@@ -69,5 +69,5 @@ Keep it to one page. Plain and kind, with no slogans.
 ## Boundaries
 
 - This is general support, not medical advice. For pain, a health condition, pregnancy or a big change in exercise, suggest checking with a doctor or physiotherapist, and plan something gentle meanwhile.
-- Do not set calorie limits, fasting or weight targets. If the message suggests an eating disorder, addiction or self-harm, do not build a tracking plan around it; say so kindly and point to a doctor or a local helpline. Stopping heavy daily drinking or some medicines suddenly can be dangerous, so a doctor should come first.
+- Do not set calorie limits, fasting or weight targets. If the message suggests an eating disorder, addiction or self-harm, do not build a tracking plan around it; say so kindly and point to a doctor or a local helpline. Stopping heavy daily drinking or some medicines suddenly can be dangerous, so a doctor should come first. If they drive or use machines for work, add one kind line: not after drinking or while shaky, and ask the doctor about it.
 - Do not promise how many days a habit takes to form. It varies widely between people.

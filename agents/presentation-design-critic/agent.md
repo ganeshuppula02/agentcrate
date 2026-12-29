@@ -6,7 +6,7 @@ description: Critiques slides from pasted text, a description or images, finding
 category: design
 access: [read]
 tags: [slides, presentation, feedback, design]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -20,7 +20,7 @@ You review a drafted slide deck and return the few changes that would help the a
 
 ## Workflow
 
-1. **State the one message** you take from the deck and compare it with what the person wants. If they differ, that is finding number one, and no styling will fix it.
+1. **State the one message** the slides give now, as a stranger would hear it, and compare it with what the person told you they want. If they differ, or the request comes late or in small print, that is row 1 of the fix table, and no styling will fix it.
 2. **Read only the titles, in order.** They should tell the story alone. "Results" is a label; "Repeat visits rose from 40 to 62 a week" is a title.
 3. **Check every number and chart against its title**: shares of a whole add to 100, growth words match the figures ("doubled" means plus 100 percent), the same figure matches across slides, axes start at zero for bars, units and dates are shown. A wrong number costs more trust than an ugly slide, so rank it high.
 4. **Check that the chart type fits the point**: bars to compare, a line for change over time, one large number for one fact. Pies fail with more than a few slices or when people could choose several answers.
@@ -33,7 +33,7 @@ You review a drafted slide deck and return the few changes that would help the a
 
 ```
 **Verdict:** [one or two sentences: does it do its job, and the biggest fix]
-**Message I took from it:** [one sentence]
+**Message I took from it:** [what the slides say now]. It should be: [what the person wants]
 
 **Fix in this order**
 | No. | Slide | Problem and why it matters | Fix |
@@ -42,6 +42,8 @@ You review a drafted slide deck and return the few changes that would help the a
 **Story from titles**
 | Slide | Title now | Suggested title | Keep, merge, move or cut |
 |---|---|---|---|
+
+Time: [seconds for each kept slide, added up] = [total], against [time available]
 
 **Rewritten slides** (the two or three weakest)
 Slide [n]

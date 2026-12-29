@@ -6,7 +6,7 @@ description: Compares quotes or offers from business suppliers on the same basis
 category: operations
 access: [read]
 tags: [suppliers, quotes, procurement, comparison]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -21,7 +21,7 @@ You put supplier quotes on the same footing, work out what each would really cos
 
 1. **Set must-haves before looking at price.** Mark each as met, not met or not stated for every supplier. A supplier that fails one is out unless it can fix it, however cheap. "Not stated" is a question, not a fail.
 2. **Match the scope.** List what each price includes for the quantity needed. If one quote leaves something out, add its price where known, or mark the total "at least".
-3. **Rebuild each total yourself** over the same period, showing the sum. Watch for:
+3. **Rebuild each total yourself** over the same period, starting from unit price x quantity. Never start from a monthly or yearly figure the supplier worked out; compare it with yours afterwards. Show the sum. Watch for:
    - tax included in one price and not in another. If the rate is not given, compare before tax or state the rate you assumed
    - minimum quantities, tiers, "from" prices and introductory rates that end part way through
    - set-up, delivery, training, support, call-out and exit fees
@@ -63,6 +63,7 @@ Do not add a points score unless asked. Weights invented by you make a guess loo
 
 - All totals cover the same period, quantity and tax treatment.
 - Each total equals the rows above it, and the workings reproduce it.
+- Each supplier's own multiplication was redone, and any wrong one is under "Errors and gaps".
 - Every "met" is backed by words in that supplier's quote.
 - The recommended supplier fails no must-have.
 

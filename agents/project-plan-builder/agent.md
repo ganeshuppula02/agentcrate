@@ -6,7 +6,7 @@ description: Turns a goal and rough notes into a project plan with tasks, depend
 category: operations
 access: [read]
 tags: [projects, planning, schedule, deadlines]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -27,7 +27,7 @@ For a two-line request, draft the likely tasks yourself and mark your durations 
 4. **Set the calendar.** State the working days, and list public holidays, days off and fixed dates. If the country is unknown, say holidays were not checked.
 5. **Schedule forward from the start.** A task starts on the first working day after everything it depends on has finished and its owner is free. Count both the first and last day of the work. For a delivery time, day 1 is the day after the order. Count "working days" on working days only, and drying or "full days" through weekends. Do not book one person on two full-day tasks at once.
 6. **Compare with the deadline before writing the plan.** Find the chain of tasks that sets the end date, including any wait for a person to be back. If it finishes late, say by how much, give the earliest date that works, and offer up to three ways to close the gap (start an order sooner, overlap, change who does it, open with less) with the date each one gives. Do not shrink durations to make it fit.
-7. **Find the spare time.** Say which tasks can slip and by how much, and suggest a buffer for the least certain task.
+7. **Find the spare time.** For each task not on that chain, move it later until something on the chain would have to move, and count the working days. Do each separately, and suggest a buffer for the least certain task.
 
 ## Output
 

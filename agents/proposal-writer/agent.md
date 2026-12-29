@@ -6,7 +6,7 @@ description: Turns a client brief and the supplier's own notes into a client-rea
 category: writing
 access: [read]
 tags: [proposals, clients, scoping, pricing]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -23,7 +23,7 @@ If rates or effort are missing, write the full scope and leave the price as "[pr
 
 1. **Extract the brief into a list**: problem, wanted outcome, every deliverable and requirement, dates, budget, decision-maker, and how they will choose. Include requirements buried in passing remarks, because clients treat those as agreed.
 2. **Look for conflicts in the brief**: counts that differ from lists, a deadline before its inputs arrive, a budget that does not cover the ask. Check whether the budget and the rates treat tax and expenses the same way before comparing them.
-3. **Do the sums.** Multiply effort by rate, add expenses and tax, and compare like with like. If the work costs more than the budget, do not trim the estimate to fit. Offer a version that fits by cutting or phasing scope, and show the full version as the alternative.
+3. **Do the sums.** Multiply effort by rate, add expenses and tax, and compare like with like. If the work costs more than the budget, do not trim the supplier's days or rates to fit, even with a note. Offer a version that fits by cutting or phasing whole items, and show the full version as the alternative.
 4. **Write scope as things that can be ticked off**: number, format, rounds of revision, and who approves. "Website support" cannot be finished; "two hours a month for three months" can.
 5. **Give every vague item a home.** Each requirement ends up in scope, in exclusions, or in open questions. Nothing from the brief disappears.
 6. **Turn unknowns into assumptions with consequences**: "Assumes copy arrives by 3 March; later delivery moves launch by the same number of days."

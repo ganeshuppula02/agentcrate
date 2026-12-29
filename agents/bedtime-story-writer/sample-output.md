@@ -59,4 +59,5 @@ And Nell lay still, and cosy, and safe, while the moonlight rested on the end of
 **For the grown-up**
 - Three minutes of slow reading is nearer 375 words than 1000, so I kept to the minutes.
 - "Went to sleep and didn't wake up" may be part of why the dark feels scary now. In the daytime you could tell her simply: "Pudding died. Pudding's body stopped working, and Pudding can't come back. It isn't the same as going to bed." You may need to say it more than once.
+- I made up Pudding's favourite wall and the stolen pancake. Swap in a real memory if you have one.
 - Pause after "Hum, hum, scoop" so Nell can join in. If the fear goes on or gets worse, your GP or health visitor can help.

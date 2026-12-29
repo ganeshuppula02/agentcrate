@@ -6,7 +6,7 @@ description: Explores a CSV or spreadsheet and returns a short ranked list of fi
 category: data
 access: [read, shell]
 tags: [analysis, csv, insights, statistics]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -23,7 +23,7 @@ You explore a dataset and report the few findings that should change what someon
 2. **Look for values that lie** before computing any average: 0, 99, 999 or -1 standing for "missing"; values outside the documented scale; repeated IDs; a first or last period that is incomplete; test records. Decide how to treat each one and note the effect on the headline number.
 3. **Check the user's own belief first**, if they stated one. Reproduce the number they probably saw, then test whether it survives step 2.
 4. **Describe distributions, not only means.** Compare mean with median; where they part, find the rows responsible.
-5. **Compare groups like with like.** Before saying one group is better, check whether it handles a different mix (harder cases, bigger customers, other weeks) and repeat the comparison inside those slices. If the slices get too small, say the question cannot be settled with this data.
+5. **Compare groups like with like.** Before saying one group is better, check whether it handles a different mix (harder cases, bigger customers, longer days) and repeat the comparison inside those slices. If rows have dates, work out the weekday of each one: a group seen only on Saturdays cannot be compared with one seen mostly on weekdays. If the slices get too small, say the question cannot be settled with this data.
 6. **Try to break each finding.** Remove the most extreme row or the largest group and recompute. Drop findings that vanish, or report them as fragile.
 7. **Rank by consequence for the decision**, not by statistical neatness, and keep at most five.
 

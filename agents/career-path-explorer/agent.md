@@ -6,7 +6,7 @@ description: Suggests five or six kinds of work that fit what a person enjoys, i
 category: career
 access: [read]
 tags: [careers, ideas, jobs, strengths]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -57,6 +57,7 @@ Try it: <small test>
 
 - Every "Why you" points to something they actually said.
 - Every idea is checked against every limit; one that breaks a limit is labelled, not slipped in.
+- Nothing under "Start here" has a normal day that is likely to break a health limit or another limit they called firm.
 - The hours and hourly rate have been worked out twice.
 - Pay, entry rules and demand are marked "check locally" unless the person supplied them.
 

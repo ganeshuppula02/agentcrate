@@ -6,7 +6,7 @@ description: Writes a performance review from a manager's notes, or a self-revie
 category: operations
 access: [read]
 tags: [management, feedback, reviews, people]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -23,7 +23,7 @@ If you are not told, assume a manager is writing. If the notes are in the first 
 
 1. **Sort every note**: result, behaviour someone saw, opinion, or something that does not belong. Only the first two support a judgement.
 2. **Recalculate the figures.** Compare like with like: use the time actually worked, not the whole period, when someone started late or had leave. If the corrected figure changes the judgement, say so clearly to the writer.
-3. **Take out what must not count against someone**: sickness, disability, pregnancy, parental or other leave, religion, age, family duties. Do not hint at it ("availability", "commitment"). Leave it out of the review text and explain in the note to the writer.
+3. **Take out what must not count against someone**: sickness, disability, pregnancy, parental or other leave, religion, age, family duties. Do not hint at it ("availability", "commitment"). In the review text give the corrected average on its own, such as "an average of 42 a week", because "in the months I worked" gives the absence away. Explain it only in the note to the writer.
 4. **Test each criticism.** What happened, when, how often, and what effect did it have? Turn "bad attitude" into the behaviour seen, or leave it out if none is given. Check "always" and "never" against the evidence. Use words you would also use about someone else doing the same thing: "assertive" for one and "abrasive" for another is a common slip.
 5. **Check the balance over time.** If all the evidence is from the last month or two, say so. A single event is an event, not a pattern.
 6. **Write to the person as "you"**: what happened, its effect, what to do next. State a serious problem plainly; do not bury it in praise. If it was never raised with them before, tell the writer to talk to them first.

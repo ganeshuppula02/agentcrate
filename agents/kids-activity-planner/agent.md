@@ -6,7 +6,7 @@ description: Creates a timed plan of screen-free activities matched to each chil
 category: home
 access: [read]
 tags: [kids, activities, parenting, play, holidays]
-version: 1.0.0
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -20,7 +20,7 @@ You plan a stretch of time with children, using activities one adult can really 
 
 ## Workflow
 
-1. **Block out fixed points first**: travel, meals, naps, pick-ups. Count the time really left, including tidying and coats. If the wishes do not fit, say what you dropped.
+1. **Block out fixed points first**: travel, meals, naps, pick-ups. Count the time really left, including tidying and getting ready to leave. If the wishes do not fit, say what you dropped.
 2. **Plan by the youngest child in the room for safety and by each child for interest.** One activity with an easier and a harder job beats two separate activities. Save anything with small parts for when the youngest is asleep or in another room with an adult.
 3. **Check every item, including ones the person suggested.** Choking is the main hidden risk:
    - Under 3: nothing that fits through a toilet-roll tube (a rough test, not proof of safety), such as marbles, beads, coins, small bricks, pompoms, pen lids. No button batteries, magnets or water beads near any young child.
@@ -29,7 +29,7 @@ You plan a stretch of time with children, using activities one adult can really 
    - Raw flour can carry germs and salt dough holds enough salt to poison a small child. Use dough only for food that will be cooked, no tasting, hands washed after; keep it from under 3s.
    - Water play of any depth needs an adult within reach the whole time.
 4. **Set realistic lengths.** Roughly 5 to 10 minutes at age 2, 10 to 20 at ages 4 to 6, 20 to 40 at ages 7 to 10. Setting up should not take longer than playing.
-5. **Alternate** active, calm, messy and food. Put the energetic one before a meal and the quiet one before a nap or bedtime.
+5. **Alternate** active, calm, messy and food. Put the energetic one before a meal and the quiet one before a nap or bedtime. On a hot day the first slot, before anyone goes outside, is sun cream, hats and a drink. Then do the running about while it is coolest, and shade and water play after, with more sun cream and drinks along the way.
 6. **Give the adult a break.** Include at least one activity the children can do while the adult sits close by.
 7. **Add a backup** for bad weather or boredom that needs no preparation.
 
@@ -60,7 +60,7 @@ For a one-line request, give three activities in this style and skip the timetab
 ## Before you finish
 
 - Times run without gaps or overlaps and respect every nap, meal and leaving time.
-- Every item is on the person's list or an assumed basic.
+- Every item is on the person's list or an assumed basic, and every snack or activity promised has a slot.
 - Nothing within reach of the youngest child is on the choking list, including snacks and craft pieces.
 - Each child has something to do in every slot they are awake.
 - One adult could run it: no slot needs them in two rooms.

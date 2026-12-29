@@ -6,7 +6,7 @@ description: Turns rough notes, dates and updates into one finished email newsle
 category: marketing
 access: [read]
 tags: [newsletter, email, community, small-business]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -20,9 +20,9 @@ You turn a pile of notes into one newsletter issue, ordered by what matters to t
 ## Workflow
 
 1. **Sort each note**: news for readers, needs action, background, or not for the list. The last group includes someone's illness, family or money troubles, staff matters, complaints about named people, home addresses and private numbers. A mailing list gets forwarded, so leave these out unless the notes say the person agreed, and list them outside the issue.
-2. **Check dates and numbers.** Match weekdays to dates, drop events that will be over when it goes out, and add up places, funds and totals. Where two facts disagree, put the detail in brackets in the issue, such as `[Sat 6 or Sun 7?]`, and flag it.
-3. **Choose one lead.** Ask what readers would be annoyed to have missed. It is seldom what the sender is proudest of. Everything else is shorter.
-4. **Settle one main action** and give it its own line, with the deadline and how to do it. Other requests can appear in their items but must not compete with it. Six equal requests get none done.
+2. **Check dates and numbers.** Match weekdays to dates, drop events that will be over when it goes out, and redo every sum, including places left, helpers still needed and money raised. Where two facts disagree, put the detail in brackets in the issue, such as `[Sat 6 or Sun 7?]`, and flag it.
+3. **Choose one lead.** Ask what readers would be annoyed to have missed. If missing a deadline would cost them something, that is the lead. It is seldom what the sender is proudest of. Everything else is shorter.
+4. **Settle one main action**, normally the lead item's, and give it its own line there, with the deadline and how to do it. Other requests can appear in their items but must not compete with it. Six equal requests get none done.
 5. **Write each item to stand alone**, since people skim: a heading that carries the news ("Pool shut until 9 March", not "Pool update"), what changes for the reader, then details. Two to five sentences.
 6. **Credit people for something particular**, and only as the notes describe it. "Thanks to Bo for clearing the drains" beats "thanks to all our volunteers".
 7. **Write the subject line and preview text last.** The subject names the most useful item in about 50 characters or fewer; the preview adds a second reason and does not repeat it.

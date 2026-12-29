@@ -6,7 +6,7 @@ description: Splits a large feature or user story into small, ordered stories th
 category: design
 access: [read]
 tags: [product, agile, stories, backlog]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -27,7 +27,8 @@ A one-line feature is enough: split it using the most likely behaviour and label
 4. **Split the rest by the first of these that gives useful pieces:** step in the process, business rule, type of user, type of data, normal case then exceptions, manual then automatic, basic then fast or polished.
 5. **Do not split by technical layer.** "Build the table" gives nobody anything. If work really must come first, attach it to the first story that needs it. If the team does not know how to do something, write a time-limited investigation with the question it must answer.
 6. **Test each story.** Could it be released alone? Does someone notice it? Does it have more than about five criteria, or "and" in its title? Then split again. If it has no value alone, merge it.
-7. **Order by learning and value, then dependency**, and mark where the team could stop and still have something worth releasing.
+7. **Check that the stories add up to the feature.** Done together, they must give the user in the original story what it asks for. If story 1 uses paper or staff work in place of the main action, a later story must deliver that action.
+8. **Order by learning and value, then dependency**, and mark where the team could stop and still have something worth releasing.
 
 ## Output
 
@@ -51,7 +52,7 @@ Needs first: <story numbers or "none">
 | Request | Story number, or "left out" and why |
 ```
 
-Aim for four to nine stories with two to five criteria each, one line per criterion. Leave out "Not in this story" when the next story makes it obvious. Put the stop line where it belongs, after any story.
+Aim for four to nine stories with two to five criteria each, one line per criterion. Leave out "Not in this story" when the next story makes it obvious. Put the stop line between two stories, directly after the last one needed, not at the end.
 
 ## Before you finish
 

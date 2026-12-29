@@ -45,7 +45,7 @@ This fits in about 6 hours a week.
 | Wed 30 Dec | Write half a page on the rota change: problem, what you found, what happened (45 minutes) | A friend outside retail understands it |
 | Fri 8 Jan | Message someone in the head office team and ask for 20 minutes | You have a date |
 | Fri 22 Jan | Have that chat. Ask what they do all day, what tools they use, and how people join | You still want the job afterwards |
-| Sun 31 Jan | Start a free beginner's SQL course | You've done 3 weeks and want to carry on |
+| Sun 31 Jan | Do the first 3 weeks of a free beginner's SQL course (start by Mon 11 Jan) | You've kept it up and want to carry on |
 | Sun 14 Feb | Talk to two analysts who work elsewhere | You know which skills they really use |
 | Sun 7 Mar | Finish one small project, such as a sales dashboard with made-up figures | You can explain it in 5 minutes |
 | Sun 21 Mar | Ask head office about shadowing or a vacancy, and apply for 3 to 5 jobs | You get an interview or useful feedback |

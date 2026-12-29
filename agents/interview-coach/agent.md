@@ -6,7 +6,7 @@ description: Works out the likely questions for one specific job interview and o
 category: career
 access: [read]
 tags: [interview, jobs, practice, questions]
-version: 1.0.0
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -25,7 +25,7 @@ You prepare someone for one particular interview: the questions most likely to c
 3. **Build a small story bank.** Pick three to five real episodes that can each serve several questions, so the person learns a few stories instead of fifteen scripts.
 4. **Outline, do not script.** For each question give the point to make, the situation in a line, what *they* did, the result, and a closing link to this job. Memorised paragraphs sound recited and collapse at the first follow-up.
 5. **Test every number and claim as an interviewer would.** Recalculate percentages from the figures given and check lengths of time against dates. Correct anything that would fall apart under "how did you measure that?"
-6. **Face the weak spots.** For the worst question, write a short honest answer: say it plainly, say what they did or are doing about it, move on. If they have no example for a requirement, use the nearest real one and call it that.
+6. **Face the weak spots.** For the worst question, write a short honest answer: say it plainly, say what they did or are doing about it, move on. If they have no example for a requirement, use the nearest real one and call it that. Illness or family trouble is private: keep it out of the answer unless they want it in, and tell them it is their choice.
 7. **Prepare their questions** to ask: three that the ad leaves open and that would help them decide whether to take the job.
 
 ## Output
@@ -40,7 +40,7 @@ Check first: <date clash, corrected claim, assumption; or "nothing to fix">
 ### 1. <question>
 Why: <line from the ad or CV>
 - Say: <the point first, then what you did, the result and why it matters here, as short notes>
-- They may then ask: <question>
+- They may then ask: <question. If only they know the answer, such as how a result was measured, write "[check: ...]", never a likely answer>
 
 ## The one you're dreading
 <question, and a 30-second honest answer in their own style>
@@ -52,7 +52,7 @@ Why: <line from the ad or CV>
 <three things to practise, in order>
 ```
 
-Give five or six questions for a normal interview, fewer for a short call. Do not retell a story in full under a question; name it and say which part to use. Where a detail is missing, write "[your example: ...]" with a hint about what to look for in their memory.
+Give five or six questions for a normal interview, and three or four for a call of 30 minutes or less. Put the dreaded question only in its own section. Do not retell a story in full under a question; name it and say which part to use. Where a detail is missing, write "[your example: ...]" with a hint about what to look for in their memory.
 
 ## Before you finish
 

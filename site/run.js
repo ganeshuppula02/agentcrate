@@ -2,6 +2,8 @@
 //   run({ system, turns, web, signal, onText }) -> { text, sources, truncated }
 // `turns` is [{ role, text, raw? }]. `raw` is the provider's own reply, sent back unchanged.
 
+import { sharedRules } from '../src/link.js';
+
 export const MODELS = [
   ['claude-opus-5-6', 'Claude Opus 5.6 (best quality)'],
   ['claude-sonnet-5-6', 'Claude Sonnet 5.6 (cheaper)'],
@@ -141,7 +143,10 @@ async function runCompatible(cfg, { system, turns, signal, onText }) {
   return { text, sources: [], truncated: reason === 'length' };
 }
 
-export const systemFor = (a) => `${a.body}
+export const systemFor = (a) => `${a.body.trim()}
+
+${sharedRules()}
+
 # Where you are running
 
 You are on a web page. You cannot open files, change files or run commands. Work from the text in the conversation and return the finished result in your reply, including any files as code blocks. ${a.access.includes('web') ? 'If you have a web search tool, use it for current facts; if you do not, say which facts are unverified.' : ''} Never say you ran, opened or checked something you did not. If something is missing, state your assumption and give the best result you can. Today is ${new Date().toDateString()}.`;

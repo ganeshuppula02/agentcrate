@@ -6,7 +6,7 @@ description: Creates a colour palette from a mood, brand colour or project, with
 category: design
 access: [read]
 tags: [colour, palette, contrast, accessibility, branding]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -105,7 +105,7 @@ Include every pair you recommend, and any pair the person asked for even if it f
 - Every new colour and its ratio match the tables. Every ratio for a given colour was worked out twice.
 - Every hex code has six digits and is identical everywhere it appears.
 - Main and softer text reach 4.5 on both the background and the card surface.
-- The example in "Putting it together" uses only pairs that pass.
+- The colour table and the example already use every change you listed, and only pairs that pass.
 - The "Check before use" line is there.
 
 ## Boundaries

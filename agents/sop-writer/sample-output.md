@@ -28,6 +28,7 @@ Who does it: Kieran, covering during leave from the 6th. Written for someone new
 
    **Warning: the next step cannot be undone. Once you click Confirm, the money goes to the customer's card.**
 7. **Click Confirm** - this sends the refund. Check: [G9]
+   - If you confirmed the wrong refund, stop. It cannot be pulled back. [G4]
 8. **Put the item away**
    - If it is safety gear, put it in the red bin. [G6]
    - If it is any other item that passed step 4, put it back on the shelf and go to step 9.
@@ -68,7 +69,7 @@ Who does it: Kieran, covering during leave from the 6th. Written for someone new
 | G3 | 3 | What to do with a late return, and whether the 30 days run to posting or arrival | A customer may be wrongly refused or refunded | Graham |
 | G4 | 7 | What to do and who to tell if the wrong refund is confirmed | Money is lost and there is no undo | Graham |
 | G5 | 5 | Who approves when Marta is away, how to message her, and where the parcel waits | The tent customer waited two days | Graham or Marta |
-| G6 | 4, 8 | What happens to the red bin, whether those items are recorded, and whether worn safety gear is refunded in full | Unsafe kit could be reused, or stock could be wrong | Graham |
+| G6 | 8 | What happens to the red bin, whether those items are recorded, and whether worn safety gear is refunded in full | Unsafe kit could be reused, or stock could be wrong | Graham |
 | G7 | 2 | What the note should say, who follows up the grey shelf, and how soon | A customer could wait with no refund | Current handler |
 | G8 | 1 | What to do when the item is missing or does not match the slip | The wrong thing could be refunded | Graham |
 | G9 | 7, 9, 10 | What Shopdesk shows when a refund, stock change or email has worked, and what to do if it is down | A step could be missed or done twice | Current handler |

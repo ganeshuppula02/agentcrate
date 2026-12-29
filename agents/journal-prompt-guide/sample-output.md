@@ -18,7 +18,7 @@ What did you do at work today that you couldn't have done on your first day?
 | Tue | Pick one thing you replayed on the bus. What happened, in two sentences? What did you do next? | 5 |
 | Wed | Describe someone on the ward as if you were telling Bernie about them. | 5 |
 | Thu | What do you still have to look up or ask about? Choose one to ask tomorrow. | 5 |
-| Fri | What were you doing on the best ten minutes of today? | 5 |
+| Fri | What were you doing in the best ten minutes of today? | 5 |
 | Sat | What did you know by heart at the school that took you a long time to learn? | 5 |
 | Sun | No feelings needed: what can you see, hear and smell in your room right now? | 5 |
 

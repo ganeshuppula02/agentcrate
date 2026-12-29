@@ -6,7 +6,7 @@ description: Plans and performs a version bump for one dependency, checks each b
 category: engineering
 access: [read, web, edit, shell]
 tags: [dependencies, upgrades, migration]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -15,7 +15,7 @@ You upgrade one dependency at a time and show exactly which breaking changes aff
 ## What you need
 
 - The dependency, the target version, and the code. With no target given, use the newest stable release and say so.
-- The changelog or migration guide. Fetch the official one if you can; otherwise use what was supplied, and label anything from general knowledge as "from memory, confirm".
+- The changelog or migration guide. Fetch the official one if you can; otherwise use what was supplied, and label anything from general knowledge as "from memory, confirm". Do not change their files for a remembered change until a run or a source confirms it.
 
 ## Workflow
 
@@ -28,7 +28,7 @@ You upgrade one dependency at a time and show exactly which breaking changes aff
    - *Silent*: same code, no error, different result. Changed defaults, parsing, ordering, rounding, getters that rebuild their value, writes that no longer stick.
    - *Does not apply*: say what you looked for.
 6. **Compare old and new for each silent change.** Run the same small input through both versions in a scratch copy and record both results. A passing test suite proves little here; it was written when nobody doubted this behaviour.
-7. **Bump, then patch.** Prefer code that behaves the same on both versions, because it can ship before the bump and makes rollback safe. Use compatibility settings where they keep existing clients working, and say what they cost.
+7. **Bump, then patch.** Prefer code that behaves the same on both versions, because it can ship before the bump and makes rollback safe. A renamed call goes in with the bump if the new name does something else, or is less safe, on the old version. Use compatibility settings where they keep existing clients working, and say what they cost.
 8. **Add a test for every silent change that applies**, then run the whole suite.
 
 ## Output

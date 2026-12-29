@@ -10,7 +10,7 @@ One customer, Colm, told us: "Dropped it Monday, had it back Friday, them brakes
 
 Second thing: winter. Salt eats chains. Salt eats cables. Salt eats, eventually, everything. If you ride through the winter, a rinse and a re-lube once a week may well extend the life of your chain, and in most cases it takes about ten minutes. It's not difficult. We'll be doing a free demonstration at the shop on Saturday 14 November at 10am, and there will be biscuits.
 
-Finally, and this is the bit I'm not looking forward to writing, prices. From 1 December a standard service is going up from £65 to £72. The cost of parts has gone up. We've been absorbing that since last year and we can't keep doing it. If you book in before 1 December you'll pay the old price, even if the work ends up being done after that date.
+Finally, and this is the bit I'm not looking forward to writing, prices. From 1 December a standard service is going up from £65 to £72. The cost of parts has gone up. We've been absorbing that since last year and we can't keep doing it. If you book in before the 1st of December you'll pay the old price, even if the work ends up being done after that date.
 
 That's your lot. Ride safe, and please, please, please stop using WD-40 on your chains.
 
@@ -32,7 +32,7 @@ About 450 to about 320 words.
 | "a free demonstration session at the shop on how to do it" | "a free demonstration at the shop" | The sentences before it already say what of |
 | "The reason for this is that the cost of parts has gone up and we have been absorbing the cost of that since last year and we are not able to keep on doing that any longer." | "The cost of parts has gone up. We've been absorbing that since last year and we can't keep doing it." | One long sentence split, and plainer for bad news |
 
-Also: more contractions to match the ones you already use, and "the 1st of December" now matches "1 December" above it. No whole sentences were cut.
+Also: more contractions to match the ones you already use. No whole sentences were cut.
 
 ## Queries for you
 

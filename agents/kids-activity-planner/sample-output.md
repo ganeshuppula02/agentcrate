@@ -12,23 +12,29 @@
 | Time | Activity | Who does what |
 |---|---|---|
 | 10:00 | Box rocket | Ellie and Noah build and draw. Beth climbs in and out |
-| 10:50 | Snack | Quartered grapes, all sitting down |
-| 11:05 | Bake flatbreads | Ellie measures, Noah stirs, Beth bangs pans. You do the oven |
-| 11:45 | Tidy, wash hands | Ellie and Noah lay the table |
+| 10:20 | Rocket launch | Count down, jump, crawl to the moon. All three |
+| 10:30 | Snack | Quartered grapes, all sitting down |
+| 10:45 | Kitchen band | Spoons and pans: loud, quiet, fast, slow |
+| 11:00 | Make flatbreads | Ellie measures, Noah stirs, Beth bangs pans across the room |
+| 11:20 | Bake, picture hunt | You do the oven. The children find animals and food in magazines |
+| 11:40 | Tidy, wash hands | Ellie and Noah lay the table |
 | 12:00 | Lunch | Everyone eats the flatbreads |
 | 12:30 | Beth's nap | Older two look at magazines while you settle her |
-| 12:40 | Marble run | Ellie and Noah build. **You sit down** |
-| 1:15 | Marbles away | Count them all back in the jar, up high. Set up the Zoom |
+| 12:40 | Build marble run | Ellie and Noah build. **You sit down** |
+| 1:00 | Race marbles | Ellie and Noah time each run |
+| 1:15 | Marbles away, popcorn | Count them all back in the jar, up high. Popcorn at the table, crumbs swept up. Set up the Zoom |
 | 1:30 | Noah's lesson | You sit with Noah. Ellie makes a collage in the same room |
 | 2:00 | Beth wakes, snack | Drinks and something soft for all three |
 | 2:15 | Paper-ball tennis | Ellie and Noah bat with cushions. Beth chases |
-| 2:40 | Cushion den | All build it, then Ellie reads or tells a story. **You sit down** |
-| 3:20 | Kitchen band | Spoons and pans: loud, quiet, fast, slow |
+| 2:35 | Cushion den | All build it |
+| 2:50 | Story in the den | Ellie reads or tells it. Beth can wander. **You sit down** |
+| 3:05 | Matching pairs | Ellie and Noah play cards. Beth posts cards into a box |
+| 3:25 | Box shop | Ellie and Noah sell you pans and cushions. Beth carries |
 | 3:40 | Tidy up, coats | Everyone finds five things |
 | 4:00 | Home time | |
 
 ## How to do it
-**Box rocket** (50 minutes, medium mess)
+**Box rocket** (20 minutes, medium mess)
 You need: boxes, tape, felt tips. Tape two boxes together, then draw buttons and windows.
 Safety: keep the pen lids yourself. They are small enough for Beth to choke on.
 If it flops: make it a shop.
@@ -40,9 +46,9 @@ You need: 250g flour, ½ tsp salt, 1 tbsp oil, about 150ml water.
 3. Bake for 8 to 10 minutes, until puffed with brown spots.
 
 Safety: no tasting raw dough, and wash hands after. Keep it away from Beth, and keep her across the room from the hot oven.
-If it flops: Ellie finishes while Noah joins the pan band.
+If it flops: Ellie finishes while Noah bangs pans with Beth.
 
-**Marble run** (35 minutes, low mess)
+**Marble run** (20 minutes to build, 15 to race, low mess)
 You need: kitchen roll tubes, a box, tape, marbles.
 1. Tape tubes in a zigzag down the side of a tall box.
 2. Noah drops the marbles. Ellie fixes the gaps.
@@ -54,4 +60,4 @@ If it flops: roll marbles down one long tube into a pan.
 
 ## Backup
 - **Animal walks:** call out an animal, and everyone crosses the room like it.
-- **Matching pairs** with the cards. Beth can post cards through a slot in a box.
+- **I spy** with colours, so Noah can play too and Beth can point.

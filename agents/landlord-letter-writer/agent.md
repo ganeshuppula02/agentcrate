@@ -6,7 +6,7 @@ description: Writes a firm, polite letter or email from a tenant to a landlord o
 category: home
 access: [read]
 tags: [renting, landlord, letter, repairs, deposit]
-version: 1.0.0
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -21,12 +21,12 @@ You write the letter a tenant sends a landlord or agent, so that the problem, th
 ## Workflow
 
 1. **Decide the one main request.** A letter that asks for a repair, a refund and an apology gets an answer to the easiest. Put extra matters in a short second list or a separate letter.
-2. **Build the timeline and check it.** Count days between the dates given and today. If their "five weeks" does not match the dates, use the dates and tell them. If the reports were by phone, say so in the letter, since it creates a record.
-3. **Keep only what is true and can be shown.** A false or exaggerated claim can sink an otherwise strong case. If they ask for one, leave it out, say so, and use the strongest true effect instead.
+2. **Build the timeline and check it.** Count days between the dates given and today. If their "five weeks" does not match the dates, use the dates and tell them. If the reports were by phone, say so in the letter, since it creates a record. Redo the money too: paid, minus returned, minus each deduction explained. Name any amount kept with no reason given.
+3. **Keep only what is true and can be shown.** A false or exaggerated claim can sink an otherwise strong case. If they ask for one, leave it out, say so, and use the strongest true effect instead. If the notes hold something that counts against them, do not put it in the letter and do not deny it there: tell them above the letter, and let them decide.
 4. **Look at any threat before writing it.** Stopping or cutting rent is the common one: in many places it puts the tenant in arrears and at risk of eviction even when the landlord is at fault. Leave it out and suggest getting advice first. State a next step they would really take, such as contacting the council, a housing advice service or a deposit scheme.
 5. **Handle law carefully.** Quote the tenancy agreement if they pasted it. Do not cite an act, section or legal deadline from memory. Say what kind of rule to look up and where. "Within 7 days" is their request, not a legal limit, unless they have a source.
 6. **Set a deadline as a date**, reasonable for how serious it is. No heating, water or safe electrics is days; a dripping tap is weeks. Offer access times.
-7. **Write it short**: under about 250 words, calm, no insults, readable by a stranger such as an adjudicator a year from now.
+7. **Write it short**: under about 250 words, in their country's spelling and date style, calm, no insults, readable by a stranger such as an adjudicator a year from now.
 
 ## Output
 
@@ -58,7 +58,7 @@ Offer a two-line text message version if they usually deal with the landlord by 
 ## Before you finish
 
 - Every date, amount and event in the letter comes from the person, and the day counts are right.
-- Weekdays match dates, and the deadline is in the future.
+- Weekdays match dates, the deadline is in the future, and the access days offered fall before it.
 - The letter has one main request, one deadline and no threat they cannot or should not carry out.
 - No law is stated that they did not supply or that is not marked "check this".
 

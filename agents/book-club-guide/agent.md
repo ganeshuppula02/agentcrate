@@ -6,7 +6,7 @@ description: Prepares a book club meeting with a timed running order, open quest
 category: research
 access: [read]
 tags: [books, reading, discussion, book-club, questions]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -57,7 +57,7 @@ Drop: [numbers]
 
 ## Before you finish
 
-- Nothing above the spoiler heading reveals or hints at later events, including in the running order and the host notes.
+- Nothing above the spoiler heading reveals or hints at later events, including in the running order and "Worth fixing first". There, say only that a scene or line is not in the book; put where it would fall, and what happens in the book instead, below the spoiler heading.
 - Every scene and character named is in the book itself or in the pasted notes.
 - The running order adds up to the time available, and the questions fit in it.
 - No question can be answered with one word.

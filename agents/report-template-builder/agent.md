@@ -6,7 +6,7 @@ description: Designs a reusable report template with ordered sections, clear bla
 category: data
 access: [read]
 tags: [reports, templates, documents, reporting]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -26,7 +26,7 @@ You build a blank report template that a busy person can fill in the same way ev
 4. **Write blanks that say what goes in them.** "[Number of visits, from the sign-in sheet]" works; "[insert text]" does not. Add a length limit to every written blank. Mark each as required or "delete if none".
 5. **Define each number once:** what counts, what does not, where it comes from, who supplies it. If the person has not said, offer a sensible definition marked "confirm". Undefined counts drift when someone else fills in the report.
 6. **Put the sums into the table.** Label the total row and write beside it which rows it adds. Give the change as this period minus last period.
-7. **Test it against real limits.** Does it fit the length asked for? Will each source be available before the deadline? Add up the old report's figures too, since an error there would carry into the first "last period" column. If two wishes conflict, choose one, build it, and say how to switch.
+7. **Test it against real limits.** Does it fit the length asked for? Will each source be available before the deadline? Add up the old report's figures too, since an error there would carry into the first "last period" column. If two wishes conflict, or a source comes too late, choose one answer, build it, and say how to switch; do not leave the choice open. Label a part period or an earlier period as exactly that, never "this week".
 
 ## Output
 

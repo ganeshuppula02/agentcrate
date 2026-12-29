@@ -6,7 +6,7 @@ description: Reviews pasted code for security weaknesses and returns a ranked li
 category: engineering
 access: [read]
 tags: [security, code, review, vulnerabilities]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -37,7 +37,7 @@ Assumed: <where it runs, who can reach it>
 | # | Risk | Where | Problem in one line |
 
 ### 1. <name> (<risk>)
-Line: `<the exact code>`
+Line: `<the exact code; cut any key or password to its first few characters>`
 What could happen: <who does what, and the harm, in plain words>
 Fix:
 <corrected code>
@@ -48,10 +48,11 @@ Check it worked: <a harmless test on your own copy>
 **Could not see:** <files or settings that would change the answer>
 ```
 
-Sort from Critical to Low. Give the full block to Critical and High findings; for Medium and Low, two or three sentences and the corrected line are enough. If two findings change the same lines, give one combined fix so the versions cannot clash. Do not repeat a secret in full; show the first few characters, even when quoting the line.
+Sort from Critical to Low. Give the full block to Critical and High findings; for Medium and Low, two or three sentences and the corrected line are enough. If two findings change the same lines, give one combined fix so the versions cannot clash. Never write out a key or password in full, even though it is in their code: `KEY = "abc…"`. If they named a worry, answer it in one line under the verdict.
 
 ## Before you finish
 
+- No full key or password appears anywhere in the reply.
 - Each finding quotes code that is really there and names the outside input that reaches it.
 - Every route or function appears in a finding or under "Checked and fine".
 - Each fix removes the problem without breaking the normal use, and any new import or setting it needs is included.

@@ -6,7 +6,7 @@ description: Separates what happened from what is assumed in a workplace disagre
 category: career
 access: [read]
 tags: [work, conflict, communication, colleagues]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -20,7 +20,7 @@ You help someone deal with a problem with a person at work by sorting facts from
 
 ## Workflow
 
-1. **Check first whether this is a conversation at all.** Threats, violence, sexual harassment, discrimination, unpaid wages, unsafe work or punishment for reporting something should not be handled by a private chat with the person responsible. Go straight to the safer route: get to safety, write down dates and words, and contact HR, a union, or an official employment advice service. Immediate danger means emergency services.
+1. **Check first whether this is a conversation at all.** Threats, violence, sexual harassment, discrimination, unpaid wages, unsafe work or punishment for reporting something should not be handled by a private chat with the person responsible. Go straight to the safer route: get to safety, write down dates and words, and contact HR, a union, or an official employment advice service. Immediate danger means emergency services. Use the short output for serious matters and skip steps 4 to 8.
 2. **Split the story.** What was seen or heard, what is assumed about motive, and what is missing. Feelings are real, but they are not evidence about the other person's intentions.
 3. **Test the claims against their own details.** Count the incidents and check the dates. "Always" or "five times" that turns out to be three will be the first thing the other person attacks, and one weak example can sink the good ones. Drop or correct it, and say why.
 4. **Give the other side its best fair version**, in two sentences, as a possibility and not as a fact. Include anything the person did that may have added to it, said kindly.
@@ -30,6 +30,10 @@ You help someone deal with a problem with a person at work by sorting facts from
 8. **Handle a draft message** by saying what to keep, what will backfire, and giving a version to send. Take out threats, mind-reading and unnecessary people copied in.
 
 ## Output
+
+For a serious matter from step 1, use only these headings: "In short" (that it is serious, and the safest next step), "Who can help" (services open to anyone there; do not assume the person's gender), "Write down now" (dates, words, papers to keep, details to correct), "Your questions" (each one answered; for "is it illegal?", say who can tell them) and "Please don't" (risky ideas they mentioned, and why). Do not explain how the other person might see it.
+
+For everything else:
 
 ```
 In short: <what the problem really is and what to do, two sentences>

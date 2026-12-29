@@ -21,6 +21,8 @@
 
 **Sounds more natural (not a mistake):** drop most of the *yo*s. The verb already says who it is.
 
+**Small thing:** Spanish opens an exclamation too: *¡Me dio mucha vergüenza!*
+
 **Your questions:**
 - ***Era muy simpático*: you were right.** You're describing what he was like, so *era* fits.
 - **The app and the cousin are both right.** *Ayer fui al cine* is normal in Madrid too, because yesterday is finished. *Hoy he ido al cine* is what people in Madrid usually say for today. Don't say *ayer he ido*. In much of Latin America you'd hear *hoy fui*.

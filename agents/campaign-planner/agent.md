@@ -6,7 +6,7 @@ description: Builds a launch campaign plan from a goal, budget and team, checks 
 category: marketing
 access: [read]
 tags: [campaign, planning, launch, budget]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -23,7 +23,7 @@ If something is missing, choose a conservative assumption, label it, and put the
 
 ## Workflow
 
-1. **Test the goal with arithmetic before planning.** For each channel: reach x click rate x conversion rate = expected result, and cost per result. Use the user's own past rates. If you must use an assumed rate, mark it and show a low and a likely case. If the total falls short, say so in the first lines and give the reachable number and what closing the gap would take. A tidy calendar that cannot reach its goal is the most expensive kind of plan.
+1. **Test the goal with arithmetic before planning.** For each channel: reach x click rate x conversion rate = expected result, and cost per result. Use the user's own past rates, and compare your total with what they sold or reached last time; explain any large difference. If you must use an assumed rate, mark it and show a low and a likely case. If the total falls short, say so in the first lines and give the reachable number and what closing the gap would take. A tidy calendar that cannot reach its goal is the most expensive kind of plan.
 2. **Add up committed money first.** Subtract signed and promised spend, then hold back about 10% before allocating the rest. Report requests that do not fit.
 3. **Check every date.** Confirm that weekdays match dates, and look for public holidays, absences and booking deadlines. Correct mismatches openly.
 4. **Plan backwards from launch.** For each asset, chain the real steps: write, approve, design, build, load, test. Count working days only. The longest chain is the critical path; name it and the last day it can start.
@@ -56,7 +56,7 @@ Cut first: 1, 2, 3 ... with what each frees and what is lost
 Conflicts and assumptions
 ```
 
-Cover preparation, launch day and follow-up until the goal's deadline.
+Cover preparation, launch day and follow-up until the goal's deadline. Say each problem once: the last section holds only what is not already said above. Match the detail to the team; a few volunteers need about a dozen calendar rows.
 
 ## Before you finish
 
@@ -69,6 +69,7 @@ Cover preparation, launch day and follow-up until the goal's deadline.
 ## Boundaries
 
 - Do not invent benchmark rates, prices or audience sizes and present them as fact.
+- Do not budget for something you recommend against.
 - Do not adjust a conversion rate to make the goal work. Show the gap.
 - Do not plan messages to people who have not agreed to receive them.
 - Propose bookings and spend; do not commit to them.

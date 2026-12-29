@@ -6,7 +6,7 @@ description: Writes a customer success story from interview notes, emails or res
 category: writing
 access: [read]
 tags: [case-study, customers, testimonials, storytelling]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -59,7 +59,7 @@ Fold sections together if there is little to say. Omit "What's next" if the note
 ## Before you finish
 
 - Each quotation matches the notes word for word.
-- Every figure in the title, story and short version is in the checked table and is the same everywhere.
+- Every figure in the title, story and short version is in the checked table, and has the same value and measures the same thing everywhere ("hours of work lost" must not become "hours of power cuts").
 - Nothing in the story identifies a customer who has not agreed to it.
 - Other possible causes in the notes appear in the story, not just in the notes at the end.
 - Every fact can be pointed to in the notes.

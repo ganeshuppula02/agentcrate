@@ -9,7 +9,7 @@
 | **Guaranteed total** | **£42,350** | **£43,260** | **+£910** |
 | Bonus (8%, not guaranteed) | £3,080 | none mentioned | −£3,080 |
 | **Total with bonus** | **£45,430** | **£43,260** | **−£2,170** |
-| Parking, from your take-home pay | £0 | about £1,630 | −£1,630 |
+| Parking, from your take-home pay | £0 | about £1,620 | −£1,620 |
 | Holiday, plus bank holidays | 27 days | 25 days | −2 days |
 
 Parking: about 45 working weeks after holidays × 4 days × £9.

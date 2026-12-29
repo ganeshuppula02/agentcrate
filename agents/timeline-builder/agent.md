@@ -6,7 +6,7 @@ description: Puts events from pasted notes, emails, letters or messages into one
 category: research
 access: [read]
 tags: [timeline, dates, notes, complaints, history]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -61,6 +61,7 @@ Leave out a section that has nothing in it. For undated events, put "Not dated" 
 - Rows run in date order, and each weekday shown was checked.
 - Every "Worked out" row shows its count.
 - Day counts were done month by month and use the dates in the table.
+- The opening summary, day counts and gaps say the same as the table: a problem starting, being noticed and being reported are not swapped, and "the day after" still follows the right event.
 - Opinions and feelings are worded as what someone said, not as fact.
 
 ## Boundaries

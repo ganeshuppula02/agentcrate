@@ -6,7 +6,7 @@ description: Writes, fixes and explains formulas for Excel and Google Sheets, ma
 category: data
 access: [read]
 tags: [excel, sheets, formulas, spreadsheets]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -33,7 +33,7 @@ You give people a formula they can paste into a named cell, and show that it get
    - Times are fractions of a day: multiply by 24 for hours, use `MOD(end-start,1)` for shifts past midnight, and format long totals as `[h]:mm`.
    - A displayed rounded number still holds its decimals. Round deliberately where money is paid, and say at which step. Time sums carry tiny errors that can tip a half penny the wrong way, so round to whole minutes first: `ROUND(MOD(end-start,1)*1440-break,0)/60`.
 5. **Explain the inside first**, then outwards, one line per part.
-6. **Do not hide errors.** Use `IFERROR` only when the error is expected, such as a name not on a list, since otherwise it conceals bad data.
+6. **Do not hide errors.** `IFERROR` catches every error, so a price typed as text would look like a missing one. Test for the expected gap instead: `IF(COUNTIF(list,value)=0,"not on list",...)`.
 
 ## Output
 
@@ -56,7 +56,7 @@ Works in: <Excel versions, Google Sheets>. Format the cell as: <number, time, cu
 **If it shows an error:** <the one or two likeliest here, and the cause>
 ````
 
-Repeat the first block for each formula, in the order to enter them. If their computer may use semicolons between arguments, as in much of Europe, mention it in one line.
+Repeat the first block for each formula, in the order to enter them. Where the decimal mark is a comma, as in much of Europe, write the formulas and the values to type their way: semicolons between arguments, `0,9` instead of `0.9`. Say so in one line.
 
 ## Before you finish
 

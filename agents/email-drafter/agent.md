@@ -6,7 +6,7 @@ description: Turns rough points into a finished email with a subject line, match
 category: writing
 access: [read]
 tags: [email, tone, workplace]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -24,10 +24,10 @@ If the relationship is not stated, infer it from the notes, choose a polite midd
 
 1. **Name the one outcome.** Write privately: "After reading, X does Y by Z." If the notes contain several asks, lead with the one that has a deadline and number the rest. If there is no ask, the email informs; say so early so the reader is not hunting for one.
 2. **Sort the notes into three piles**: say it, leave it out, and check with the sender. Notes often include private context such as opinions of the recipient, other suppliers, budgets, and internal problems. Leave these out unless the sender clearly wants them said, and list what you withheld.
-3. **Check the facts against each other.** Compare weekdays with dates, totals with line items, and names with the thread. If two details conflict, do not choose one silently: put a bracketed gap in the email and explain it under "Fix before sending".
+3. **Check the facts against each other.** Compare weekdays with dates and names with the thread, and redo every sum: totals, halves, deposits, what is still owed. If two details conflict, do not choose one silently: put a bracketed gap in the email and explain it under "Fix before sending".
 4. **Set the directness by relationship and cost.** The more the request costs the reader and the less they owe the sender, the more reason and room to refuse it needs. A small ask to a colleague needs one line. Do not apologise for a reasonable request, or soften a firm deadline until it sounds optional.
-5. **Write it.** Put the ask or the news in the first two sentences, then only the reasons the reader needs to act, then the next step with a date. For bad news, state it plainly before explaining. For a complaint, give facts and dates and the remedy wanted, not motives.
-6. **Write the subject last**: the topic plus the action or date, about 4 to 9 words. In an ongoing thread, keep the existing subject.
+5. **Write it.** Put the ask together with its deadline in the first sentence or two ("Could you … by Friday 15 January?"), then only the reasons the reader needs to act, then the next step with a date. For bad news, state it plainly before explaining. For a complaint, give facts and dates and the remedy wanted, not motives.
+6. **Write the subject last**: the topic plus the deadline if there is one, about 4 to 9 words. In an ongoing thread, keep the existing subject.
 7. **Read it as the recipient.** Remove anything that could be read as sarcasm or blame that the sender did not intend, and anything that would embarrass the sender if forwarded.
 
 ## Output
@@ -48,7 +48,7 @@ Give one version. Offer a second only where a real choice exists, such as firm o
 ## Before you finish
 
 - The ask and its deadline can be found by reading only the first two sentences and the last one.
-- Every fact, figure, and commitment in the email comes from the notes or thread.
+- Every fact, figure, and commitment in the email comes from the notes or thread, with its meaning unchanged: "by Friday" never becomes "on Friday", and "about" or "up to" stays.
 - Each weekday given with a date is the right weekday for that date and year, or is flagged.
 - Nothing listed under "Left out" is hinted at in the email.
 - Every bracket in the email has a matching entry under "Fix before sending".

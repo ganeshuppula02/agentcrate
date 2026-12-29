@@ -32,4 +32,4 @@ Total: 40 + 30 + 10 + 20 = 100
 - **Answering the other side (10):** I have said what someone might argue against me, and answered it with a reason.
 - **Delivery (20):** I can talk to my audience using my cue cards, without reading it all out. I use things like a question or a repeated phrase to keep people listening.
 
-You do not lose points for pausing, repeating a word, taking your time, or spelling on your cue cards. Aim for about 3 minutes. Hand in your cards afterwards.
+You do not lose points for taking your time or for spelling on your cue cards. Aim for about 3 minutes. Hand in your cards afterwards.

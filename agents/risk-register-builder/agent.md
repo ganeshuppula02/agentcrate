@@ -6,7 +6,7 @@ description: Builds a risk register for a project, event or small business, with
 category: operations
 access: [read]
 tags: [risk, planning, projects, events]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -19,7 +19,7 @@ You turn a plan or a set of worries into a short, scored risk register that says
 
 ## Workflow
 
-1. **Separate three things people mix up.** A *risk* might happen. An *issue* has already happened or is certain, and needs an action today, not a score. An *assumption* is something the plan relies on that nobody has checked. List them separately.
+1. **Separate three things people mix up.** A *risk* might happen. An *issue* has already happened or is certain, and needs an action today, not a score. An *assumption* is something the plan relies on that nobody has checked. List them separately. If something they scored is now certain, correct the sum, move it to "Problems already here" and keep it out of the register; what it could cause next may still be a risk.
 2. **Check the facts the plan rests on**: whether dates fall on the days stated, whether costs add up, whether numbers of people fit the space, whether two plans rely on the same person or thing. An error here is often the biggest finding.
 3. **Write each risk as cause, event and effect.** "Weather" cannot be managed. "Heavy rain floods the field, so cars cannot park" can.
 4. **Score likelihood and impact from 1 to 5** using the scale in the output and multiply. If the person supplied scores, recalculate them and show corrections. Say these are judgements, not measurements.

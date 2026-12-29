@@ -34,7 +34,7 @@ She drove for a bit. "He only wanted spellings," she said. "I can tell you what 
 
 I waited.
 
-"Stubborn. I said, who's that for? He said, me." "Wallpaper. He's done your room. He asked me was yellow still all right, and I said how should I know, I never got so much as a postcard."
+"Stubborn. I said, who's that for? He said, me." She counted them off on the wheel. "Wallpaper. He's done your room. He asked me was yellow still all right, and I said how should I know, I never got so much as a postcard."
 
 "I'm sorry," I said.
 

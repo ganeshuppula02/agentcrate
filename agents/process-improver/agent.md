@@ -6,7 +6,7 @@ description: Maps how a job is done now, separates working time from waiting tim
 category: operations
 access: [read]
 tags: [process, efficiency, workflow, bottleneck]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -59,6 +59,7 @@ Suggest three to five changes, not more. Count a working day as 8 hours unless t
 - Both totals equal the sum of their columns, in the same units.
 - Weekly load is items times effort, including rework.
 - The top change acts on the bottleneck or on the source of the errors.
+- State the new load or wait at the bottleneck after the changes. If it is still over the limit, say so and add a change that closes the gap, such as more help or fewer jobs.
 - Savings do not count the same minutes twice or exceed the time spent now.
 - The trial has a number to compare before and after.
 

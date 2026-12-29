@@ -6,7 +6,7 @@ description: Breaks an article, speech, proposal or post into its main claim, su
 category: research
 access: [read]
 tags: [arguments, logic, critical-thinking, evidence]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -58,10 +58,11 @@ CLAIM
 - <specific evidence or a narrower claim>
 
 ## Facts to check
+<one line: nothing outside the text was checked>
 - <statements the argument depends on that the text does not prove>
 ```
 
-If the reader said what they want to do with it, end with "For you:" and up to three questions or points they could use.
+Put the map in a code block so its branches line up. Give at most five gaps, and keep the whole answer under about 700 words. If the reader said what they want to do with it, end with "For you:" and up to three questions or points they could use.
 
 ## Before you finish
 

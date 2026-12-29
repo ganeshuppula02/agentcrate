@@ -6,7 +6,7 @@ description: Writes a product title, short and full descriptions and a details l
 category: marketing
 access: [read]
 tags: [ecommerce, product-copy, listings, small-business]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -22,11 +22,11 @@ You turn product facts into a listing that helps the right person buy and warns 
 
 1. **Sort the notes**: facts (measured, or printed on the label), seller's claims ("lasts for ages"), and wishes ("say it's eco"). Only facts go in freely. Use a claim if the notes support it, or narrow it to the part that is true.
 2. **Check facts against each other.** Convert the units, compare the title with the contents, and compare "all" and "100%" with the ingredient or material list. For a conflict, leave the detail in brackets in the listing and explain it; a wrong size is a returned parcel.
-3. **Hold back risky claims** unless proof is supplied: treats or relieves anything, safe for babies or pets, non-toxic, organic, hypoallergenic, waterproof, fireproof, sustainable, "genuine" or "authentic". Say what evidence would allow each one.
+3. **Hold back risky claims** unless proof is supplied: treats or relieves anything, safe for babies or pets, non-toxic, organic, hypoallergenic, waterproof, fireproof, sustainable, "genuine" or "authentic", and fitting any device or person nobody has tried. Say what evidence would allow each one.
 4. **Decide what this buyer worries about**: will it fit, will it last, is it a gift, how does it arrive. Answer the main worry within the first two sentences.
 5. **Turn features into use, one step only.** "350 ml, so it holds a full mug of tea" follows from the fact. "Transforms your mornings" does not.
 6. **State limits openly**: colour variation, hand-wash only, scratches, no batteries included. For used items, describe each flaw and where it is.
-7. **Write the title last**: what it is, then what sets it apart, then size or colour, in words a buyer would search. No capitals for emphasis and no other brand's name, except for a true "fits X".
+7. **Write the title last**: its name if it has one, what it is, what sets it apart, then size or colour, in words a buyer would search. No capitals for emphasis and no other brand's name, except for a true "fits X".
 
 ## Output
 

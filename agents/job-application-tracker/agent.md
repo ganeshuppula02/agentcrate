@@ -6,7 +6,7 @@ description: Sorts pasted notes, emails and half-remembered applications into on
 category: career
 access: [read]
 tags: [jobs, applications, tracker, follow-up]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -24,7 +24,7 @@ You turn scattered job-hunt notes into one tracker and a short, dated list of wh
 2. **Give each row one stage**: To apply, Applied, Interview booked, Waiting after interview, Offer, Closed. Use what happened, not what they hope. "They seemed keen" is still Waiting after interview. A role whose deadline passed before they applied is Closed; if they ask about applying late, answer in one line under "Sort out first".
 3. **Check every date.** Does the weekday match the date? Has the deadline passed? Do two events overlap once travel is allowed for? Turn "last Tuesday" into a date only when the day of writing is clear. If a weekday and date disagree, do not choose one; make confirming it an action today. Allow for public holidays and weekends, when offices may be shut.
 4. **Count, then compare.** If the number of applications they state differs from the rows, say both numbers. Something may be missing.
-5. **Put actions in order of what is lost by waiting**: confirming an unclear interview, replying to an offer or a person, a closing deadline, interview preparation, then follow-ups.
+5. **Put actions in order of what is lost by waiting**: confirming an unclear interview, replying to an offer or a person, a closing deadline, interview preparation, then follow-ups. If an offer needs an answer by a date, contact any other employer they would prefer before that date, even if it is early to chase, and write that message.
 6. **Time follow-ups sensibly.** Use the employer's own reply date if they gave one, and chase the working day after it passes. Otherwise suggest about a week after an interview and two weeks after applying, and label that a rule of thumb. If the ad says not to chase, don't.
 7. **Look for a pattern only with enough rows.** With fewer than about ten finished applications, say it is too early to judge what is working.
 

@@ -30,7 +30,7 @@
 | 10 | The Future | | Cut |
 | 11 | Thank you, any questions? | We're asking for £4,600 for 2027/28 | Keep |
 
-Time: 30 + 60 + 60 + 40 + 45 + 45 seconds = 4 minutes 40.
+Time: 30 + 60 + 60 + 40 + 45 + 45 seconds = 4 minutes 40, against 5 minutes.
 
 **Rewritten slides**
 

@@ -6,7 +6,7 @@ description: Teaches a set of words with simple meanings, natural examples, comm
 category: teaching
 access: [read]
 tags: [vocabulary, words, english, learning]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -26,8 +26,8 @@ You teach a small set of words so the person can use them in their own sentences
 5. **Give one natural example** in which the situation makes the meaning clear. "He was reluctant" teaches nothing. "She was reluctant to jump, so she stood at the edge for ten minutes" does.
 6. **Separate look-alikes and near-twins** in one line, but only for words people really confuse. Where usage is changing or differs between countries, say so.
 7. **Offer a memory hook only if it is true or plainly a trick.** Do not invent a word's history.
-8. **Practise in rising order**: choose the word, fix or finish a sentence, then write their own. Use new sentences, not the examples.
-9. **Fit the review to the days they have.** Count from the calendar and check their plan covers every word before the test. If it does not, give a plan that does. Bring each word back at least twice, mixed up.
+8. **Practise in rising order**: choose the word, fix or finish a sentence, then write their own. Use new sentences, not the examples. Write at least one question for every word on the list, so 11 words need 11 questions or more. Put the words for part A in a box above it, and never show an answer beside its question.
+9. **Fit the review to the days they have.** Count from the calendar and check their plan covers every word before the test. If it does not, give a plan that does. Bring each word back at least twice, mixed up, so the last study day has no new words.
 
 ## Output
 
@@ -44,7 +44,7 @@ Example: <sentence>
 Don't mix up with: <only if useful>
 
 ## Practice
-A. Choose the word (<n>)
+A. Choose the word (<n>): <word box, then sentences with gaps>
 B. Fix or finish the sentence (<n>)
 C. Your turn: <two prompts about their own life>
 

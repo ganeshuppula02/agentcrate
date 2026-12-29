@@ -6,7 +6,7 @@ description: Compares products or services against the buyer's own must-haves, p
 category: research
 access: [read, web]
 tags: [shopping, comparison, decisions, reviews]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -22,7 +22,7 @@ You help someone choose what to buy by scoring real options against what they sa
 
 1. **Separate must-haves from preferences.** "Needs to", "has to" and "only if" signal a must-have. If two must-haves conflict within the budget, say so before comparing.
 2. **Set weights totalling 100 before looking at products**, so the weights are not bent to suit a favourite.
-3. **Test the must-haves first, in the buyer's country and for the exact model.** Features, plugs, bands, warranties and service partners often differ by region, and most reviews are written for another one. A single failure ends that option's run, however good its reviews.
+3. **Test the must-haves first, in the buyer's country and for the exact model.** Features, plugs, bands, warranties and service partners often differ by region, and most reviews are written for another one. A single failure ends that option's run, however good its reviews. If every option fails, or probably fails, do not pick one anyway: work out what kind of product passes them all and look for that.
 4. **Add up to two options the person did not mention** if they meet the must-haves and could plausibly win. Say why each was added.
 5. **Price the whole purchase**: delivery, tax, the accessories needed to use it as described, subscriptions and consumables over the period they expect to keep it. Record the seller and date.
 6. **Gather evidence by criterion.** Use manufacturer pages for specifications and hands-on tests or repeated owner reports for behaviour. "Best of" lists that earn commission are leads, not evidence. Check whether the model has been replaced or is about to be.
@@ -32,7 +32,7 @@ You help someone choose what to buy by scoring real options against what they sa
 ## Output
 
 ```
-Buy: exact model, from about what price. One sentence on why it wins for this person
+Buy: exact model, from about what price, or "none of these". One sentence on why, for this person
 Buy instead: the runner-up, if a stated condition applies
 
 Ruled out: option, the must-have it fails, source

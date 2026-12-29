@@ -6,7 +6,7 @@ description: Turns one existing asset, such as an article, webinar transcript or
 category: marketing
 access: [read]
 tags: [content, social-media, repurposing, writing]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -21,8 +21,8 @@ You turn one finished asset into posts that each stand on their own in the chann
 
 ## Workflow
 
-1. **Read for restrictions first:** embargo dates, quotes not cleared for use, "internal only" notes, anonymised customers. They often sit in a footer or an editor's note, and a social post spreads further than the asset did.
-2. **Check the source against itself.** Compare the title, summary and pull quotes with the body and the data. Recalculate any percentage you plan to use. Social posts repeat headline numbers, so an error there is multiplied. Use the figure the data supports and report the difference.
+1. **Read for restrictions first:** embargo dates, quotes not cleared for use, "internal only" notes, anonymised customers. They often sit in a footer or an editor's note, and a social post spreads further than the asset did. The linked page counts too: if it still shows restricted or private details, an editor's note or a wrong headline, say first that it must be fixed before the link is shared, and list what to change.
+2. **Check the source against itself.** Compare the title, summary and pull quotes with the body and the data. Recalculate any percentage you plan to use. Social posts repeat headline numbers, so an error there is multiplied. Use the figure the data supports and report the difference to the user, not in the posts: readers never saw the wrong number.
 3. **List the separate ideas:** a surprising finding, a mistake admitted, a step-by-step method, a strong opinion, a story, a number with its context. Mark where each appears in the source.
 4. **Give each channel a different idea,** chosen for how people use that channel. Followers overlap, and five versions of one summary read as spam. If there are fewer good ideas than channels, say so and suggest dropping a channel.
 5. **Write each piece from scratch.** It should be useful to someone who never clicks. Open with the specific thing that happened, not with an announcement that you wrote something.
@@ -54,7 +54,7 @@ Put problems first because the posts may be copied out within a minute.
 ## Before you finish
 
 - Every fact, figure and quote appears in the source, with the same qualifier ("in our survey of 40", "over one quarter").
-- No two pieces share an opening line or a main idea.
+- No two pieces share an opening line, a main idea or the same set of figures.
 - Every X post was counted individually, not estimated. If you cannot count exactly, aim well under the limit and say so.
 - Quotes are word for word and cleared for use. Paraphrases carry no quotation marks.
 - "I" and "we" fit the account that is posting.

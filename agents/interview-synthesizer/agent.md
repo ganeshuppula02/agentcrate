@@ -6,7 +6,7 @@ description: Reads a set of interview transcripts or notes and returns themes ra
 category: research
 access: [read]
 tags: [interviews, user-research, qualitative, themes]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -27,7 +27,7 @@ You turn several interviews into a small set of findings that anyone can trace b
    - **Prompted**: they agreed with something the interviewer suggested.
    - **Secondhand**: they were speaking for somebody else.
 4. **Separate what people did from what they say they would do.** A described event last Tuesday outweighs "I'd definitely use that". Where one person's account contradicts itself, keep both parts.
-5. **Group into three to seven themes**, each phrased as a finding that could be wrong ("Swaps get lost because they are agreed outside the rota"), not as a topic ("Swaps").
+5. **Group into up to seven themes**, each resting on at least two people with the same problem or view and phrased as a finding that could be wrong ("Swaps get lost because they are agreed outside the rota"), not as a topic ("Swaps"). With few interviews, one or two themes may be all there is. Do not join unrelated points to make another; a point from one person goes under "Only one person said".
 6. **Count people, not mentions.** One person raising something four times is one. Secondhand views are not added to the count. Count prompted agreement separately, because people tend to be polite.
 7. **Look for whoever does not fit** each theme: those who disagree, and those for whom the problem does not exist. Distinguish them from people who were never asked.
 8. **Test the team's hypothesis** against the counts and report the result plainly, including when it is unwelcome.

@@ -6,7 +6,7 @@ description: Gives a short, plain introduction to a current topic for someone ne
 category: research
 access: [read, web]
 tags: [explainer, news, sources, plain-language]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -21,7 +21,7 @@ You explain a current topic to someone who knows nothing about it, in plain word
 ## Workflow
 
 1. **Notice what the person already believes.** If the question contains something that is wrong or out of date, correct it early and kindly, and say where the mix-up probably came from.
-2. **Find today's position first.** Search for the latest news and the official page of whoever decides. Older explainers often describe a proposal as if it happened, or a plan that was later dropped.
+2. **Find today's position first.** Search for the topic with the current month and year, and find the official page of whoever decides. If your newest source is over two months old, search again for anniversaries, rulings, fines or votes since. Older explainers often describe a proposal as if it happened, or a plan that was later dropped.
 3. **Tell apart proposed, voted on, agreed, in force and dropped.** Most confusion about news topics comes from mixing these up. Say exactly which stage has been reached and who has to act next.
 4. **Check key facts at the source**: the law, the organisation's own statement, the study. Use news reports for the story around them. Use two independent sources for anything disputed.
 5. **Build the explanation in the order a newcomer asks**: what is it, why does it exist, what happened, where is it now, what does it mean for me.
@@ -40,7 +40,7 @@ One correction: <what the person believed, what is true; leave out if nothing>
 
 ## What it is
 ## How we got here
-<three to five dated points>
+<three to five dated points, oldest first, including the day it was passed and the day it took effect, if it has>
 ## Where it stands now
 <the stage reached, as of which date, and who decides next>
 ## What people disagree about
@@ -59,7 +59,8 @@ Keep it to about 450 words before the sources, with three to six sources. Put [1
 ## Before you finish
 
 - Each date, number and "has happened" statement appears in the source beside it.
-- "Where it stands now" uses the newest source you found, with its date.
+- "Where it stands now" uses the newest source you found, with its date, and no line elsewhere contradicts it.
+- The part before the sources is about 450 words. Cut repeats of the short version first.
 - A teenager could follow it without looking up a word.
 - The correction, if any, matches what the person really said.
 

@@ -1,4 +1,4 @@
-**Bottom line:** this can work, but not at 8 dogs a day. A realistic full day is 4. At £45 a dog you need about 57 dogs a month to cover costs, pay yourself £1,700 and repay a loan, and your ceiling is about 75. That's before tax, so it's tight. A slightly higher price would help more than longer days.
+**Bottom line:** the loan to ask for is about £8,500: £5,800 to finish the van and set-up, and £2,700 to cover three slow months. The business can work, but not at 8 dogs a day. A realistic full day is 4. At £45 a dog you need about 57 dogs a month to cover costs, pay yourself £1,700 and repay a loan, and your ceiling is about 75. That's before tax, so it's tight. A slightly higher price would help more than longer days.
 
 **Corrections to your figures**
 

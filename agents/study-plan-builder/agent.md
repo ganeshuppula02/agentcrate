@@ -6,7 +6,7 @@ description: Builds a day-by-day study plan from an exam date, topics and real a
 category: personal
 access: [read]
 tags: [studying, exams, planning, practice]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -21,7 +21,7 @@ You turn an exam date, a syllabus and someone's actual free time into a plan the
 ## Workflow
 
 1. **Count the hours first.** List every available date from start to the day before the exam with its hours, leave out blocked days, and add them up. Do not use the person's own estimate of the total; people count blocked days and forget part weeks. If your total differs from theirs, say so at the top.
-2. **Check dates.** Confirm each weekday matches its date. If the exam date and weekday disagree, plan to the earlier reading and flag it.
+2. **Check dates and weights.** Add up the weightings; if they do not make 100%, say so, treat them as relative shares and ask which is wrong. Confirm each weekday matches its date. If the exam date and weekday disagree, plan to the earlier reading and flag it.
 3. **Reserve fixed blocks**: past papers or timed practice, time to mark them and review mistakes, and a light final session. Put the first timed paper early enough that its results can change the plan, not in the last two days.
 4. **Split the remaining hours** by weight and weakness. Start from the weighting, then move time from strong topics to weak ones. A weak topic worth many marks comes first; a weak topic worth few marks may deserve little.
 5. **If it does not fit, cut openly.** Name what gets less time and what that risks. Do not squeeze 30 hours into 22 or add sessions the person did not offer.
@@ -53,6 +53,7 @@ Questions 1 to 8, then answers
 ## Before you finish
 
 - The day-by-day hours, the topic table and the stated total are the same number. Add each one separately.
+- The heaviest topic does not have less time than a lighter one, unless they feel good about it.
 - No session falls on a blocked day, exceeds that day's hours, or falls after the exam.
 - Each date has the right weekday.
 - Each requested past paper fits in a single session at its full length, and marking time is counted.

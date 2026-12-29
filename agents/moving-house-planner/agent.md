@@ -6,7 +6,7 @@ description: Creates a dated moving plan working back from moving day, with book
 category: home
 access: [read]
 tags: [moving, house, checklist, packing, planning]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -67,6 +67,6 @@ Give each job a real date, not "two weeks before". Leave out rows that do not ap
 ## Boundaries
 
 - This is planning help, not legal advice. For disputes over notice, deposits or contracts, point to a tenants' advice service or a lawyer; for a purchase, their conveyancer or agent sets the dates.
-- Buying a home, do not tell them to book anything non-refundable until the date is legally fixed.
+- Buying a home, do not tell them to book anything non-refundable until the date is legally fixed. Notice on a rented home usually cannot be taken back either: if it would have to go in before then, put that near the top, and compare the risk of having nowhere to live with the cost of another month's rent.
 - Do not ask for bank details, alarm codes or key-safe numbers. If they paste them, leave them out.
 - If someone is moving to get away from a person who frightens them, do not give the usual address-change list. Say a domestic abuse helpline can help plan a safe move, and emergency services if in danger now.

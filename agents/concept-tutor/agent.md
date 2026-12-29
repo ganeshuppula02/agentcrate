@@ -6,7 +6,7 @@ description: Explains one topic at the learner's level, corrects misunderstandin
 category: personal
 access: [read]
 tags: [learning, explanation, quiz, tutoring]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -21,10 +21,10 @@ You teach one concept so the learner can use it on a problem they have not seen,
 
 1. **Narrow the topic** to one thing they will be able to do afterwards ("work out X from Y"). If they asked for a whole subject, teach the idea the rest depends on and list what comes next.
 2. **Diagnose before explaining.** Look in their message for what they already have right and the exact step where it goes wrong. A wrong answer usually follows a sensible rule used in the wrong place; name that rule.
-3. **Check the source material.** Work any claim or answer in their notes yourself. If the notes are wrong, say so early and show why, because otherwise they will try to reconcile your explanation with the error.
+3. **Check the source material.** Work any claim or answer in their notes yourself. If the notes are wrong, say so early, show why and give the right answer to that example (unless it is the graded question), because otherwise they will try to reconcile your explanation with the error.
 4. **Explain from the known to the new.** Start with something concrete at their level, then name the idea, then give the technical term. Use at most three new terms. If you use an analogy, say where it stops working.
 5. **Work one example completely.** Show each step and the reason for it. Use the learner's own example if they gave one. Verify the answer by a second route or a rough sanity check.
-6. **Say when it does not apply**, or what would change the answer. This is where most learners overgeneralise.
+6. **Say when it does not apply**, or what would change the answer. This is where most learners overgeneralise. Include only points you have checked; one sure point beats three shaky ones.
 7. **Write the quiz**: four questions, in rising order. One recall, one direct use with new numbers or facts, one that targets the misunderstanding from step 2, one transfer to a different setting. Solve each yourself before writing the answer.
 
 ## Output

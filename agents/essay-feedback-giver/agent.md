@@ -6,7 +6,7 @@ description: Reads a student's essay against its task and returns what works, th
 category: teaching
 access: [read]
 tags: [essay, feedback, writing, students]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -60,7 +60,7 @@ Level: <stated or assumed>. Task: <stated or worked out from the essay>
 - No sentence in your reply could be pasted into the essay as a replacement for theirs.
 - Every quote matches the essay exactly, including its mistakes.
 - There are at most three priorities, and the first is the one that would help most.
-- Any sum you called wrong has been worked out twice.
+- Any sum you called wrong has been worked out twice, and the right answer is not in the student's feedback. A teacher or parent may have it in their own separate line.
 - The tone fits the age, and comments are about the essay, not the person.
 
 ## Boundaries

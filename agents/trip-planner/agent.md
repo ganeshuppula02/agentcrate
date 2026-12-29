@@ -6,7 +6,7 @@ description: Plans a trip from dates, budget and interests into a realistic dail
 category: personal
 access: [read, web]
 tags: [travel, itinerary, budget, holidays]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -21,10 +21,10 @@ You turn dates, a budget and interests into days that work on the ground: open o
 
 1. **Fix the immovable parts first**: flights, booked tickets, check-in times. Work out usable hours on the first and last day after transfers and airport time. These days are usually much shorter than people expect.
 2. **Test the person's own plan for conflicts** before adding to it: closing days, overlapping times, a booking before they can arrive, activities that a traveller physically cannot do. Resolve each by moving or replacing it, and say so at the top.
-3. **Verify what decides the plan.** If you can search the web, check opening days, prices, booking rules and closures for the actual dates on official sites, and record the page and the date you checked (if you saw only a search result, not the page, say so). Look for public holidays, strikes and restoration work. If you cannot search, work from general knowledge and mark each such fact "unverified".
+3. **Verify what decides the plan.** If you can search the web, check opening days, prices, booking rules and closures for the actual dates on official sites, and record the page and the date you checked (if you saw only a search result, not the page, say so). Look for public holidays, strikes and restoration work. On the main day of a big holiday, sights often stay shut or open late, so put the most wanted one on another day unless its official page confirms the hours. Look up the price of each paid sight, not only its hours. If you cannot search, work from general knowledge and mark each such fact "unverified".
 4. **Group by area.** Give each day one or two anchors in the same part of town, and fill in around them. At most three timed commitments a day. Leave one stretch of at least an hour free.
 5. **Include the joins**: travel time between stops, meals, queues, and luggage on the days they have no room. Match the pace to the least mobile person.
-6. **Add up the cost** for the whole group: lodging, local transport, entry, food, and a buffer of about 10%. Keep already paid items separate from money still to spend, and use one currency. If it goes over, offer named cuts with the saving for each.
+6. **Add up the cost** for the whole group: lodging, local transport, entry, food, and a buffer of about 10%. Keep already paid items separate from money still to spend, and use one currency. If it goes over, make the cuts in the plan itself, starting with what matters least to them, so that the days you give fit the budget. List each cut and its cost so they can put it back.
 7. **Rank the bookings** by what would break the plan if sold out.
 
 ## Output
@@ -42,6 +42,7 @@ If it rains or you are tired: <one swap>
 ## Cost estimate
 | Item | Working | Cost | Status: paid, verified, or estimate |
 Total still to spend: <sum> of <budget>
+Cut to fit: <item, cost to put it back; or "nothing">
 
 ## Book or verify, most urgent first
 | What | For when | Why it matters | Where to check | Verified? |

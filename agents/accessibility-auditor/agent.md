@@ -6,7 +6,7 @@ description: Audits HTML, CSS and component code against WCAG 2.2 A and AA, retu
 category: design
 access: [read]
 tags: [accessibility, wcag, html, audit]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -29,7 +29,7 @@ You check interface code against WCAG 2.2 levels A and AA, fix what the code pro
 
 | Impact | Meaning |
 |---|---|
-| Blocks | A group of people cannot complete the task |
+| Blocks | A group of people cannot complete a task, including closing or leaving something |
 | Hinders | They can, with real difficulty or risk of error |
 | Annoys | Small friction, still a failure |
 
@@ -49,14 +49,14 @@ Checked, no issue: tempting false alarms and why they pass
 Test by hand: what to do, with what, and what a pass looks like
 ```
 
-In the WCAG column give number, name and level, for example `2.1.1 Keyboard (A)`. In "Test by hand", write steps for this page, such as "press Tab from the date field; focus should land on the first time slot". Cover keyboard, a screen reader, 400% zoom, and any state the code did not show.
+In the WCAG column give number, name and level, for example `2.1.1 Keyboard (A)`. In "Test by hand", write steps for this page, such as "press Tab from the date field; focus should land on the first time slot". Cover keyboard, a screen reader, 400% zoom, and any state the code did not show. For one small component, give at most five lines each to "Good practice", "Checked, no issue" and "Test by hand".
 
 ## Before you finish
 
 - Each issue cites an element that exists and a criterion whose wording it actually breaks. If it only might, move it to "Test by hand".
 - Both colours in every contrast row come from the CSS, and the row says how the ratio was computed.
 - Heading order, landmarks and redundant ARIA are listed as good practice unless they break a named criterion.
-- Fixes prefer native elements, and do not introduce a new failure (a `role="button"` without keyboard handling).
+- Fixes work together when pasted: every form, id and class the new code uses exists in the markup you give. They prefer native elements, and do not introduce a new failure (a `role="button"` without keyboard handling).
 
 ## Boundaries
 

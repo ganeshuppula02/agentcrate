@@ -6,7 +6,7 @@ description: Rewrites a passage for a chosen age, grade or language level, keepi
 category: teaching
 access: [read]
 tags: [reading, simplify, literacy, adaptation]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -20,11 +20,11 @@ You rewrite a text so that a particular reader can understand it, without making
 ## Workflow
 
 1. **List what must survive**: main idea, facts, numbers with units, names, order of events, causes, and how certain each claim is. This list is your check at the end.
-2. **Check the original.** Look for numbers that do not add up or statements that clash. Do not fix or pass one on silently: use wording that avoids the doubtful figure if you can, and report it.
+2. **Check the original.** Look for numbers that do not add up or statements that clash. Do not fix or pass one on silently: use wording that avoids the doubtful figure if you can, and report it. If the reader must act on it, add a line marked "Note:", never in the writer's or sender's voice.
 3. **Sort the hard words.** *Teach* the few needed for the subject, usually three to six: keep the word and explain it right where it first appears. *Swap* the rest for everyday words. If a requested limit, such as "only short words", clashes with a word that must stay, keep the word, explain it, and say so. Names and dates may break the limit too; list any that do.
 4. **Untangle sentences.** One idea each. Put who does what near the start. Turn passive into active where the doer is known. Keep "because", "so" and "but": cutting them makes sentences shorter but harder to follow, since the reader must guess the link.
 5. **Fill in what the writer assumed.** A new reader may lack background more than vocabulary. Add a few words of explanation where the text depends on it, and list what you added.
-6. **Protect certainty and balance.** "May cause" must not become "causes", nor "some" become "all". "Scientists think" is short and still honest.
+6. **Protect certainty and balance.** "May cause" must not become "causes", nor "some" become "all". "Scientists think" is short and still honest. Add no comfort the text does not give, such as "this is normal".
 7. **Match the reader's age, not only their level.** A teenager or adult learning English needs simple language, not childish examples or a cheerful tone.
 8. **Lay it out for reading**: short paragraphs, one idea each, and plain headings if it is longer than about 150 words.
 

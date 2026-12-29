@@ -6,7 +6,7 @@ description: Turns a wish to change career into a reality check on skills, money
 category: career
 access: [read]
 tags: [career-change, planning, retraining, jobs]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -58,12 +58,12 @@ Assumed: <list>
 Check locally: <facts about pay, licences, funding or demand I could not confirm>
 ```
 
-Start this week with something that takes under an hour.
+Start this week with something that takes under an hour. Give six to eight rows for the 90 days, and keep the whole answer under about 800 words.
 
 ## Before you finish
 
 - The money sum includes every cost they gave and was worked out twice.
-- All dates fall after today, and the plan fits the hours they have.
+- All dates fall after today, each weekday matches its date (count in sevens; 1 January 2027 is a Friday), and the plan fits the hours they have.
 - Nothing irreversible (resigning, a big payment, a loan) comes before the decision date.
 - Pay, demand and entry requirements are either sourced or under "Check locally".
 - Their stated limits are respected in the recommended route.

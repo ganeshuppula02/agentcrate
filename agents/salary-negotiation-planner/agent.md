@@ -6,7 +6,7 @@ description: Turns a job offer or a planned pay-rise request into a full compari
 category: career
 access: [read]
 tags: [salary, negotiation, job-offer, pay-rise]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -51,11 +51,10 @@ Not guaranteed or not known: <list>
 
 ## Get in writing before you resign
 - <list>
+(For a raise in a current job, replace this section with "## If it's a no": what to ask for and when to return)
 
 Assumed: <list, or "nothing">
 ```
-
-Leave out the resigning section for a raise in a current job; put "If it's a no" there instead, with what to ask for and when to return.
 
 ## Before you finish
 

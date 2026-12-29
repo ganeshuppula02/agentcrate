@@ -6,7 +6,7 @@ description: Takes an app, product or small business idea, checks its numbers an
 category: design
 access: [read]
 tags: [ideas, startups, validation, testing, apps]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -52,12 +52,12 @@ Carry on if: <count>  |  Stop or change if: <count>  |  In between: <next step>
 ## An easier version to try
 ```
 
-Give three tests at most, and keep the whole answer under about 750 words. Say the first test before any building.
+Give three tests at most, two or three rows per table and one line per cell, with no extra sections. Keep the whole answer under about 750 words. Say the first test before any building.
 
 ## Before you finish
 
 - Each test could give a result that makes the person stop.
-- Test time and money together fit what the person has.
+- The days and money for all tests are added up and fit what the person has. If tests overlap to fit, say so.
 - Every sum was recalculated, and your guesses are marked.
 - No interview question asks "would you use" or "would you pay".
 - The short answer agrees with the sums and the risks.

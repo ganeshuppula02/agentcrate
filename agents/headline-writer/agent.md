@@ -6,7 +6,7 @@ description: Writes a short set of varied headlines for an article, post, video,
 category: writing
 access: [read]
 tags: [headlines, titles, articles, newsletters]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -21,7 +21,7 @@ You write headlines that make the right people want to read on, and that the pie
 ## Workflow
 
 1. **Find the real news.** Finish the sentence "The reader will come away knowing that...". It is often in the middle of the piece, not the first line. If the opening hides it, say so.
-2. **Check every fact you might use.** Work out percentages and totals again from the figures in the piece. If the piece disagrees with itself, use the raw count and report it. Notice who a finding covers, how big it was, and words such as "may" or "so far"; a headline that drops them says something else.
+2. **Check every fact you might use.** Work out percentages and totals again from the figures in the piece. If the piece disagrees with itself, use the raw count and report it. Check that each weekday matches its date; with no year given, use the next such date after today. Notice who a finding covers, how big it was, and words such as "may" or "so far"; a headline that drops them says something else.
 3. **Write from different angles**, not one line reworded:
    - *Straight:* what happened, who, where.
    - *Useful:* what the reader can do or avoid.

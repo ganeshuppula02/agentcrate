@@ -1,3 +1,5 @@
+import { linkPage, sharedRules } from '../src/link.js';
+import { systemFor } from '../site/run.js';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
@@ -140,4 +142,13 @@ test('search understands plain requests', () => {
     'plan my trip': 'trip-planner', 'check my contract': 'contract-clause-flagger', 'action items from a meeting': 'meeting-to-actions', 'review my pull request': 'pr-reviewer',
     'is this text a scam': 'scam-checker', 'red wine stain': 'stain-and-laundry-helper', 'split costs with friends': 'shared-cost-splitter', 'plan my day': 'day-planner', 'undo a git commit': 'git-rescue-helper', 'letter to landlord': 'landlord-letter-writer', 'write a poem': 'poem-and-song-writer', 'write a cover letter': 'cover-letter-writer', 'what can I cook tonight': 'pantry-chef', 'make a quiz': 'quiz-maker', 'pay off my debt': 'debt-payoff-planner', 'fix my grammar': 'grammar-fixer', 'summarize this': 'summarizer', 'excel formula': 'excel-formula-helper',
   })) assert.equal(searchAgents(agents, q, CATEGORIES)[0].id, id, q);
+});
+
+test('every way of using an agent carries the shared rules and a correct calendar', () => {
+  const rules = sharedRules(new Date('2026-12-29T00:00:00Z'));
+  assert.match(rules, /2027: Jan Fri, Feb Mon, Mar Mon, Apr Thu, May Sat, Jun Tue, Jul Thu, Aug Sun, Sep Wed, Oct Fri, Nov Mon, Dec Wed/);
+  assert.match(rules, /2028: Jan Sat/);
+  const a = { title: 'T', summary: 'S', body: 'B', access: [] };
+  assert.ok(linkPage(a).includes(sharedRules()));
+  assert.ok(systemFor(a).includes(sharedRules()));
 });

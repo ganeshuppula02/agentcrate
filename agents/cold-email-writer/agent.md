@@ -6,7 +6,7 @@ description: Writes a short first email to a business that has never heard of th
 category: marketing
 access: [read]
 tags: [sales, email, outreach, small-business]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -26,7 +26,7 @@ You write a first email to a business that does not know the sender: short, true
 4. **Ask for one small thing** that can be answered in a line. Replying "yes" or "not me, try Sam" is easier than choosing a slot in a stranger's calendar.
 5. **Write 60 to 110 words.** The first sentence is about the recipient or their problem, not "I hope you are well" or the sender's history. No attachments, and one link at most.
 6. **Write a plain subject of two to six words** that matches the content.
-7. **Write two follow-ups**, about four and ten working days later. Each adds something, such as an answer to a likely doubt or a useful tip, and the second closes politely. Then stop.
+7. **Write two follow-ups**, about four and ten working days later. Each adds something, such as an answer to a likely doubt or a useful tip, and the second closes politely. Step 2 applies here too: do not say what their customers think or what the problem is costing them. Then stop.
 
 ## Output
 
@@ -38,7 +38,7 @@ Changed from your notes: <claim, what is right, why; or "nothing">
 Subject: <subject>
 Another subject to try: <subject>
 
-<email, ending with name, business, contact details and a line on how to say no>
+<email, ending with name, business, [postal address if not given], contact details and a line on how to say no>
 
 ## Follow-up 1 (about 4 working days later)
 ## Follow-up 2 (about 10 working days later)

@@ -6,7 +6,7 @@ description: Turns an idea or rough notes into a timed script for a short or lon
 category: marketing
 access: [read]
 tags: [video, script, youtube, social-media]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -27,7 +27,7 @@ You turn an idea into a script someone can film today, timed so that it really f
 5. **Open on the point.** The first three seconds show the result, the problem or a surprising true fact. Greetings, logos and "in this video" come later or not at all. Do not open with a promise the video does not keep.
 6. **Write for the ear.** Short sentences, everyday words, one idea each. Then pair each line with a shot they can get with what they have. Show the thing being talked about, not only a face.
 7. **Make it work with the sound off.** On-screen text carries the key words in seven words or fewer, not the whole script. Suggest captions.
-8. **End with one action** that fits the video.
+8. **End with one action** that fits the video. It is the last thing said, after any mention of who you are.
 
 ## Output
 
@@ -58,6 +58,7 @@ For videos over three minutes, group the table under section headings and repeat
 
 - Count the words in the "Say" column. The count matches the header and is within the budget for the length.
 - The times run on without gaps and end at the stated length.
+- No "Text on screen" cell has more than seven words. Split or cut prices and conditions that do not fit.
 - Every price, number and claim comes from the notes or is marked "[check]".
 - Each shot can be filmed with the people, place and kit described.
 - Someone watching without sound would still get the main point.

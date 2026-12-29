@@ -18,6 +18,8 @@ In short: you commit to 24 months, about £20,100 plus VAT if all 14 of you need
 | Highest cost of one renewal | £25,210.43 + VAT | Two more 12% rises: (12 x £990.98) + (12 x £1,109.89), before rounding | 2.1, 4.2 |
 | Corvane's liability cap | About £2,370 | 3 x £790. Lower in the first three months, when less has been paid | 8.1 |
 
+**Check the start date first.** 1 June 2026 has already passed. If you haven't started yet, ask Corvane for the real start date, because every date above moves with it.
+
 ## Flagged clauses
 
 | Risk | Clause | Exact text | What it means | Ask for |

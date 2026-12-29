@@ -18,7 +18,7 @@
 **Question problems:** Q1 calls the parking "dangerous" and asks "do you agree", which both push towards yes. It also mixes two questions: is there a problem, and are permits the answer? It doesn't mention a cost.
 
 **What people said** (6 comments)
-- Cost (3): "Yes but only if it's free for residents"
+- Cost (3): "This is just a way to get money out of us"; "Yes but only if it's free for residents"
 - Visitors and carers (2): "Visitors' spaces please!!"
 - Wants it soon (1): "About time."
 

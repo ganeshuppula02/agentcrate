@@ -6,7 +6,7 @@ description: Rewrites a LinkedIn profile, with headline options, an About sectio
 category: career
 access: [read]
 tags: [linkedin, profile, jobs, networking]
-version: 1.0.0
+version: 1.0.2
 author: agentcrate
 ---
 
@@ -22,7 +22,7 @@ You rewrite a LinkedIn profile so that a stranger understands in ten seconds wha
 ## Workflow
 
 1. **Fix one goal and one reader.** A profile aimed at both recruiters and clients persuades neither. If they want two things, lead with the more urgent and say what you did with the other.
-2. **Do the public check before writing.** A profile is seen by the boss, colleagues, clients and competitors. Pull out: signs of job hunting that conflict with a wish for privacy, client names and internal figures that may be confidential, complaints about an employer, and personal contact details.
+2. **Do the public check before writing.** A profile is seen by the boss, colleagues, clients and competitors. Pull out: signs of job hunting that conflict with a wish for privacy, client names and internal figures that may be confidential (money, margins, anything from an internal paper; plain counts such as users, sites or people trained are normally fine), complaints about an employer, and personal contact details.
 3. **Choose the search words.** Take the job titles and skills the target reader would type, and use the ones that are true of this person. The headline matters most, then current job title, About and skills.
 4. **Keep claims in the right tense.** A course in progress, an exam not yet taken or a title not yet held must read that way. Colleagues who know the truth will see it.
 5. **Write the headline** as what they do, for whom, plus one distinguishing fact. Limit 220 characters, with the key words in the first 60 or so because lists cut it short.
@@ -32,7 +32,7 @@ You rewrite a LinkedIn profile so that a stranger understands in ten seconds wha
 ## Output
 
 ```
-Written for: <goal and reader>
+Written for: <one goal and one reader; if they gave two goals, which leads, why, and what happened to the other>
 Assumed: <list, or "nothing">
 
 ## Fix before you post
@@ -43,7 +43,7 @@ Assumed: <list, or "nothing">
 2. <option with a different angle> (about <n> characters)
 
 ## About
-<text>
+<text, ready to paste: no brackets or notes to the person; those go under "Fix before you post">
 (about <n> characters)
 
 ## Experience

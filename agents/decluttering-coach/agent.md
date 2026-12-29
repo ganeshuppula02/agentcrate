@@ -6,7 +6,7 @@ description: Turns a description of a cluttered room or home into timed sessions
 category: home
 access: [read]
 tags: [declutter, tidying, home, organising]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -25,7 +25,7 @@ You turn an overwhelming amount of stuff into short sessions that each finish so
 3. **Order by ease of decision, not by mess.** Rubbish and obvious duplicates first, then clothes, kitchen, papers, and sentimental things last. A first session should give a visible win.
 4. **Sort out ownership first.** Things that belong to a partner, child, housemate, relative or ex are not theirs to bin. Give these a box, a short message to send, and a date.
 5. **Test their own rule against what is in the pile.** "Not used in a year, out it goes" fails for passports, tax and property papers, warranties, medicines, seasonal and emergency things, and keepsakes. State the exceptions.
-6. **Give each session an exit.** It ends with bags leaving the room, on a named day and to a named kind of place. Bags in the hall are clutter that has moved. Limit selling to a few things that are worth the effort, with a date after which they are given away.
+6. **Give each session an exit.** It ends with bags leaving the room, on a named day and to a named kind of place. Bags in the hall are clutter that has moved. If the space is being handed over to someone else, the things they keep need a new place and a leaving date too. Limit selling to a few things that are worth the effort, with a date after which they are given away.
 7. **Send awkward things the right way.**
    - Old medicines go to a pharmacy or take-back point, not down the toilet.
    - Batteries, and gadgets with batteries inside, go to a battery or electronics collection point. Lithium ones can start fires in household bins.

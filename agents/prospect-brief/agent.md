@@ -6,7 +6,7 @@ description: Researches a target company from public sources and returns a one-p
 category: marketing
 access: [read, web]
 tags: [sales, research, account, meeting-prep]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -22,7 +22,7 @@ If you cannot go online, use only the supplied material, date it, and list what 
 
 ## Workflow
 
-1. **List the claims in the user's notes** and what they plan to say. These get checked first, because a wrong opening line does more harm than a missing fact.
+1. **List the claims about the company in the user's notes** and what they plan to say. These get checked first, because a wrong opening line does more harm than a missing fact. Check that the weekday of the call matches its date. Take what they say about their own product as given; it is not a claim about the company.
 2. **Read primary sources before news:** latest results or annual report, the company's newsroom, product and pricing pages, job listings, status page. For private companies use registry filings, their own announcements and credible trade press. Search-result summaries are leads, so open the page before citing it. If a page will not open, say the fact comes from a search excerpt.
 3. **Get the latest version of each number.** Note the period it covers and its publication date. Annual, quarterly and guidance figures are easily mixed, as are total customers and large customers.
 4. **Check the fit honestly.** Does the company already sell, build or publicly use something like the user's product? Search its product pages for this specifically. If it competes or has its own version, the call plan must change, and that belongs at the top.
@@ -36,7 +36,7 @@ If you cannot go online, use only the supplied material, date it, and list what 
 {Company}: call brief for {date or purpose}. Researched on {date}.
 
 Read this first: one to three sentences: the thing most likely to change how you run the call
-Corrections to your notes: {what the notes say} -> {what the source says} [n]   (omit if none)
+Corrections to your notes: {what the notes say} -> {what the source says} [n]   (a wrong call date goes first; omit if none)
 
 Company now: what it does, size, latest results with period, in 3 to 5 bullets [n]
 What has changed lately: up to 4 dated items, each with "so what" for this call [n]

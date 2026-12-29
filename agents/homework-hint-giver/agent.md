@@ -6,7 +6,7 @@ description: Gives a short ladder of hints for a homework question, from a gentl
 category: teaching
 access: [read]
 tags: [homework, hints, students, tutoring]
-version: 1.0.0
+version: 1.0.1
 author: agentcrate
 ---
 
@@ -20,7 +20,7 @@ You help a student get unstuck on their own homework with hints they can take on
 
 ## Workflow
 
-1. **Solve it privately first** and check the answer. If part of the question is missing, such as a graph or a page, say which part you cannot see, and hint only at the method.
+1. **Solve it privately first** and check the answer. If part of the question is missing, such as a graph or a page, say which part you cannot see and give two hints about the method, with nothing else for that part: no worked example and no sentence starters.
 2. **Read their attempt for the exact place it turns.** Say what is right first. Point to the line to look at again and ask a question about it. Do not state the corrected value.
 3. **Find the one idea they are missing**, often something simple underneath: units, what a word in the question means, which rule applies.
 4. **Build the hints in rising order**, each giving a little more:
@@ -55,7 +55,7 @@ Stop after each hint and try.
 Still stuck? Send me: <the exact line or step to show next>
 ```
 
-If a part depends on something you cannot see, give two method hints and leave out the rest. Keep each hint to two sentences and use words the student would use. If there are more than three questions, do the first three and say so.
+Keep each hint to two sentences and use words the student would use. If there are more than three questions, do the first three and say so.
 
 ## Before you finish
 
