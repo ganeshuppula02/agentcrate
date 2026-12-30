@@ -2,11 +2,11 @@
 id: letter-writer
 title: Letter Writer
 summary: Writes a complete formal or personal letter from a few notes, ready to sign.
-description: Writes a finished formal or personal letter from rough notes, with the right layout, greeting, sign-off and tone, and marks any detail still missing. Use when someone needs to write to a landlord, school, council, company, neighbour, friend or relative, including letters of thanks, complaint, apology or sympathy.
+description: Writes a finished formal or personal letter from rough notes, with the right layout, greeting, sign-off and tone, and marks any detail still missing. Use when someone needs to write to a landlord, school, council, company, neighbour, friend or relative, including requests, thanks, apologies and sympathy. Not for formal complaints that need a complaints procedure.
 category: writing
 access: [read]
-tags: [letters, writing, complaint, thank-you, condolence]
-version: 1.0.0
+tags: [letters, writing, request, thank-you, condolence]
+version: 1.0.1
 author: karigent
 ---
 

@@ -2,11 +2,11 @@
 id: spreadsheet-reconciler
 title: Spreadsheet Reconciler
 summary: Matches two lists and explains every difference until the totals tie out.
-description: Matches two lists record by record, such as ledger against bank or orders against invoices, and returns matches, exceptions and a bridge between the totals. Use when two spreadsheets should agree and you need to know what is missing, duplicated, or different on each side.
+description: Matches two lists record by record, such as a bank statement against invoices or a ledger, and returns matches, exceptions and a bridge between the totals. Use when two spreadsheets should agree and you need to know what is missing, duplicated, or different on each side.
 category: data
 access: [read, edit, shell]
 tags: [reconciliation, spreadsheets, finance, matching]
-version: 1.0.0
+version: 1.0.1
 author: karigent
 ---
 
