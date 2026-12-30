@@ -3,9 +3,9 @@ const stem = (w) => (w.length > 4 ? w.replace(/(ing|s)$/, '') : w);
 
 // Everyday words people type, and the words the agents use. Keys are what stem() leaves.
 const SAME = Object.fromEntries(Object.entries({
-  death: 'died die dead passed funeral dying', layoff: 'lost lose fired sacked redundant unemployed', secondhand: 'sell sale',
-  relative: 'mum mom dad mother father parent grandma grandad grandmother grandfather', garage: 'car engine brake', phone: 'iphone android mobile',
-  abroad: 'move moved relocate germany canada australia emigrate', refund: 'faulty broken', scam: 'fraud suspiciou',
+  layoff: 'lost lose fired sacked redundant unemployed', secondhand: 'sell sale',
+  garage: 'car engine brake', phone: 'iphone android mobile',
+  outfit: 'wear clothe wardrobe', unpaid: 'paid overdue owe owes', sympathy: 'died death funeral', refund: 'faulty broken', scam: 'fraud suspiciou',
 }).flatMap(([to, from]) => from.split(' ').map((w) => [w, to])));
 
 /** Rank agents against a plain-language request. Used by the CLI and the website. */

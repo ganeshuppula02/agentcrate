@@ -59,7 +59,8 @@ told about the traps, then followed each `agent.md` and saved the answer. Keep i
   clumsy, the tester fixed the agent and ran it again, so you see the final run, not always the first.
 - **Latest 40 agents:** each was tried by a smaller AI on a new messy request, marked by a session that hadn't
   built it, fixed and run again before release. Their samples were written by the session that built them,
-  not in a fresh one. Small wording changes after the last run weren't always rerun.
+  not in a fresh one. Small wording changes after the last run weren't always rerun. Nine that had given a
+  harmful answer in testing were then replaced; their replacements were tried on two requests each.
 - Many websites were blocked, so several research answers rest on search extracts. They say where.
 - Nobody compared the results with using no agent. That test would be a valuable contribution.
 - **Health and safety facts** in the later agents were checked against web-search summaries of official sources
