@@ -61,6 +61,8 @@ told about the traps, then followed each `agent.md` and saved the answer. Keep i
   built it, fixed and run again before release. Their samples were written by the session that built them,
   not in a fresh one. Small wording changes after the last run weren't always rerun. Nine that had given a
   harmful answer in testing were then replaced; their replacements were tried on two requests each.
+- **Thirteen of the first 200** that had once given a harmful answer were replaced too. Each replacement was tried on
+  two requests. Five that gave a seriously harmful answer on the way were dropped, not repaired.
 - Many websites were blocked, so several research answers rest on search extracts. They say where.
 - Nobody compared the results with using no agent. That test would be a valuable contribution.
 - **Health and safety facts** in the later agents were checked against web-search summaries of official sources

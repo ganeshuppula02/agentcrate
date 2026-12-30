@@ -39,7 +39,7 @@ const open = async (init) => {
   const page = await (await browser.newContext({ viewport: { width: 390, height: 844 } })).newPage();
   page.on('pageerror', (e) => errors.push(e.message));
   if (init) await page.addInitScript(init);
-  await page.goto(`${site}#meal-planner`);
+  await page.goto(`${site}#email-drafter`);
   return page;
 };
 const connectLocal = async (page, model) => {
@@ -72,7 +72,7 @@ try {
   assert.deepEqual(seen[1].q.messages.map((m) => m.role), ['system', 'user', 'assistant', 'user']);
   assert.equal(await p.evaluate(() => localStorage.getItem('karigent:ai')), null, 'not remembered unless asked');
   const [dl] = await Promise.all([p.waitForEvent('download'), p.click('#save')]);
-  assert.equal(dl.suggestedFilename(), 'meal-planner.md');
+  assert.equal(dl.suggestedFilename(), 'email-drafter.md');
   assert.equal(await p.evaluate(() => { const d = document.querySelector('#detail'); return d.scrollWidth - d.clientWidth; }), 0);
 
   // Errors and Stop put the request back.
@@ -124,8 +124,8 @@ try {
   await p.click('#detail .else [data-choose]');
   await p.click('[data-copy=link]');
   await p.waitForSelector('text=Copied');
-  assert.match(await clip(), /Be my Meal Planner\..*\/ai\/meal-planner\.txt$/);
-  assert.match(fs.readFileSync(path.join(dist, 'ai/meal-planner.txt'), 'utf8'), /INSTRUCTIONS[\s\S]*## Workflow/);
+  assert.match(await clip(), /Be my Email Drafter\..*\/ai\/email-drafter\.txt$/);
+  assert.match(fs.readFileSync(path.join(dist, 'ai/email-drafter.txt'), 'utf8'), /INSTRUCTIONS[\s\S]*## Workflow/);
 
   // Open in an AI app: the message waits in the box, with a place for the visitor's request.
   await p.context().route(/chatgpt|gemini|claude\.ai/, (r) => r.fulfill({ body: 'app' }));
@@ -134,7 +134,7 @@ try {
   await p.click('#choose [data-close]');
   assert.equal(url.host, 'chatgpt.com');
   assert.equal(url.searchParams.has('q'), false); // "?q=" would send it
-  assert.match(url.searchParams.get('prompt'), /^Be my Meal Planner\.[\s\S]*My request: $/);
+  assert.match(url.searchParams.get('prompt'), /^Be my Email Drafter\.[\s\S]*My request: $/);
   // Typed text goes along, from the button by the box too.
   await p.fill('#box', 'dinners & lunches for 2');
   await p.click('#ask [data-choose]');
@@ -177,8 +177,8 @@ try {
     ];
     return route.fulfill({ status: 200, headers: { ...headers, 'content-type': 'text/event-stream' }, body: ev.map((e) => `event: ${e.type}\ndata: ${JSON.stringify(e)}\n\n`).join('') });
   });
-  await p.evaluate(() => { location.hash = 'trip-planner'; });
-  await p.waitForFunction(() => /Trip/.test(document.querySelector('#d-title').textContent));
+  await p.evaluate(() => { location.hash = 'purchase-comparer'; });
+  await p.waitForFunction(() => /Purchase/.test(document.querySelector('#d-title').textContent));
   await p.click('#connect');
   await p.selectOption('#ai-provider', 'claude');
   await p.fill('#ai-key', 'test-key');

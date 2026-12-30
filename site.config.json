@@ -4,7 +4,7 @@
   "repo": "https://github.com/ganeshuppula02/karigent",
   "site": "https://ganeshuppula02.github.io/karigent",
   "featured": [
-    "email-drafter", "meal-planner", "resume-tailor", "scam-checker", "summarizer", "monthly-budget-builder",
-    "homework-hint-giver", "trip-planner", "grammar-fixer", "spreadsheet-cleaner", "contract-clause-flagger", "bug-root-cause"
+    "email-drafter", "text-reply-helper", "resume-tailor", "scam-checker", "summarizer", "monthly-budget-builder",
+    "homework-hint-giver", "greeting-card-message-writer", "grammar-fixer", "spreadsheet-cleaner", "contract-clause-flagger", "bug-root-cause"
   ]
 }
