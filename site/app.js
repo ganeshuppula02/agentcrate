@@ -236,32 +236,65 @@ function saveConnection() {
 
 // ---- Use it in another AI ----
 // Never use an address that sends the message by itself: people add their request first.
-// These two fill in the message box and wait. ChatGPT's "?q=" sends, so it isn't used.
-const FILLS = { ChatGPT: 'https://chatgpt.com/?prompt=', Claude: 'https://claude.ai/new?q=' };
+// ChatGPT's and HuggingChat's "?q=" send, so "?prompt=" is used.
+const FILLS = {
+  ChatGPT: 'https://chatgpt.com/?prompt=', Claude: 'https://claude.ai/new?q=',
+  'Gemini (AI Studio)': 'https://aistudio.google.com/prompts/new_chat?prompt=', HuggingChat: 'https://huggingface.co/chat/?prompt=',
+};
+// These two can open the agent's link. The others need the instructions themselves.
+const READS_LINKS = ['ChatGPT', 'Claude'];
 // These either send at once or ignore the address, so the message is copied for the visitor to paste.
 const PASTES = {
   Gemini: 'https://gemini.google.com/app', Copilot: 'https://copilot.microsoft.com/', Grok: 'https://grok.com/', Perplexity: 'https://www.perplexity.ai/',
   DeepSeek: 'https://chat.deepseek.com/', 'Meta AI': 'https://www.meta.ai/', Mistral: 'https://chat.mistral.ai/chat', Qwen: 'https://chat.qwen.ai/', Kimi: 'https://www.kimi.com/', Poe: 'https://poe.com/',
 };
 const LONG = 6000; // Longer addresses get cut off or refused.
+const LONGEST = 7900; // Full instructions need more room. Many servers stop at 8,192.
 /** Where to go, and what to put on the clipboard, to use an agent in an app with what the visitor has typed. */
 function handOff(app, a, draft = '') {
   const request = `\n\nMy request: ${draft}`;
-  // Pasting has no length limit, so send the instructions themselves: not every AI can open links.
-  if (!FILLS[app]) return { href: PASTES[app], clip: chatPrompt(a) + request };
+  const full = chatPrompt(a) + request;
+  if (!FILLS[app]) return { href: PASTES[app], clip: full };
   const link = linkPrompt(config.site, a);
+  if (!READS_LINKS.includes(app)) {
+    // HuggingChat reads "+" as a space, which saves enough room for most agents.
+    const text = encodeURIComponent(full);
+    const href = FILLS[app] + (app === 'HuggingChat' ? text.replaceAll('%20', '+') : text);
+    // Too long for an address: open the app empty, and paste.
+    return href.length <= LONGEST ? { href, clip: full } : { href: FILLS[app].split('?')[0], clip: full, paste: true };
+  }
   const href = FILLS[app] + encodeURIComponent(link + request);
   if (href.length <= LONG) return { href, clip: link + request };
   return { href: FILLS[app] + encodeURIComponent(`${link}\n\nI will paste my request in my next message.`), clip: draft };
 }
-const openLinks = (apps, a) => `<div class="row">${Object.keys(apps).map((n) => `<a class="btn" data-open="${n}" data-agent="${a.id}" href="${esc(handOff(n, a).href)}" target="_blank" rel="noopener">${n}</a>`).join('')}</div>`;
-const elsewhere = (a) => `<p class="note"><strong>Fills in the message.</strong> Add your request at the end, then press send.</p>${openLinks(FILLS, a)}
-    <p class="note"><strong>Copies the message.</strong> Paste it in the box, add your request at the end, then press send.</p>${openLinks(PASTES, a)}
+const draftFor = (a) => (current === a ? chatOf(a.id).draft.trim() : '');
+const openLink = (n, a, label = n, go = '') => `<a class="btn${go}" data-open="${n}" data-agent="${a.id}" href="${esc(handOff(n, a, draftFor(a)).href)}" target="_blank" rel="noopener">${label}</a>`;
+const pasteButton = (n, a) => `<button class="btn" data-paste="${n}" data-agent="${a.id}">${n}</button>`;
+function elsewhere(a) {
+  const fills = Object.keys(FILLS).filter((n) => !handOff(n, a, draftFor(a)).paste);
+  const pastes = [...Object.keys(FILLS).filter((n) => !fills.includes(n)), ...Object.keys(PASTES)];
+  return `<p class="note"><strong>Fills in the message for you.</strong> Add your request at the end, then press send. If the box is empty, just paste: it’s copied too.</p><div class="row">${fills.map((n) => openLink(n, a)).join('')}</div>
+    <p class="note"><strong>You paste the message.</strong> These apps don’t let a website fill in their box. Pick one and we copy the message for you.</p><div class="row">${pastes.map((n) => pasteButton(n, a)).join('')}</div>
     <p class="note">Another AI? <button class="link" data-copy="chat">Copy the message</button> or <button class="link" data-copy="link">Copy link</button></p>`;
+}
+/** Copy first and say so, then let the visitor open the app: a silent copy leaves them facing an empty box. */
+async function showPaste(app, a) {
+  const { clip } = handOff(app, a, draftFor(a));
+  let copied = true;
+  try { await navigator.clipboard.writeText(clip); } catch { copied = false; }
+  const how = matchMedia('(pointer: coarse)').matches ? 'Press and hold in the message box, then tap <strong>Paste</strong>.'
+    : `Click in the message box and press <strong>${/Mac/.test(navigator.platform) ? '⌘ V' : 'Ctrl + V'}</strong>.`;
+  $('choose').innerHTML = `<div class="chead"><h2 id="c-title">${copied ? 'Message copied' : 'Copy this message'}</h2><button data-close>Close</button></div>
+    ${copied ? '' : `<p class="note warn">Your browser blocked the copy. Select all of this text and copy it.</p><textarea id="by-hand" readonly rows="6" aria-label="Message to copy">${esc(clip)}</textarea>`}
+    <ol class="steps"><li>Open ${app}.</li><li>${how}</li><li>Add your request at the end, then press send.</li></ol>
+    <div class="row">${openLink(app, a, `Open ${app}`, ' go')}<button class="link" data-choose="${a.id}">Pick another AI</button></div>`;
+  if (!copied) $('by-hand').select();
+  $('choose').querySelector('[data-open]').focus();
+}
 function openChooser(a) {
   copyText = { ...copyText, chat: chatPrompt(a), link: linkPrompt(config.site, a) };
   $('choose').innerHTML = `<div class="chead"><h2 id="c-title">Open ${esc(a.title)} in</h2><button data-close>Close</button></div>${elsewhere(a)}`;
-  $('choose').showModal();
+  if (!$('choose').open) $('choose').showModal();
 }
 
 async function addFile(a, file) {
@@ -370,7 +403,7 @@ document.addEventListener('click', (e) => {
   const out = e.target.closest('[data-open]');
   if (out) {
     const a = byId.get(out.dataset.agent);
-    const { href, clip } = handOff(out.dataset.open, a, current === a ? chatOf(a.id).draft.trim() : '');
+    const { href, clip } = handOff(out.dataset.open, a, draftFor(a));
     out.href = href;
     // The copy is there in case the app ignores the filled-in message.
     navigator.clipboard?.writeText(clip).catch(() => {});
@@ -386,6 +419,7 @@ document.addEventListener('click', (e) => {
     document.querySelector(`dialog[open] [data-pick="${d.pick}"], dialog[open] [data-close]`)?.focus() ?? document.querySelector(`#grid [data-pick="${d.pick}"]`)?.focus();
   } else if (d.tab) { tab = d.tab; renderDetail(); $(`tab-${tab}`).focus(); }
   else if (d.copy) copy(b);
+  else if (d.paste) showPaste(d.paste, byId.get(d.agent));
   else if (d.choose) openChooser(byId.get(d.choose));
   else if ('close' in d) b.closest('dialog').close();
   else if (b.id === 'stop') chatOf(current.id).abort?.abort();

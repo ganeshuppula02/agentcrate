@@ -14,8 +14,8 @@ p{margin:0 0 12px}a{color:var(--glow)}
 button,input,select{font:inherit;color:inherit}
 button{min-height:44px;padding:8px 18px;border:1px solid var(--edge);border-radius:12px;background:var(--raised);font-weight:600;cursor:pointer}
 button:hover{border-color:var(--hot)}
-button.go,.cta{background:var(--hot);border-color:var(--hot);color:var(--on-hot);font-weight:700}
-button.go:hover{background:var(--glow);border-color:var(--glow)}
+button.go,.btn.go,.cta{background:var(--hot);border-color:var(--hot);color:var(--on-hot);font-weight:700}
+button.go:hover,.btn.go:hover{background:var(--glow);border-color:var(--glow)}
 :focus-visible{outline:2px solid var(--glow);outline-offset:3px}
 
 .hero{position:relative;isolation:isolate;overflow:hidden;padding-top:0;padding-bottom:clamp(28px,4vw,56px);
@@ -100,3 +100,4 @@ select{height:44px;padding:0 12px;border:1px solid var(--edge);border-radius:12p
 @media(max-width:560px){.top nav a:not(.cta){display:none}.board{column-gap:34px}.chip{gap:8px;padding:8px;height:80px}.chip i{width:34px;height:34px;border-radius:10px}.chip b{font-size:13.5px}.tabs{gap:0;justify-content:space-between}.tabs button{padding-inline:5px;font-size:15px}.cmd{flex-direction:column}
 .hero::before{top:-150px;right:-420px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.pulse{stroke-dashoffset:-40}}
+.steps{margin:14px 0 18px;padding-left:22px;display:grid;gap:8px}#by-hand{width:100%;margin-top:8px}
