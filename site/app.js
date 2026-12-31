@@ -249,7 +249,8 @@ const PASTES = {
   DeepSeek: 'https://chat.deepseek.com/', 'Meta AI': 'https://www.meta.ai/', Mistral: 'https://chat.mistral.ai/chat', Qwen: 'https://chat.qwen.ai/', Kimi: 'https://www.kimi.com/', Poe: 'https://poe.com/',
 };
 const LONG = 6000; // Longer addresses get cut off or refused.
-const LONGEST = 7900; // Full instructions need more room. Many servers stop at 8,192.
+// Full instructions need more room. Many servers stop at 8,192, and Google's sign-in page stops soon after 6,000.
+const LONGEST = { HuggingChat: 7900, 'Gemini (AI Studio)': 6000 };
 /** Where to go, and what to put on the clipboard, to use an agent in an app with what the visitor has typed. */
 function handOff(app, a, draft = '') {
   const request = `\n\nMy request: ${draft}`;
@@ -257,11 +258,10 @@ function handOff(app, a, draft = '') {
   if (!FILLS[app]) return { href: PASTES[app], clip: full };
   const link = linkPrompt(config.site, a);
   if (!READS_LINKS.includes(app)) {
-    // HuggingChat reads "+" as a space, which saves enough room for most agents.
-    const text = encodeURIComponent(full);
-    const href = FILLS[app] + (app === 'HuggingChat' ? text.replaceAll('%20', '+') : text);
+    // Both read "+" as a space, which saves enough room for most agents.
+    const href = FILLS[app] + encodeURIComponent(full).replaceAll('%20', '+');
     // Too long for an address: open the app empty, and paste.
-    return href.length <= LONGEST ? { href, clip: full } : { href: FILLS[app].split('?')[0], clip: full, paste: true };
+    return href.length <= LONGEST[app] ? { href, clip: full } : { href: FILLS[app].split('?')[0], clip: full, paste: true };
   }
   const href = FILLS[app] + encodeURIComponent(link + request);
   if (href.length <= LONG) return { href, clip: link + request };
