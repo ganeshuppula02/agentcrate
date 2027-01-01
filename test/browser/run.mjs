@@ -128,7 +128,7 @@ try {
   assert.match(fs.readFileSync(path.join(dist, 'ai/email-drafter.txt'), 'utf8'), /INSTRUCTIONS[\s\S]*## Workflow/);
 
   // Open in an AI app: the message waits in the box, with a place for the visitor's request.
-  await p.context().route(/chatgpt|gemini|claude\.ai|huggingface|aistudio/, (r) => r.fulfill({ body: 'app' }));
+  await p.context().route(/chatgpt|gemini|claude\.ai|huggingface|aistudio|kimi|duck\.ai|grok|cursor/, (r) => r.fulfill({ body: 'app' }));
   const follow = async (sel) => { const [tab] = await Promise.all([p.context().waitForEvent('page'), p.click(sel)]); await tab.waitForLoadState(); const url = tab.url(); await tab.close(); return url; };
   let url = new URL(await follow('#choose [data-open=ChatGPT]'));
   await p.click('#choose [data-close]');
@@ -151,12 +151,17 @@ try {
   await p.click('#detail [data-close]');
   // From a card: every app is offered. HuggingChat waits on "?prompt=" but sends on "?q=".
   await p.click('[data-choose=scam-checker]');
-  assert.equal(await p.locator('#choose [data-open], #choose [data-paste]').count(), 14);
+  assert.equal(await p.locator('#choose [data-open], #choose [data-paste]').count(), 16);
   await p.click('#choose [data-close]');
   await p.click('[data-choose=quiz-maker]');
   url = new URL(await follow('#choose [data-open=HuggingChat]'));
   assert.equal(url.searchParams.has('q'), false);
   assert.match(url.searchParams.get('prompt'), /## Workflow[\s\S]*Two rules for every answer[\s\S]*My request: $/);
+  url = new URL(await follow('#choose [data-open=Kimi]'));
+  assert.equal(url.searchParams.get('send_immediately'), 'false');
+  assert.match(url.searchParams.get('prefill_prompt'), /## Workflow[\s\S]*My request: $/);
+  url = new URL(await follow('#choose [data-open=Grok]'));
+  assert.match(url.searchParams.get('q'), /quiz-maker\.txt[\s\S]*First ask me for my request/);
   // The rest get no message in the address. The page copies it, says so, then offers to open the app.
   await p.click('#choose [data-paste=Gemini]');
   await p.waitForSelector('text=Message copied');
@@ -165,7 +170,7 @@ try {
   await p.click('#choose [data-choose]');
   // A blocked copy shows the text to copy by hand.
   await p.evaluate(() => { navigator.clipboard.writeText = () => Promise.reject(new Error('blocked')); });
-  await p.click('#choose [data-paste=Grok]');
+  await p.click('#choose [data-paste=Poe]');
   assert.match(await p.inputValue('#by-hand'), /## Workflow/);
   await p.click('#choose [data-close]');
   assert.equal(await p.evaluate(() => document.querySelector('#detail').open), false);

@@ -240,26 +240,27 @@ function saveConnection() {
 const FILLS = {
   ChatGPT: 'https://chatgpt.com/?prompt=', Claude: 'https://claude.ai/new?q=',
   'Gemini (AI Studio)': 'https://aistudio.google.com/prompts/new_chat?prompt=', HuggingChat: 'https://huggingface.co/chat/?prompt=',
+  Kimi: 'https://www.kimi.com/_prefill_chat?send_immediately=false&prefill_prompt=', 'Duck.ai': 'https://duck.ai/?q=', Grok: 'https://grok.com/?q=', Cursor: 'https://cursor.com/link/prompt?text=',
 };
-// These two can open the agent's link. The others need the instructions themselves.
-const READS_LINKS = ['ChatGPT', 'Claude'];
+// These can open the agent's link. The others need the instructions themselves.
+// Grok also refuses long addresses, and shows the message with a Send button: it can't be edited there.
+const READS_LINKS = ['ChatGPT', 'Claude', 'Grok'];
 // These either send at once or ignore the address, so the message is copied for the visitor to paste.
 const PASTES = {
-  Gemini: 'https://gemini.google.com/app', Copilot: 'https://copilot.microsoft.com/', Grok: 'https://grok.com/', Perplexity: 'https://www.perplexity.ai/',
-  DeepSeek: 'https://chat.deepseek.com/', 'Meta AI': 'https://www.meta.ai/', Mistral: 'https://chat.mistral.ai/chat', Qwen: 'https://chat.qwen.ai/', Kimi: 'https://www.kimi.com/', Poe: 'https://poe.com/',
+  Gemini: 'https://gemini.google.com/app', Copilot: 'https://copilot.microsoft.com/', Perplexity: 'https://www.perplexity.ai/',
+  DeepSeek: 'https://chat.deepseek.com/', 'Meta AI': 'https://www.meta.ai/', Mistral: 'https://chat.mistral.ai/chat', Qwen: 'https://chat.qwen.ai/', Poe: 'https://poe.com/',
 };
 const LONG = 6000; // Longer addresses get cut off or refused.
 // Full instructions need more room. Many servers stop at 8,192, and Google's sign-in page stops soon after 6,000.
-const LONGEST = { HuggingChat: 7900, 'Gemini (AI Studio)': 6000 };
+const LONGEST = { HuggingChat: 7900, 'Gemini (AI Studio)': 6000, Kimi: 13000, 'Duck.ai': 7700, Cursor: 7900 };
 /** Where to go, and what to put on the clipboard, to use an agent in an app with what the visitor has typed. */
 function handOff(app, a, draft = '') {
-  const request = `\n\nMy request: ${draft}`;
+  const request = app === 'Grok' && !draft ? '\n\nFirst ask me for my request, then wait for my answer.' : `\n\nMy request: ${draft}`;
   const full = chatPrompt(a) + request;
   if (!FILLS[app]) return { href: PASTES[app], clip: full };
   const link = linkPrompt(config.site, a);
   if (!READS_LINKS.includes(app)) {
-    // Both read "+" as a space, which saves enough room for most agents.
-    const href = FILLS[app] + encodeURIComponent(full).replaceAll('%20', '+');
+    const href = FILLS[app] + (app === 'Cursor' ? encodeURIComponent(full) : encodeURIComponent(full).replaceAll('%20', '+')); // "+" is a shorter space.
     // Too long for an address: open the app empty, and paste.
     return href.length <= LONGEST[app] ? { href, clip: full } : { href: FILLS[app].split('?')[0], clip: full, paste: true };
   }
@@ -274,6 +275,7 @@ function elsewhere(a) {
   const fills = Object.keys(FILLS).filter((n) => !handOff(n, a, draftFor(a)).paste);
   const pastes = [...Object.keys(FILLS).filter((n) => !fills.includes(n)), ...Object.keys(PASTES)];
   return `<p class="note"><strong>Fills in the message for you.</strong> Add your request at the end, then press send. If the box is empty, just paste: it’s copied too.</p><div class="row">${fills.map((n) => openLink(n, a)).join('')}</div>
+    <p class="note">Grok: press Send, then it asks for your request. Cursor: you need its app.</p>
     <p class="note"><strong>You paste the message.</strong> These apps don’t let a website fill in their box. Pick one and we copy the message for you.</p><div class="row">${pastes.map((n) => pasteButton(n, a)).join('')}</div>
     <p class="note">Another AI? <button class="link" data-copy="chat">Copy the message</button> or <button class="link" data-copy="link">Copy link</button></p>`;
 }
